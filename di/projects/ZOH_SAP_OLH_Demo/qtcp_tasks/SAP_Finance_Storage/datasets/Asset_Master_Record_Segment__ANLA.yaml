@@ -1,0 +1,12 @@
+properties:
+  id: asset_master_record_segment__anla-orow
+  name: Asset_Master_Record_Segment__ANLA
+  inputDatasets:
+    - datasetId: anla
+      taskId: onboarding_lake_landing-zylm
+transformations:
+  columnTransformations:
+    - action: KEEP
+      columnName: Foreign_Payments_Netherlands;_Ordering_Party_Ctry_Reg__AUFLA
+      newColumnName: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
+      nullable: false

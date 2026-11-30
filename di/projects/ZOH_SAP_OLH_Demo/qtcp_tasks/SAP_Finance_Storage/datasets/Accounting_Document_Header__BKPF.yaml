@@ -1,0 +1,6 @@
+properties:
+  id: accounting_document_header__bkpf-oroc
+  name: Accounting_Document_Header__BKPF
+  inputDatasets:
+    - datasetId: bkpf
+      taskId: onboarding_lake_landing-zylm

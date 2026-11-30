@@ -1,0 +1,6 @@
+properties:
+  id: company_code_related_depreciation_area_specifications__t093b-orou
+  name: Company_code_related_depreciation_area_specifications__T093B
+  inputDatasets:
+    - datasetId: t093b
+      taskId: onboarding_lake_landing-zylm

@@ -1,0 +1,12 @@
+properties:
+  id: co_object_line_items_by_fiscal_year__coej-oro3
+  name: CO_Object_Line Items_by_Fiscal_Year__COEJ
+  inputDatasets:
+    - datasetId: coej
+      taskId: onboarding_lake_landing-zylm
+transformations:
+  columnTransformations:
+    - action: KEEP
+      columnName: Indicator_controls_X_=_activity__=_element__VRGNG
+      newColumnName: Indicator_controls_X_activity_element__VRGNG
+      nullable: false

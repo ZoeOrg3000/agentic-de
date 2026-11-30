@@ -1,0 +1,6 @@
+properties:
+  id: global_company_data_for_kons_ledger__t880-oroy
+  name: Global_Company_Data_for_KONS_Ledger__T880
+  inputDatasets:
+    - datasetId: t880
+      taskId: onboarding_lake_landing-zylm

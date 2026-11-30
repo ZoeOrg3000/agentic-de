@@ -1,0 +1,6 @@
+properties:
+  id: g_l_account_master_record_chart_of_accounts_description__skat-orop
+  name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
+  inputDatasets:
+    - datasetId: skat
+      taskId: onboarding_lake_landing-zylm

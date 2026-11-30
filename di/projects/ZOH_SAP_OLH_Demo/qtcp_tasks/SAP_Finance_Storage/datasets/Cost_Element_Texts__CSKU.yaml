@@ -1,0 +1,6 @@
+properties:
+  id: cost_element_texts__csku-oro6
+  name: Cost_Element_Texts__CSKU
+  inputDatasets:
+    - datasetId: csku
+      taskId: onboarding_lake_landing-zylm

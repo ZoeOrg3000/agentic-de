@@ -1,0 +1,6 @@
+properties:
+  id: texts_for_profit_center_master_data__cepct-oroe
+  name: Texts_for_Profit_Center_Master_Data__CEPCT
+  inputDatasets:
+    - datasetId: cepct
+      taskId: onboarding_lake_landing-zylm

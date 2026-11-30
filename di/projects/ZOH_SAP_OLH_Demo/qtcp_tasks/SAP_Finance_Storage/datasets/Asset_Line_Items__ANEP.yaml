@@ -1,0 +1,6 @@
+properties:
+  id: asset_line_items__anep-orou
+  name: Asset_Line_Items__ANEP
+  inputDatasets:
+    - datasetId: anep
+      taskId: onboarding_lake_landing-zylm

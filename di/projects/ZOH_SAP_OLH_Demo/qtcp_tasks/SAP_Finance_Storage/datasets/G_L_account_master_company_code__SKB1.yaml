@@ -1,0 +1,6 @@
+properties:
+  id: g_l_account_master_company_code__skb1-oroq
+  name: G_L_account_master_company_code__SKB1
+  inputDatasets:
+    - datasetId: skb1
+      taskId: onboarding_lake_landing-zylm

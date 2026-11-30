@@ -1,0 +1,6 @@
+properties:
+  id: cost_elements_data_dependent_on_chart_of_accounts__cska-orof
+  name: Cost_Elements_Data_Dependent_on_Chart_of_Accounts__CSKA
+  inputDatasets:
+    - datasetId: cska
+      taskId: onboarding_lake_landing-zylm

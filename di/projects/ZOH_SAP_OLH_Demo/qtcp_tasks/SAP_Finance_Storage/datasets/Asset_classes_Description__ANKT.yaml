@@ -1,0 +1,6 @@
+properties:
+  id: asset_classes_description__ankt-orov
+  name: Asset_classes_Description__ANKT
+  inputDatasets:
+    - datasetId: ankt
+      taskId: onboarding_lake_landing-zylm

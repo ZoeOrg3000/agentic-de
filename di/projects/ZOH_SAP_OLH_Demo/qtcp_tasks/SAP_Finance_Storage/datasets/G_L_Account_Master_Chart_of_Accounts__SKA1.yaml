@@ -1,0 +1,6 @@
+properties:
+  id: g_l_account_master_chart_of_accounts__ska1-oroo
+  name: G_L_Account_Master_Chart_of_Accounts__SKA1
+  inputDatasets:
+    - datasetId: ska1
+      taskId: onboarding_lake_landing-zylm

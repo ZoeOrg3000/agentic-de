@@ -1,0 +1,12 @@
+properties:
+  id: universal_journal_entry_line_items__acdoca-orot
+  name: Universal_Journal_Entry_Line_Items__ACDOCA
+  inputDatasets:
+    - datasetId: acdoca
+      taskId: onboarding_lake_landing-zylm
+transformations:
+  columnTransformations:
+    - action: KEEP
+      columnName: Indicator_controls_X_=_activity__=_element__VRGNG
+      newColumnName: Indicator_controls_X_activity_element__VRGNG
+      nullable: false

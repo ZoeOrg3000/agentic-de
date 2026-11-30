@@ -1,0 +1,6 @@
+properties:
+  id: cost_center_master_record__csks-orog
+  name: Cost_Center_Master_Record__CSKS
+  inputDatasets:
+    - datasetId: csks
+      taskId: onboarding_lake_landing-zylm

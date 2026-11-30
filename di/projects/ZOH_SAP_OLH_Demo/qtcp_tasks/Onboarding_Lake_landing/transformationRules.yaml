@@ -1,15 +1,12 @@
 rules:
-  - name: Rename Datasets
-    actionType: RENAME_TABLE
-    scope:
-      whereTableName: '%'
+  - actionType: RENAME_TABLE
     action:
       renameType: NAME_MAPPING
       valueMapping:
         CSKB: Cost_Elements_Data_Dependent_on_Controlling_Area__CSKB
         CSKU: Cost_Element_Texts__CSKU
         COEP: CO_Object_Line_Items_by_Period__COEP
-        COEJ: CO_Object_Line_Items_by_Fiscal_Year__COEJ
+        COEJ: CO_Object_Line Items_by_Fiscal_Year__COEJ
         T093S: Value_Field_Names_for_Depreciation_Areas__T093S
         FAAT_DOC_IT: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
         T093T: Names_for_real_and_derived_depreciation_areas__T093T
@@ -82,8 +79,8 @@ rules:
         LFB1: Vendor_Master_Company_Code__LFB1
         T882: Company_Code_Ledger_Assignment__T882
         TKA01: Controlling_Areas__TKA01
-  - name: BKPF
-    actionType: RENAME_COLUMN
+    name: Rename Datasets
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%BKPF'
     action:
@@ -265,8 +262,8 @@ rules:
         PYIBAN: IBAN_International_Bank_Account_Number__PYIBAN
         INWARDNO_HD: Incoming_Document_Number__INWARDNO_HD
         INWARDDT_HD: Incoming_Document_Date__INWARDDT_HD
-  - name: ANEP
-    actionType: RENAME_COLUMN
+    name: BKPF
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANEP'
     action:
@@ -296,8 +293,8 @@ rules:
         AFABE: Real_depreciation_area__AFABE
         BELNR: Document_Number_of_an_Accounting_Document__BELNR
         GJAHR: Fiscal_Year__GJAHR
-  - name: ANLA
-    actionType: RENAME_COLUMN
+    name: ANEP
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANLA'
     action:
@@ -448,8 +445,8 @@ rules:
         ERDAT: Record_Created_On__ERDAT
         AEDAT: Last_Changed_On__AEDAT
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: ANLC
-    actionType: RENAME_COLUMN
+    name: ANLA
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANLC'
     action:
@@ -532,8 +529,8 @@ rules:
         BUKRS: Company_Code__BUKRS
         AFABE: Real_depreciation_area__AFABE
         GJAHR: Fiscal_Year__GJAHR
-  - name: T882
-    actionType: RENAME_COLUMN
+    name: ANLC
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T882'
     action:
@@ -559,8 +556,8 @@ rules:
         LOGSYS: Logical_system__LOGSYS
         KTOPL: Chart_of_Accounts__KTOPL
         BUKRS: Company_Code__BUKRS
-  - name: T001
-    actionType: RENAME_COLUMN
+    name: T882
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T001'
     action:
@@ -648,8 +645,8 @@ rules:
         KKBER: Credit_Control_Area__KKBER
         RCOMP: Company__RCOMP
         BUKRS: Company_Code__BUKRS
-  - name: TKA01
-    actionType: RENAME_COLUMN
+    name: T001
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%TKA01'
     action:
@@ -708,8 +705,8 @@ rules:
         LOGSYSTEM: Logical_System__LOGSYSTEM
         PHINR: Profit_center_area__PHINR
         BPHINR: Standard_Hierarchy_Area__BPHINR
-  - name: CSKS
-    actionType: RENAME_COLUMN
+    name: TKA01
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CSKS'
     action:
@@ -799,8 +796,8 @@ rules:
         JV_OTYPE: Joint_Venture_Object_Type__JV_OTYPE
         VERAK: Person_Responsible__VERAK
         NAME1: Name__NAME1
-  - name: CSKT
-    actionType: RENAME_COLUMN
+    name: CSKS
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CSKT'
     action:
@@ -814,8 +811,8 @@ rules:
         KOSTL: Cost_Center__KOSTL
         KTEXT: General_Name__KTEXT
         MCTXT: Description_of_merchant_ID_of_credit_card_company__MCTXT
-  - name: CSKA
-    actionType: RENAME_COLUMN
+    name: CSKT
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CSKA'
     action:
@@ -830,8 +827,8 @@ rules:
         ERSDA: Created_On__ERSDA
         KSTSN: Cost_Element__KSTSN
         FUNC_AREA: Functional_Area__FUNC_AREA
-  - name: KNB1
-    actionType: RENAME_COLUMN
+    name: CSKA
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%KNB1'
     action:
@@ -919,8 +916,8 @@ rules:
         ERDAT: Record_Created_On__ERDAT
         PERNR: Personnel_Number__PERNR
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: SKA1
-    actionType: RENAME_COLUMN
+    name: KNB1
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%SKA1'
     action:
@@ -948,8 +945,8 @@ rules:
         GLACCOUNT_SUBTYPE: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
         MAIN_SAKNR: Bank_Reconciliation_Account__MAIN_SAKNR
         LAST_CHANGED_TS: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
-  - name: SKB1
-    actionType: RENAME_COLUMN
+    name: SKA1
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%SKB1'
     action:
@@ -1000,8 +997,8 @@ rules:
         XLGCLR: Open_Item_Management_by_Ledger_Group__XLGCLR
         ERDAT: Record_Created_On__ERDAT
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: KNA1
-    actionType: RENAME_COLUMN
+    name: SKB1
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%KNA1'
     action:
@@ -1259,8 +1256,8 @@ rules:
         ERDAT: Record_Created_On__ERDAT
         AEDAT: Last_Changed_On__AEDAT
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: FAGLFLEXA
-    actionType: RENAME_COLUMN
+    name: KNA1
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%FAGLFLEXA'
     action:
@@ -1314,8 +1311,8 @@ rules:
         USNAM: User_Name__USNAM
         TIMESTAMP: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__TIMESTAMP
         _DATAAGING: Data_Filter_Value_for_Data_Aging___DATAAGING
-  - name: T880
-    actionType: RENAME_COLUMN
+    name: FAGLFLEXA
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T880'
     action:
@@ -1342,8 +1339,8 @@ rules:
         CURR: Local_Currency__CURR
         MCLNT: Master_data_client__MCLNT
         NAME1: Name__NAME1
-  - name: T001W
-    actionType: RENAME_COLUMN
+    name: T880
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T001W'
     action:
@@ -1417,8 +1414,8 @@ rules:
         VLFKZ: Plant_category__VLFKZ
         KORDB: Indicator_Source_list_requirement__KORDB
         NAME1: Name__NAME1
-  - name: CEPC
-    actionType: RENAME_COLUMN
+    name: T001W
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CEPC'
     action:
@@ -1473,8 +1470,8 @@ rules:
         ABTEI: Department__ABTEI
         VERAK: Person_Responsible__VERAK
         NAME1: Name__NAME1
-  - name: LFA1
-    actionType: RENAME_COLUMN
+    name: CEPC
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%LFA1'
     action:
@@ -1678,8 +1675,8 @@ rules:
         ERDAT: Record_Created_On__ERDAT
         AEDAT: Last_Changed_On__AEDAT
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: CEPCT
-    actionType: RENAME_COLUMN
+    name: LFA1
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CEPCT'
     action:
@@ -1693,8 +1690,8 @@ rules:
         SPRAS: Language_Key__SPRAS
         KTEXT: General_Name__KTEXT
         MCTXT: Description_of_merchant_ID_of_credit_card_company__MCTXT
-  - name: ACDOCA
-    actionType: RENAME_COLUMN
+    name: CEPCT
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ACDOCA'
     action:
@@ -2189,8 +2186,8 @@ rules:
         KONZS: Group_key__KONZS
         ACDOC_COPA_EEW_DUMMY_PA: Dummy_function_in_length_1__ACDOC_COPA_EEW_DUMMY_PA
         DUMMY_MRKT_SGMNT_EEW_PS: Custom_Fields_Dummy_for_Use_in_Extension_Includes__DUMMY_MRKT_SGMNT_EEW_PS
-  - name: LFB1
-    actionType: RENAME_COLUMN
+    name: ACDOCA
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%LFB1'
     action:
@@ -2295,8 +2292,8 @@ rules:
         ERDAT: Record_Created_On__ERDAT
         PERNR: Personnel_Number__PERNR
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: SKAT
-    actionType: RENAME_COLUMN
+    name: LFB1
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%SKAT'
     action:
@@ -2310,8 +2307,8 @@ rules:
         KTOPL: Chart_of_Accounts__KTOPL
         SPRAS: Language_Key__SPRAS
         MANDT: Client__MANDT
-  - name: ANEA
-    actionType: RENAME_COLUMN
+    name: SKAT
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANEA'
     action:
@@ -2344,8 +2341,8 @@ rules:
         ANLN2: Asset_Subnumber__ANLN2
         BUKRS: Company_Code__BUKRS
         GJAHR: Fiscal_Year__GJAHR
-  - name: ANEK
-    actionType: RENAME_COLUMN
+    name: ANEA
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANEK'
     action:
@@ -2402,8 +2399,8 @@ rules:
         BUDAT: Posting_Date_in_the_Document__BUDAT
         AEDAT: Last_Changed_On__AEDAT
         GJAHR: Fiscal_Year__GJAHR
-  - name: ANKT
-    actionType: RENAME_COLUMN
+    name: ANEK
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANKT'
     action:
@@ -2417,8 +2414,8 @@ rules:
         TXK50: Asset_class_description__TXK50
         TXA50: Asset_Description__TXA50
         SPRAS: Language_Key__SPRAS
-  - name: ANLB
-    actionType: RENAME_COLUMN
+    name: ANKT
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANLB'
     action:
@@ -2474,8 +2471,8 @@ rules:
         ERDAT: Record_Created_On__ERDAT
         AEDAT: Last_Changed_On__AEDAT
         ERNAM: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-  - name: ANLH
-    actionType: RENAME_COLUMN
+    name: ANLB
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANLH'
     action:
@@ -2489,8 +2486,8 @@ rules:
         ANLHTXT: Asset_Main_Number_Text__ANLHTXT
         BUKRS: Company_Code__BUKRS
         LUNTN: Last_Subnumber_Assigned_to_this_Main_Number__LUNTN
-  - name: ANLP
-    actionType: RENAME_COLUMN
+    name: ANLH
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANLP'
     action:
@@ -2552,8 +2549,8 @@ rules:
         AFBNR: Sequence_Number_of_Depreciation_Posting_Run_in_the_Period__AFBNR
         BELNR: Document_Number_of_a_Sepreciation_Posting_Document__BELNR
         GJAHR: Fiscal_Year__GJAHR
-  - name: ANLZ
-    actionType: RENAME_COLUMN
+    name: ANLP
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%ANLZ'
     action:
@@ -2600,8 +2597,8 @@ rules:
         KOSTLV: Cost_Center_Responsible_for_Asset__KOSTLV
         PERNR: Personnel_Number__PERNR
         PLAN1: No_Longer_Used__PLAN1
-  - name: T090
-    actionType: RENAME_COLUMN
+    name: ANLZ
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T090'
     action:
@@ -2635,8 +2632,8 @@ rules:
         MANDT: Client__MANDT
         MINPRZ: Minimum_Percentage_Rate__MINPRZ
         MAXPRZ: Maximum_Percentage_Rate__MAXPRZ
-  - name: T093B
-    actionType: RENAME_COLUMN
+    name: T090
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T093B'
     action:
@@ -2664,8 +2661,8 @@ rules:
         PERIV: Fiscal_Year_Variant__PERIV
         WAERS: Currency_Key__WAERS
         BUKRS: Company_Code__BUKRS
-  - name: T095
-    actionType: RENAME_COLUMN
+    name: T093B
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T095'
     action:
@@ -2696,8 +2693,8 @@ rules:
         KTOPL: Chart_of_Accounts__KTOPL
         KTOGR: Account_Determination__KTOGR
         KTVERK: G_L_acct_for_costs_of_sale__KTVERK
-  - name: TABA
-    actionType: RENAME_COLUMN
+    name: T095
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%TABA'
     action:
@@ -2715,8 +2712,8 @@ rules:
         BUKRS: Company_Code__BUKRS
         AFBLGJ: Fiscal_Year_of_Last_Depreciation_Posting__AFBLGJ
         AFBLPE: Period_in_Which_Last_Depreciation_Was_Posted__AFBLPE
-  - name: T093T
-    actionType: RENAME_COLUMN
+    name: TABA
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T093T'
     action:
@@ -2728,8 +2725,8 @@ rules:
         MANDT: Client__MANDT
         AFBTXT: Name_of_Depreciation_Area__AFBTXT
         SPRAS: Language_Key__SPRAS
-  - name: FAAT_DOC_IT
-    actionType: RENAME_COLUMN
+    name: T093T
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%FAAT_DOC_IT'
     action:
@@ -2823,8 +2820,8 @@ rules:
         BUKRS: Company_Code__BUKRS
         BUDAT: Posting_Date_in_the_Document__BUDAT
         GJAHR: Fiscal_Year__GJAHR
-  - name: T093S
-    actionType: RENAME_COLUMN
+    name: FAAT_DOC_IT
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%T093S'
     action:
@@ -2837,8 +2834,8 @@ rules:
         LNRFLD: Sequence_number_of_value_field_in_derived_depreciation_area__LNRFLD
         TEXTK: Public_holidays_short_text__TEXTK
         MANDT: Client__MANDT
-  - name: TKA02
-    actionType: RENAME_COLUMN
+    name: T093S
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%TKA02'
     action:
@@ -2848,8 +2845,8 @@ rules:
         GSBER: Business_Area__GSBER
         KOKRS: Controlling_Area__KOKRS
         BUKRS: Company_Code__BUKRS
-  - name: COEJ
-    actionType: RENAME_COLUMN
+    name: TKA02
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%COEJ'
     action:
@@ -3054,8 +3051,8 @@ rules:
         MBG014: Total_quantity_entered__MBG014
         MBG015: Total_quantity_entered__MBG015
         MBG016: Total_quantity_entered__MBG016
-  - name: COEP
-    actionType: RENAME_COLUMN
+    name: COEJ
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%COEP'
     action:
@@ -3176,8 +3173,8 @@ rules:
         PPSPNR: Partner_Work_Breakdown_Structure_Element__PPSPNR
         PPSPID: Partner_Project__PPSPID
         PVBELN: Number_of_Partner_Sales_Order__PVBELN
-  - name: CSKU
-    actionType: RENAME_COLUMN
+    name: COEP
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CSKU'
     action:
@@ -3190,8 +3187,8 @@ rules:
         KTEXT: General_Name__KTEXT
         MCTXT: Description_of_merchant_ID_of_credit_card_company__MCTXT
         LTEXT: Long_Text__LTEXT
-  - name: CSKB
-    actionType: RENAME_COLUMN
+    name: CSKU
+  - actionType: RENAME_COLUMN
     scope:
       whereTableName: '%CSKB'
     action:
@@ -3217,6 +3214,4 @@ rules:
         PLAOR: Indicator_for_the_Planning_Location__PLAOR
         DEAKT: Deactivation_Date__DEAKT
         EIGEN: Cost_element_attributes__EIGEN
-modifiedByAi:
-  lastUpdated: '2026-11-25T10:10:30.000Z'
-  model: Claude Opus 5
+    name: CSKB

@@ -1,0 +1,6 @@
+properties:
+  id: customer_master_company_code__knb1-orol
+  name: Customer_Master_Company_Code__KNB1
+  inputDatasets:
+    - datasetId: knb1
+      taskId: onboarding_lake_landing-zylm

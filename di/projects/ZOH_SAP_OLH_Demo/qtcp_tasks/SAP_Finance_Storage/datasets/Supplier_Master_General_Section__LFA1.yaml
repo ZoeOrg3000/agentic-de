@@ -1,0 +1,16 @@
+properties:
+  id: supplier_master_general_section__lfa1-orom
+  name: Supplier_Master_General_Section__LFA1
+  inputDatasets:
+    - datasetId: lfa1
+      taskId: onboarding_lake_landing-zylm
+transformations:
+  columnTransformations:
+    - action: KEEP
+      columnName: Is_an_individual_under_18_and_payment_does_not_exceed_$350__AU_IND_UNDER_18
+      newColumnName: Is_an_individual_under_18_and_payment_does_not_exceed_350__AU_IND_UNDER_18
+      nullable: false
+    - action: KEEP
+      columnName: The_payment_does_not_exceed_$75_excl_GST__AU_PAYMENT_NOT_EXCEED_75
+      newColumnName: The_payment_does_not_exceed_75_excl_GST__AU_PAYMENT_NOT_EXCEED_75
+      nullable: false

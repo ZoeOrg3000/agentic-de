@@ -1,0 +1,9 @@
+properties:
+  id: coej
+  name: COEJ
+transformations:
+  newTableName: CO_Object_Line_Items_by_Fiscal_Year__COEJ
+sourceTable:
+  schema: '{{task.onboarding_lake_landing-zylm:null$_$SAPHANADB.schema}}'
+  type: TABLE
+  name: COEJ

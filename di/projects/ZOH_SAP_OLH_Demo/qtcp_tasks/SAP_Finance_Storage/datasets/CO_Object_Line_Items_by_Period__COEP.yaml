@@ -1,0 +1,12 @@
+properties:
+  id: co_object_line_items_by_period__coep-oro4
+  name: CO_Object_Line_Items_by_Period__COEP
+  inputDatasets:
+    - datasetId: coep
+      taskId: onboarding_lake_landing-zylm
+transformations:
+  columnTransformations:
+    - action: KEEP
+      columnName: Indicator_controls_X_=_activity__=_element__VRGNG
+      newColumnName: Indicator_controls_X_activity_element__VRGNG
+      nullable: false

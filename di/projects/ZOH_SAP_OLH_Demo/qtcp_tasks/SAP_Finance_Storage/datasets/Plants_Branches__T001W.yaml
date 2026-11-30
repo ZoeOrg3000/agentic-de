@@ -1,0 +1,6 @@
+properties:
+  id: plants_branches__t001w-oros
+  name: Plants_Branches__T001W
+  inputDatasets:
+    - datasetId: t001w
+      taskId: onboarding_lake_landing-zylm

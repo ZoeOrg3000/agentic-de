@@ -1,0 +1,6 @@
+properties:
+  id: general_ledger_actual_line_items__faglflexa-oroj
+  name: General_Ledger_Actual_Line_Items__FAGLFLEXA
+  inputDatasets:
+    - datasetId: faglflexa
+      taskId: onboarding_lake_landing-zylm

@@ -1,0 +1,6 @@
+properties:
+  id: company_code_ledger_assignment__t882-oroz
+  name: Company_Code_Ledger_Assignment__T882
+  inputDatasets:
+    - datasetId: t882
+      taskId: onboarding_lake_landing-zylm

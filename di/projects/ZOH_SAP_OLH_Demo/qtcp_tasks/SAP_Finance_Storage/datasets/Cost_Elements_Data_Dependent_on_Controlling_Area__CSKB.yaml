@@ -1,0 +1,6 @@
+properties:
+  id: cost_elements_data_dependent_on_controlling_area__cskb-oro5
+  name: Cost_Elements_Data_Dependent_on_Controlling_Area__CSKB
+  inputDatasets:
+    - datasetId: cskb
+      taskId: onboarding_lake_landing-zylm

@@ -1,0 +1,6 @@
+properties:
+  id: cost_center_texts__cskt-oroh
+  name: Cost_Center_Texts__CSKT
+  inputDatasets:
+    - datasetId: cskt
+      taskId: onboarding_lake_landing-zylm

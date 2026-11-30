@@ -1,0 +1,6 @@
+properties:
+  id: profit_center_master_data_table__cepc-orod
+  name: Profit_Center_Master_Data_Table__CEPC
+  inputDatasets:
+    - datasetId: cepc
+      taskId: onboarding_lake_landing-zylm

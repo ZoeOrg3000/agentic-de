@@ -1,0 +1,6 @@
+properties:
+  id: controlling_areas__tka01-oro1
+  name: Controlling_Areas__TKA01
+  inputDatasets:
+    - datasetId: tka01
+      taskId: onboarding_lake_landing-zylm
