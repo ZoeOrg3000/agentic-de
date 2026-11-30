@@ -1,3 +1,0 @@
-includePatterns:
-  - sourceTask: onboarding_lake_landing-zylm
-    tablePattern: '%'
