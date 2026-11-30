@@ -6,7 +6,7 @@ rules:
         CSKB: Cost_Elements_Data_Dependent_on_Controlling_Area__CSKB
         CSKU: Cost_Element_Texts__CSKU
         COEP: CO_Object_Line_Items_by_Period__COEP
-        COEJ: CO_Object_Line Items_by_Fiscal_Year__COEJ
+        COEJ: CO_Object_Line_Items_by_Fiscal_Year__COEJ
         T093S: Value_Field_Names_for_Depreciation_Areas__T093S
         FAAT_DOC_IT: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
         T093T: Names_for_real_and_derived_depreciation_areas__T093T
@@ -349,7 +349,7 @@ rules:
         AIMMO: Indicator_Real_Estate__AIMMO
         EHWZU: Date_of_last_notice_of_assessment__EHWZU
         GRUVO: Land_Register_of__GRUVO
-        AUFLA: Foreign_Payments_Netherlands;_Ordering_Party_Ctry_Reg__AUFLA
+        AUFLA: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
         GREIN: Land_Register_Entry_on__GREIN
         LVDAT: Leasing_agreement_date__LVDAT
         LEABG: Lease_start_date__LEABG
@@ -1503,11 +1503,11 @@ rules:
         J_SC_CAPITAL: Capital_Amount__J_SC_CAPITAL
         SC_CAPITAL: Capital_Amount__SC_CAPITAL
         BORGR_YEAUN: Annual_Repetition_of_Date_Limit__BORGR_YEAUN
-        AU_IND_UNDER_18: Is_an_individual_under_18_and_payment_does_not_exceed_$350__AU_IND_UNDER_18
+        AU_IND_UNDER_18: Is_an_individual_under_18_and_payment_does_not_exceed_350__AU_IND_UNDER_18
         AU_PARTNER_WITHOUT_GAIN: The_supply_is_made_by_an_individual_without_gain__AU_PARTNER_WITHOUT_GAIN
         AU_WHOLLY_INP_TAXED: The_supply_that_the_payment_relates_to_is_wholly_input_taxed__AU_WHOLLY_INP_TAXED
         AU_CARRYING_ENT: Is_payer_making_payment_in_course_of_carrying_on_enterprise__AU_CARRYING_ENT
-        AU_PAYMENT_NOT_EXCEED_75: The_payment_does_not_exceed_$75_excl_GST__AU_PAYMENT_NOT_EXCEED_75
+        AU_PAYMENT_NOT_EXCEED_75: The_payment_does_not_exceed_75_excl_GST__AU_PAYMENT_NOT_EXCEED_75
         AU_PAYMENT_EXEMPT: The_whole_of_the_payment_is_exempt_income__AU_PAYMENT_EXEMPT
         AU_PRIVATE_HOBBY: An_activity_done_as_a_private_recreational_pursuit__AU_PRIVATE_HOBBY
         AU_NOT_ENTITLED_ABN: The_supplier_is_not_entitled_to_an_ABN__AU_NOT_ENTITLED_ABN
@@ -1784,7 +1784,7 @@ rules:
         RRCTY: Record_Type__RRCTY
         RMVCT: Transaction_type__RMVCT
         VORGN: Transaction_Type_for_General_Ledger__VORGN
-        VRGNG: Indicator_controls_X_=_activity__=_element__VRGNG
+        VRGNG: Indicator_controls_X_activity_element__VRGNG
         BTTYPE: Business_Transaction_Category__BTTYPE
         CBTTYPE: Business_Transaction_Type__CBTTYPE
         CLOSINGSTEP: Closing_step__CLOSINGSTEP
@@ -2871,7 +2871,7 @@ rules:
         PAROB: Partner_Object__PAROB
         PBUDGET_PD: FM_Partner_Budget_Period__PBUDGET_PD
         HRKFT: Origin_Group_as_Subdivision_of_Cost_Element__HRKFT
-        VRGNG: Indicator_controls_X_=_activity__=_element__VRGNG
+        VRGNG: Indicator_controls_X_activity_element__VRGNG
         TWAER: Transaction_Currency__TWAER
         MANDT: Client__MANDT
         BUDGET_PD: Budget_Period__BUDGET_PD
@@ -3091,7 +3091,7 @@ rules:
         BW_REFBZ: Posting_Row_in_Operative_Version__BW_REFBZ
         GKONT: Offsetting_Account_Number__GKONT
         GKOAR: Offsetting_Account_Type__GKOAR
-        VRGNG: Indicator_controls_X_=_activity__=_element__VRGNG
+        VRGNG: Indicator_controls_X_activity_element__VRGNG
         PAROB: Partner_Object__PAROB
         PAROB1: Partner_object_always_filled__PAROB1
         USPOB: Source_Object_Cost_Center_Activity_Type__USPOB
@@ -3215,3 +3215,6 @@ rules:
         DEAKT: Deactivation_Date__DEAKT
         EIGEN: Cost_element_attributes__EIGEN
     name: CSKB
+modifiedByAi:
+  lastUpdated: '2026-11-30T13:18:01.000Z'
+  model: Claude Opus 5.5

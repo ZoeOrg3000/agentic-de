@@ -4,9 +4,6 @@ properties:
   inputDatasets:
     - datasetId: anla
       taskId: onboarding_lake_landing-zylm
-transformations:
-  columnTransformations:
-    - action: KEEP
-      columnName: Foreign_Payments_Netherlands;_Ordering_Party_Ctry_Reg__AUFLA
-      newColumnName: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
-      nullable: false
+modifiedByAi:
+  lastUpdated: '2026-11-30T13:18:01.000Z'
+  model: Claude Opus 5.5

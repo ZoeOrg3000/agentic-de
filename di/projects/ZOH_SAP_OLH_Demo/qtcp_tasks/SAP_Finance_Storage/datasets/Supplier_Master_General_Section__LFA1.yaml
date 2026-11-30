@@ -4,13 +4,6 @@ properties:
   inputDatasets:
     - datasetId: lfa1
       taskId: onboarding_lake_landing-zylm
-transformations:
-  columnTransformations:
-    - action: KEEP
-      columnName: Is_an_individual_under_18_and_payment_does_not_exceed_$350__AU_IND_UNDER_18
-      newColumnName: Is_an_individual_under_18_and_payment_does_not_exceed_350__AU_IND_UNDER_18
-      nullable: false
-    - action: KEEP
-      columnName: The_payment_does_not_exceed_$75_excl_GST__AU_PAYMENT_NOT_EXCEED_75
-      newColumnName: The_payment_does_not_exceed_75_excl_GST__AU_PAYMENT_NOT_EXCEED_75
-      nullable: false
+modifiedByAi:
+  lastUpdated: '2026-11-30T13:18:01.000Z'
+  model: Claude Opus 5.5

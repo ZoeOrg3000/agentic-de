@@ -1,0 +1,9 @@
+properties:
+  id: co_object_line_items_by_fiscal_year__coej-oro3
+  name: CO_Object_Line_Items_by_Fiscal_Year__COEJ
+  inputDatasets:
+    - datasetId: coej
+      taskId: onboarding_lake_landing-zylm
+modifiedByAi:
+  lastUpdated: '2026-11-30T13:18:01.000Z'
+  model: Claude Opus 5.5
