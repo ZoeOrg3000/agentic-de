@@ -1,0 +1,12 @@
+properties:
+  name: ProfitCenter Dimension
+  id: profitcenter_dimension-1207
+  inputDatasets:
+    - taskId: dimensions-6155
+      datasetId: profitcenter_dimension-9496
+      name: ProfitCenter Dimension
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

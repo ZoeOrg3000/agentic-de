@@ -1,0 +1,12 @@
+properties:
+  name: UniversalJournalHeader
+  id: universaljournalheader-2249
+  inputDatasets:
+    - taskId: facts-2473
+      datasetId: universaljournalheader-4773
+      name: UniversalJournalHeader
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,321 @@
+properties:
+  name: AccountsPayables
+  id: accountspayables-9935
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: universal_journal_entry_line_items__acdoca-riyv
+      name: Universal_Journal_Entry_Line_Items__ACDOCA
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Ledger__RLDNR
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Company_Code__RBUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Fiscal_Year__GJAHR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Document_line__DOCLN
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Fiscal_year__RYEAR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Number_of_an_Accounting_Document__BELNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Account_type__KOART
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_Center__PRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Chart_of_Accounts__KTOPL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Number_of_Supplier__LIFNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Offsetting_Account_Number__GKONT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Key__RTCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_key_of_the_original_transaction_currency__RWCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code_Currency__RHCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Global_Currency__RKCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Number__RACCT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Balance_Transaction_Currency__TSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Transaction_Currency__WSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Company_Code_Currency__HSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Global_Currency__KSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Debit_Credit_Indicator__DRCRK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Material_Number__MATNR
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Customer_Number__KUNNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Functional_Currency__RFCCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Functional_Currency__FCSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Date_in_the_Document__BUDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Date_in_Document__BLDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Type__BLART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Center__RCNTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Bill_to_Party__KUNRE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Ship_to_Party__KUNWE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Original_cost_center__UKOSTL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          "Ledger__RLDNR",
+          "Company_Code__RBUKRS",
+          "Fiscal_Year__GJAHR",
+          "Document_line__DOCLN",
+          "Fiscal_year__RYEAR",
+          "Document_Number_of_an_Accounting_Document__BELNR",
+          "Account_type__KOART",
+          "Profit_Center__PRCTR",
+          "Controlling_Area__KOKRS",
+          "Chart_of_Accounts__KTOPL",
+          "Account_Number_of_Supplier__LIFNR",
+          "Offsetting_Account_Number__GKONT",
+          "Currency_Key__RTCUR",
+          "Currency_key_of_the_original_transaction_currency__RWCUR",
+          "Company_Code_Currency__RHCUR",
+          "Global_Currency__RKCUR",
+          "Account_Number__RACCT",
+          "Amount_in_Balance_Transaction_Currency__TSL",
+          "Amount_in_Transaction_Currency__WSL",
+          "Amount_in_Company_Code_Currency__HSL",
+          "Amount_in_Global_Currency__KSL",
+          "Debit_Credit_Indicator__DRCRK",
+          "Material_Number__MATNR",
+          "Customer_Number__KUNNR",
+          "Functional_Currency__RFCCUR",
+          "Amount_in_Functional_Currency__FCSL",
+          "Posting_Date_in_the_Document__BUDAT",
+          "Document_Date_in_Document__BLDAT",
+          "Document_Type__BLART",
+          "Cost_Center__RCNTR",
+          "Bill_to_Party__KUNRE",
+          "Ship_to_Party__KUNWE",
+          "Original_cost_center__UKOSTL"
+        FROM ${Universal_Journal_Entry_Line_Items__ACDOCA}
+        WHERE "Account_type__KOART" = 'K'
+      alias:
+        - name: Universal_Journal_Entry_Line_Items__ACDOCA
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$universal_journal_entry_line_items__acdoca-riyv'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

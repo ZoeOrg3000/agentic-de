@@ -1,0 +1,4424 @@
+properties:
+  name: UniversalJournal
+  id: universaljournal-2886
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: universal_journal_entry_line_items__acdoca-riyv
+      name: Universal_Journal_Entry_Line_Items__ACDOCA
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Ledger__RLDNR
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Company_Code__RBUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Fiscal_Year__GJAHR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Document_Number_of_an_Accounting_Document__BELNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Document_line__DOCLN
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Fiscal_year__RYEAR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Ledger_specific_Accounting_Document_Number__DOCNR_LD
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Record_Type__RRCTY
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_type__RMVCT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_Type_for_General_Ledger__VORGN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Transaction_Category__BTTYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_procedure__AWTYP
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_system_of_source_document__AWSYS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_Organizational_Units__AWORG
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_document_number__AWREF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_Document_Line_Item__AWITEM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_of_Reference_Document_Line_Items__AWITGRP
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Item_is_Reversing_Another_Item__XREVERSING
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Item_is_Reversed__XREVERSED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_True_reversal_ie_cancellation__XTRUEREV
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 0
+      - name: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Document_Reference_Transaction__PREC_AWTYP
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System_of_Preceding_Reference_Document__PREC_AWSYS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Document_Reference_Document_Number__PREC_AWREF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Reference_Document_Line_Item__PREC_AWITEM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: ID_of_multiple_Preceding_Document_References__PREC_AWMULT
+        datatype:
+          type: BYTES
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Secondary_journal_entry__XSECONDARY
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Key__RTCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_key_of_the_original_transaction_currency__RWCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code_Currency__RHCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Global_Currency__RKCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_1__ROCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_2__RVCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_3__RBCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Store_third_currency__RCCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_5__RDCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_6__RECUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_7__RFCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_8__RGCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CO_Object_Currency__RCO_OCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Unit_of_measure__RUNIT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Unit_of_Measure_for_Valuation_Quantity__RVUNIT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Unit_of_Measure_for_Reference_Quantity__RRUNIT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Unit_of_Measure_for_Inventory_Quantity__RIUNIT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_Unit_of_Measure_1__QUNIT1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_Unit_of_Measure_2__QUNIT2
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_Unit_of_Measure_3__QUNIT3
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Unit_of_Measure__CO_MEINH
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Number__RACCT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Center__RCNTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_Center__PRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Functional_Area__RFAREA
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Area__RBUSA
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sender_cost_center__SCNTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Profit_Center__PPRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Functional_Area__SFAREA
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Trading_partners_business_area__SBUSA
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_ID_of_Trading_Partner__RASSC
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Segment_for_Segmental_Reporting__PSEGMENT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Balance_Transaction_Currency__TSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Transaction_Currency__WSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Valuation_Amount_in_Transaction_Currency__WSL2
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_Center_Valuation_Amount_in_Transaction_Currency__WSL3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Company_Code_Currency__HSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Global_Currency__KSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_1__OSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_2__VSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_3__BSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_4__CSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_5__DSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_6__ESL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_7__FSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_8__GSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fixed_Amount_in_Global_Currency__KFSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Valuation_Fixed_Amount_in_Global_Currency__KFSL2
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PrCtr_Valuation_Fixed_Amount_in_Global_Currency__KFSL3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Total_Price_Variance_in_Global_Currency__PSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Valuation_Total_Price_Variance_in_Global_Currency__PSL2
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PrCtr_Valuation_Total_Price_Variance_in_Global_Currency__PSL3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fixed_Price_Variance_in_Global_Currency__PFSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Valuation_Fixed_Price_Variance_in_Global_Currency__PFSL2
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PrCtr_Valuation_Fixed_Price_Variance_in_Global_Currency__PFSL3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_CO_Object_Currency__CO_OSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Inventory_Value_in_Local_Currency__HSALK3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Inventory_Value_in_Group_Currency__KSALK3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Inventory_Value_in_Freely_Defined_Currency_1__OSALK3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Inventory_Value_in_Freely_Defined_Currency_2__VSALK3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Inventory_Value_in_Local_Currency__HSALKV
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Inventory_Value_in_Group_Currency__KSALKV
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Inventory_Value_in_Freely_Defined_Currency_1__OSALKV
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Inventory_Value_in_Freely_Defined_Currency_2__VSALKV
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Moving_Average_Price_in_Local_Currency__HPVPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Moving_Average_Price_in_Group_Currency__KPVPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Moving_Average_Price_in_Another_Currency__OPVPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Moving_Average_Price_in_Fourth_Currency__VPVPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Price_in_Local_Currency__HSTPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Price_in_Group_Currency__KSTPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Price_in_Another_Currency__OSTPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Price_in_Fourth_Currency__VSTPRS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Local_Currency__HSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Group_Currency__KSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_1__OSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_2__VSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Local_Currency__HSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Group_Currency__KSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_1__OSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_2__VSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Value_at_Sales_Price_in_Local_Currency__HVKWRT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Inventory_Value_at_Sales_Price_in_Local_Currency__HVKSAL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Quantity__MSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fixed_quantity__MFSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_quantity__VMSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fixed_valuation_quantity__VMFSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_quantity__RMSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_Quantity_1__QUANT1
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_Quantity_2__QUANT2
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_Quantity_3__QUANT3
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CO_Valuation_Quantity__CO_MEGBTR
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CO_Valuation_Quantity_Fix__CO_MEFBTR
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Total_Valuated_Stock__LBKUM
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 3
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Debit_Credit_Indicator__DRCRK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Period__POPER
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fiscal_Year_Variant__PERIV
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Period_Year__FISCYEARPER
+        datatype:
+          type: WSTRING
+          length: 7
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Date_in_the_Document__BUDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 0
+      - name: Document_Date_in_Document__BLDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 0
+      - name: Document_Type__BLART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 0
+      - name: Number_of_Line_Item_Within_Accounting_Document__BUZEI
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Assignment_number__ZUONR
+        datatype:
+          type: WSTRING
+          length: 18
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Key__BSCHL
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Status__BSTAT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_Category__LINETYPE
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_Key__KTOSL
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subledger_Specific_Line_Item_Type__SLALITTYPE
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_Changed_by_Document_Splitting__XSPLITMOD
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: User_Name__USNAM
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__TIMESTAMP
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 15
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_profit_center_for_elimination_of_internal_business__EPRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_origin_object__RHOART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Chart_of_Accounts__KTOPL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Number_in_the_Local_Chart_of_Accounts__LOKKT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Chart_of_Accounts__KTOP2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_No_of_the_Invoice_to_Which_the_Transaction_Belongs__REBZG
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fiscal_Year_of_the_Relevant_Invoice_for_Credit_Memo__REBZJ
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Line_Item_in_the_Relevant_Invoice__REBZZ
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Follow_On_Document_Type__REBZT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Category_of_Reference_Purchase_Order__RBEST
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Purchasing_Document_Number__EBELN
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_Number_of_Purchasing_Document__EBELP
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sequential_Number_of_Account_Assignment__ZEKKN
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_Text__SGTXT
+        datatype:
+          type: WSTRING
+          length: 50
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sales_Order_Number__KDAUF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_number_in_Sales_Order__KDPOS
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Material_Number__MATNR
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Plant__WERKS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Number_of_Supplier__LIFNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Customer_Number__KUNNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Date_on_which_services_are_rendered__FBUDA
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_type__KOART
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Special_G_L_Indicator__UMSKZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Tax_on_sales_purchases_code__MWSKZ
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Short_Key_for_a_House_Bank__HBKID
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: ID_for_Account_Details__HKTID
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Open_Item_Management__XOPVW
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Clearing_Date__AUGDT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Number_of_the_Clearing_Document__AUGBL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fiscal_Year_of_Clearing_Document__AUGGJ
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Depreciation_Area_Real_or_Derived__AFABE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Main_Asset_Number__ANLN1
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Subnumber__ANLN2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Value_Date__BZDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Transaction_Type__ANBWA
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_Type_Category__MOVCAT
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Period_of_Depreciation__DEPR_PERIOD
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Asset__ANLGR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subnumber_of_Group_Asset__ANLGR2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Distribution_Rule_Group__SETTLEMENT_RULE
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Class__ANLKL
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Determination__KTOGR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Main_Number_Partner_Asset_Transfer__PANL1
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Asset_Subnumber_Transfer__PANL2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Original_Value_Date_of_Transaction__UBZDT_PN
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Post_Complete_Retirement__XVABG_PN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Retirement_Percentage_Rate__PROZS_PN
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 5
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Estimate_Number_Unit_Costing__KALNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Price_control_indicator__VPRSV
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Material_Price_Determination_Control__MLAST
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_of_Special_Stock__KZBWS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Vendor_Stock_Valuation_Indicator__XOBEW
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Special_Stock_Indicator__SOBKZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_Time_Stamp__VTSTAMP
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 21
+          scale: 7
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sales_order_number_of_valuated_sales_order_stock__MAT_KDAUF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sales_Order_Item_of_Valuated_Sales_Order_Stock__MAT_KDPOS
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuated_Sales_Order_Stock_WBS_Element__MAT_PSPNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: WBS_Element_external_of_Valuated_Special_Inventory__MAT_PS_POSID
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuated_Vendor_Stocks__MAT_LIFNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_Type__BWTAR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_area__BWKEY
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Price_Unit_in_Local_Currency__HPEINH
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 5
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Price_Unit_in_Group_Currency__KPEINH
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 5
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Price_Unit_in_Another_Currency__OPEINH
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 5
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Price_Unit_in_Fourth_Currency__VPEINH
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 5
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Original_Process_Category__MLPTYP
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Category_in_Material_Update_Structure__MLCATEG
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Procurement_Alternative_Process__QSBVALT
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Production_Process__QSPROCESS
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_Period__PERART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_in_Material_Ledger_Document__MLPOSNR
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code_in_Sender_System__BUKRS_SENDER
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: General_Ledger_Account_in_Sender_System__RACCT_SENDER
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Assignment_in_Sender_System__ACCAS_SENDER
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Assignment_Type_in_Sender_System__ACCASTY_SENDER
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Object_number_forecast__OBJNR
+        datatype:
+          type: WSTRING
+          length: 22
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_Group_as_Subdivision_of_Cost_Element__HRKFT
+        datatype:
+          type: WSTRING
+          length: 14
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_Group_as_Subdivision_of_Cost_Element__HKGRP
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_object_always_filled__PAROB1
+        datatype:
+          type: WSTRING
+          length: 22
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_of_PAROB_PAROB1_or_type_of_partner_object__PAROBSRC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_Object_Cost_Center_Activity_Type__USPOB
+        datatype:
+          type: WSTRING
+          length: 22
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CO_Debit_Credit_Indicator__CO_BELKZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Debit_Credit_Indicator_Origin__CO_BEKNZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_document_category__BELTP
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Quantity_Is_Incomplete__MUVFLG
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Offsetting_Account_Number__GKONT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Offsetting_Account_Type__GKOAR
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Completed_Indicator_for_Open_Items__ERLKZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Personnel_Number__PERNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profitability_Segment_Number_CO_PA__PAOBJNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Profitability_segm_relevant_for_CO_compatibility__XPAOBJNR_CO_REL
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Object_class_language_independent__SCOPE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System_of_Object__LOGSYSO
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code_of_Partner__PBUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_object_class__PSCOPE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_system_of_partner_object__LOGSYSP
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Strategy_for_Determining_an_Allocation_Price__BWSTRAT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Object_Number_of_Origin_Object__OBJNR_HK
+        datatype:
+          type: WSTRING
+          length: 22
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_Order_Number__AUFNR_ORG
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Original_cost_center__UKOSTL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_activity__ULSTAR
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_Business_Process__UPRZNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_Profit_Center__UPRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Assignment__ACCAS
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Assignment_Category__ACCASTY
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Activity_Type__LSTAR
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Order_Number__AUFNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Order_category__AUTYP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Work_Breakdown_Structure_Element_WBS_Element__PS_PSP_PNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Work_Breakdown_Structure_Element_WBS_Element__PS_POSID
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Project_definition__PS_PSPID
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Network_Number_for_Account_Assignment__NPLNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Network_activity__NPLNR_VORGN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Pointer_to_attendances__PRZNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Object__KSTRG
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Accounting_Indicator__BEMOT
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Resource__RSRCE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Notification_Number__QMNUM
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Operating_concern__ERKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Account_Assignment__PACCAS
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Object_Type__PACCASTY
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_activity__PLSTAR
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_order_number__PAUFNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Order_Category__PAUTYP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Work_Breakdown_Structure_Element__PPS_POSID
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Project__PPS_PSPID
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Number_of_Partner_Sales_Order__PKDAUF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Sales_Order_Item__PKDPOS
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_profitability_segment_number_CO_PA__PPAOBJNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Project_Network__PNPLNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Project_Network_Activity__PNPLNR_VORGN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Business_Process__PPRZNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Cost_Object__PKSTRG
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_first_statistical_account_assignment__CO_ACCASTY_N1
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_second_statistical_account_assignment__CO_ACCASTY_N2
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_third_statistical_account_assignment__CO_ACCASTY_N3
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Item_Number__CO_ZLENR
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Number__CO_BELNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Row__CO_BUZEI
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_CO_item_in_first_additional_valuation__CO_BUZEI1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_CO_item_in_second_additional_valuation__CO_BUZEI2
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_CO_item_in_valuation_view_5__CO_BUZEI5
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_CO_item_in_valuation_view_6__CO_BUZEI6
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_CO_item_in_valuation_view_7__CO_BUZEI7
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Row_of_Reference_Document__CO_REFBZ
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_reference_document_in_first_addl_valuation__CO_REFBZ1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_reference_document_in_second_addl_valuation__CO_REFBZ2
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_reference_document_in_valuation_view_5__CO_REFBZ5
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_reference_document_in_valuation_view_6__CO_REFBZ6
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_row_of_reference_document_in_valuation_view_7__CO_REFBZ7
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Work_Item_ID__WORK_ITEM_ID
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Application_area_ID_Purchasing__ARBID
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Operation_Activity_Number__VORNR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Order_item_number__AUFPS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Suboperation__UVORN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Equipment_Number__EQUNR
+        datatype:
+          type: WSTRING
+          length: 18
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Functional_Location__TPLNR
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Assembly__ISTRU
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Maintenance_activity_type__ILART
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Planning_type_of_object__PLKNZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Priority_Type__ARTPR
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Priority__PRIOK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Number_of_Superior_Order__MAUFNR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Material_Group__MATKL_MM
+        datatype:
+          type: WSTRING
+          length: 9
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Planned_Parts_Work__PLANNED_PARTS_WORK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Billing_Type__FKART
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sales_Organization__VKORG
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Distribution_Channel__VTWEG
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Division__SPART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Product_Sold__MATNR_COPA
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Material_Group__MATKL
+        datatype:
+          type: WSTRING
+          length: 9
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Customer_Group__KDGRP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Country_Region_Key__LAND1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Industry_key__BRSCH
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sales_District__BZIRK
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Bill_to_Party__KUNRE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Ship_to_Party__KUNWE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_key__KONZS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Dummy_function_in_length_1__ACDOC_COPA_EEW_DUMMY_PA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cash_Origin_Company_Code__RE_BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cash_Origin_Account__RE_ACCOUNT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Financial_Management_Area__FIKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 0
+      - name: Funds_Center__FISTL
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Funded_Program__MEASURE
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fund__RFUND
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Grant__RGRANT_NBR
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Period__RBUDGET_PD
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Fund__SFUND
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Grant__SGRANT_NBR
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: FM_Partner_Budget_Period__SBUDGET_PD
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Layout__VNAME
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Equity_group__EGRUP
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Rules_for_Issuing_an_Invoice__RECID
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_account_number__VPTNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Branching_Type__BTYPE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Equity_type__ETYPE
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Production_Month_for_JVA_in_CO__PRODPER
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Entity_Number__SWENR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Building_Number__SGENR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Land_Number_for_BE__SGRNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Number_of_Rental_Unit__SMENR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Real_Estate_Contract_Number__RECNNR
+        datatype:
+          type: WSTRING
+          length: 13
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Charge_Key__SNKSL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Settlement_Unit__SEMPSL
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_date_for_settlement__DABRZ
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Business_Entity_Number__PSWENR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Building_Number__PSGENR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Land_Number__PSGRNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Number_of_Partner_Rental_Unit__PSMENR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Contract_Number__PRECNNR
+        datatype:
+          type: WSTRING
+          length: 13
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Service_Charge_Key__PSNKSL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Settlement_Unit__PSEMPSL
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Reference_Date_for_Settlement__PDABRZ
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Custom_Fields_Dummy_for_Use_in_Extension_Includes__ACDOC_EEW_DUMMY
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Custom_Fields_Dummy_for_Use_in_Extension_Includes__DUMMY_INCL_EEW_COBL
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Follow_up_action_for_this_Universal_Journal_Entry_Line_Item__FUP_ACTION
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_ID_of_migrated_G_L_line_item__MIG_DOCLN
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Data_Filter_Value_for_Data_Aging___DATAAGING
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_Document_Type__SRC_AWTYP
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_Document_System__SRC_AWSYS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Organizational_Unit_of_Source_Document__SRC_AWORG
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_Document_Number__SRC_AWREF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Line_Item_in_Source_Document__SRC_AWITEM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subitem_in_Source_Document__SRC_AWSUBIT
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Commitment__XCOMMITMENT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reason_why_this_item_is_obsolete__OBS_REASON
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_3__BSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_4__CSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_5__DSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_6__ESLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_7__FSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Value_in_Freely_Defined_Currency_8__GSLALT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_3__BSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_4__CSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_5__DSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_6__ESLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_7__FSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: External_Value_in_Freely_Defined_Currency_8__GSLEXT
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Condition_Contract__COCO_NUM
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Project_internal__PS_PRJ_PNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Work_Breakdown_Structure_Element_internal_ID__PPS_PSP_PNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Project_internal_ID__PPS_PRJ_PNR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Custom_Fields_Dummy_for_Use_in_Extension_Includes__DUMMY_MRKT_SGMNT_EEW_PS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Billing_Month__BILLM
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Processing_operational_month__POM
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cutback_Run_ID_Joint_Venture_Accounting__CBRUNID
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 21
+          scale: 7
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: JVA_Activity_Joint_Venture_Accounting__JVACTIVITY
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Venture_Joint_Venture_Accounting__PVNAME
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Equity_Group_Joint_Venture_Accounting__PEGRUP
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Allocation_Sender_Credit_Recovery_Indicator__S_RECIND
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cutback_Account_Joint_Venture_Accounting__CBRACCT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cutback_Cost_Object_Joint_Venture_Accounting__CBOBJNR
+        datatype:
+          type: WSTRING
+          length: 22
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_the_Accrual_Object__ACROBJTYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Identifier_of_the_Accrual_Object__ACROBJ_ID
+        datatype:
+          type: WSTRING
+          length: 32
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Identifier_of_the_Accrual_Subobject__ACRSOBJ_ID
+        datatype:
+          type: WSTRING
+          length: 32
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_the_Item_of_the_Accrual_Subobject__ACRITMTYPE
+        datatype:
+          type: WSTRING
+          length: 11
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_the_Financial_Valuation_Object__VALOBJTYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Identifier_of_the_Financial_Valuation_Object__VALOBJ_ID
+        datatype:
+          type: WSTRING
+          length: 32
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Identifier_of_the_Financial_Valuation_Subobject__VALSOBJ_ID
+        datatype:
+          type: WSTRING
+          length: 32
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Net_Due_Date__NETDT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Risk_Class__RISK_CLASS
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Journal_Entry_Company_Code__PREC_BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Journal_Entry_Fiscal_Year__PREC_GJAHR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Journal_Entry_Document_Number__PREC_BELNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Journal_Entry_Line_Item__PREC_DOCLN
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: UUID_of_Financial_Closing_Run__CLOSING_RUN_ID
+        datatype:
+          type: BYTES
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Translation_Date__WWERT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Balance_Sheet_Valuation_Inventory_Movement_Category__INV_MOV_CATEG
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Document_Type__SERVICE_DOC_TYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Document_ID__SERVICE_DOC_ID
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Document_Item_ID__SERVICE_DOC_ITEM_ID
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Contract_Type__SERVICE_CONTRACT_TYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Contract_ID__SERVICE_CONTRACT_ID
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Service_Contract_Item_ID__SERVICE_CONTRACT_ITEM_ID
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Service_Document_Type__PSERVICE_DOC_TYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Service_Document_ID__PSERVICE_DOC_ID
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Service_Document_Item_ID__PSERVICE_DOC_ITEM_ID
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Overtime_Category__OVERTIMECAT
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Account__BDGT_ACCOUNT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Account_Company_Code__BDGT_ACCOUNT_COCODE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Consumption_Date__BDGT_CNSMPN_DATE
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CC_Fiscal_Period_for_Budget_Consumption_Date__BDGT_CNSMPN_PERIOD
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CC_Fiscal_Year_for_Budget_Consumption_Date__BDGT_CNSMPN_YEAR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Relevant_Indicator__BDGT_RELEVANT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Consumption_Type__BDGT_CNSMPN_TYPE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Consumption_Amount_Type__BDGT_CNSMPN_AMOUNT_TYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Accrual_Value_Date__ACRVALDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: SDM_Version_field_for_ACDOCA__SDM_VERSION
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System_of_Purchasing_Document__EBELN_LOGSYS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Value_date__VALUT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System_of_the_Accrual_Object__ACRLOGSYS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Transaction_Type__CBTTYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Doc_Line_Itm_of_Document_to_Be_Reversed__AWITEM_REV
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Orgl_Change__ORGL_CHANGE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Grant_currency__RGM_OCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Quantity_Type_Code_of_the_Reference_Quantity__RMSL_TYPE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Grant_Amount_in_Grant_Currency__GM_OSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Billing_Period_of_Performance_Start_Date__PEROP_BEG
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Billing_Period_of_Performance_End_Date__PEROP_END
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_Center_Source__PRCTR_DRVTN_SOURCE_TYPE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Tax_Country_Region__TAX_COUNTRY
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_Material_Number__UMATNR
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_G_L_Account_of_a_Variance__VARC_UACCT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Solution_Order_ID__SOLUTION_ORDER_ID
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Solution_Order_Item_ID__SOLUTION_ORDER_ITEM_ID
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Order_Item_Number__PAUFPS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Commitment_Item_No_Longer_in_Use_FM_FIPEX__FIPEX
+        datatype:
+          type: WSTRING
+          length: 24
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sponsored_Program__RSPONSORED_PROG
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Sponsored_Class__RSPONSORED_CLASS
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Validity_Number__RBDGT_VLDTY_NBR
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Number_for_Earmarked_Funds__KBLNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Earmarked_Funds_Document_Item__KBLPOS
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Closing_step__CLOSINGSTEP
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Functional_Currency__RFCCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Functional_Currency__FCSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Consolidation_Unit__RBUNIT
+        datatype:
+          type: WSTRING
+          length: 18
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Consolidation_Unit__RBUPTR
+        datatype:
+          type: WSTRING
+          length: 18
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company__RCOMP
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Consolidation_Chart_of_Accounts__RITCLG
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Consolidation_item__RITEM
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subitem_Category__SITYP
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subitem__SUBIT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Transaction_Type__BWASL_PN
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Prima_Nota_Information_for_BZDAT__BZDAT_PN
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_Posted__ANBTR_PN
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Identification_of_a_Provider_Contract__VTKEY
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_number_of_characteristic_in_variant_table__VTPOS
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Revenue_Accounting_Contract_ID__RA_CONTRACT_ID
+        datatype:
+          type: WSTRING
+          length: 14
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Performance_Obligation_ID__RA_POB_ID
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Identifier_of_the_Accrual_Reference_Object__ACRREFOBJ_ID
+        datatype:
+          type: WSTRING
+          length: 32
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Transaction_Item_Category__BUS_TRANS_ITEM_CATEGORY
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Aging__AGING
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Aging_Increment__AGING_INCRMNT
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_Profitability_Segment__PROF_SEG_TYPE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Variance_Origin_Group__VARC_HKGRP
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Origin_Operation_Number__VORNR_ORG
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Client__RCLNT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_controls_X_activity_element__VRGNG
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          "Ledger__RLDNR",
+          "Company_Code__RBUKRS",
+          "Fiscal_Year__GJAHR",
+          "Document_Number_of_an_Accounting_Document__BELNR",
+          "Document_line__DOCLN",
+          "Fiscal_year__RYEAR",
+          "Ledger_specific_Accounting_Document_Number__DOCNR_LD",
+          "Record_Type__RRCTY",
+          "Transaction_type__RMVCT",
+          "Transaction_Type_for_General_Ledger__VORGN",
+          "Business_Transaction_Category__BTTYPE",
+          "Reference_procedure__AWTYP",
+          "Logical_system_of_source_document__AWSYS",
+          "Reference_Organizational_Units__AWORG",
+          "Reference_document_number__AWREF",
+          "Reference_Document_Line_Item__AWITEM",
+          "Group_of_Reference_Document_Line_Items__AWITGRP",
+          "Partial_Document_to_Be_Balanced_to_Zero__SUBTA",
+          "Indicator_Item_is_Reversing_Another_Item__XREVERSING",
+          "Indicator_Item_is_Reversed__XREVERSED",
+          "Indicator_True_reversal_ie_cancellation__XTRUEREV",
+          "Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV",
+          "Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV",
+          "Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV",
+          "Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV",
+          "Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING",
+          "Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED",
+          "Preceding_Document_Reference_Transaction__PREC_AWTYP",
+          "Logical_System_of_Preceding_Reference_Document__PREC_AWSYS",
+          "Preceding_Document_Reference_Organizational_Units__PREC_AWORG",
+          "Preceding_Document_Reference_Document_Number__PREC_AWREF",
+          "Preceding_Reference_Document_Line_Item__PREC_AWITEM",
+          "Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA",
+          "ID_of_multiple_Preceding_Document_References__PREC_AWMULT",
+          "Secondary_journal_entry__XSECONDARY",
+          "Currency_Key__RTCUR",
+          "Currency_key_of_the_original_transaction_currency__RWCUR",
+          "Company_Code_Currency__RHCUR",
+          "Global_Currency__RKCUR",
+          "Freely_Defined_Currency_1__ROCUR",
+          "Freely_Defined_Currency_2__RVCUR",
+          "Freely_Defined_Currency_3__RBCUR",
+          "Store_third_currency__RCCUR",
+          "Freely_Defined_Currency_5__RDCUR",
+          "Freely_Defined_Currency_6__RECUR",
+          "Freely_Defined_Currency_7__RFCUR",
+          "Freely_Defined_Currency_8__RGCUR",
+          "CO_Object_Currency__RCO_OCUR",
+          "Unit_of_measure__RUNIT",
+          "Unit_of_Measure_for_Valuation_Quantity__RVUNIT",
+          "Unit_of_Measure_for_Reference_Quantity__RRUNIT",
+          "Unit_of_Measure_for_Inventory_Quantity__RIUNIT",
+          "Additional_Unit_of_Measure_1__QUNIT1",
+          "Additional_Unit_of_Measure_2__QUNIT2",
+          "Additional_Unit_of_Measure_3__QUNIT3",
+          "Unit_of_Measure__CO_MEINH",
+          "Account_Number__RACCT",
+          "Cost_Center__RCNTR",
+          "Profit_Center__PRCTR",
+          "Functional_Area__RFAREA",
+          "Business_Area__RBUSA",
+          "Controlling_Area__KOKRS",
+          "Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT",
+          "Sender_cost_center__SCNTR",
+          "Partner_Profit_Center__PPRCTR",
+          "Partner_Functional_Area__SFAREA",
+          "Trading_partners_business_area__SBUSA",
+          "Company_ID_of_Trading_Partner__RASSC",
+          "Partner_Segment_for_Segmental_Reporting__PSEGMENT",
+          "Amount_in_Balance_Transaction_Currency__TSL",
+          "Amount_in_Transaction_Currency__WSL",
+          "Group_Valuation_Amount_in_Transaction_Currency__WSL2",
+          "Profit_Center_Valuation_Amount_in_Transaction_Currency__WSL3",
+          "Amount_in_Company_Code_Currency__HSL",
+          "Amount_in_Global_Currency__KSL",
+          "Amount_in_Freely_Defined_Currency_1__OSL",
+          "Amount_in_Freely_Defined_Currency_2__VSL",
+          "Amount_in_Freely_Defined_Currency_3__BSL",
+          "Amount_in_Freely_Defined_Currency_4__CSL",
+          "Amount_in_Freely_Defined_Currency_5__DSL",
+          "Amount_in_Freely_Defined_Currency_6__ESL",
+          "Amount_in_Freely_Defined_Currency_7__FSL",
+          "Amount_in_Freely_Defined_Currency_8__GSL",
+          "Fixed_Amount_in_Global_Currency__KFSL",
+          "Group_Valuation_Fixed_Amount_in_Global_Currency__KFSL2",
+          "PrCtr_Valuation_Fixed_Amount_in_Global_Currency__KFSL3",
+          "Total_Price_Variance_in_Global_Currency__PSL",
+          "Group_Valuation_Total_Price_Variance_in_Global_Currency__PSL2",
+          "PrCtr_Valuation_Total_Price_Variance_in_Global_Currency__PSL3",
+          "Fixed_Price_Variance_in_Global_Currency__PFSL",
+          "Group_Valuation_Fixed_Price_Variance_in_Global_Currency__PFSL2",
+          "PrCtr_Valuation_Fixed_Price_Variance_in_Global_Currency__PFSL3",
+          "Amount_in_CO_Object_Currency__CO_OSL",
+          "Inventory_Value_in_Local_Currency__HSALK3",
+          "Inventory_Value_in_Group_Currency__KSALK3",
+          "Inventory_Value_in_Freely_Defined_Currency_1__OSALK3",
+          "Inventory_Value_in_Freely_Defined_Currency_2__VSALK3",
+          "Alternative_Inventory_Value_in_Local_Currency__HSALKV",
+          "Alternative_Inventory_Value_in_Group_Currency__KSALKV",
+          "Alternative_Inventory_Value_in_Freely_Defined_Currency_1__OSALKV",
+          "Alternative_Inventory_Value_in_Freely_Defined_Currency_2__VSALKV",
+          "Moving_Average_Price_in_Local_Currency__HPVPRS",
+          "Moving_Average_Price_in_Group_Currency__KPVPRS",
+          "Moving_Average_Price_in_Another_Currency__OPVPRS",
+          "Moving_Average_Price_in_Fourth_Currency__VPVPRS",
+          "Standard_Price_in_Local_Currency__HSTPRS",
+          "Standard_Price_in_Group_Currency__KSTPRS",
+          "Standard_Price_in_Another_Currency__OSTPRS",
+          "Standard_Price_in_Fourth_Currency__VSTPRS",
+          "Alternative_Value_in_Local_Currency__HSLALT",
+          "Alternative_Value_in_Group_Currency__KSLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_1__OSLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_2__VSLALT",
+          "External_Value_in_Local_Currency__HSLEXT",
+          "External_Value_in_Group_Currency__KSLEXT",
+          "External_Value_in_Freely_Defined_Currency_1__OSLEXT",
+          "External_Value_in_Freely_Defined_Currency_2__VSLEXT",
+          "Value_at_Sales_Price_in_Local_Currency__HVKWRT",
+          "Inventory_Value_at_Sales_Price_in_Local_Currency__HVKSAL",
+          "Quantity__MSL",
+          "Fixed_quantity__MFSL",
+          "Valuation_quantity__VMSL",
+          "Fixed_valuation_quantity__VMFSL",
+          "Reference_quantity__RMSL",
+          "Additional_Quantity_1__QUANT1",
+          "Additional_Quantity_2__QUANT2",
+          "Additional_Quantity_3__QUANT3",
+          "CO_Valuation_Quantity__CO_MEGBTR",
+          "CO_Valuation_Quantity_Fix__CO_MEFBTR",
+          "Total_Valuated_Stock__LBKUM",
+          "Debit_Credit_Indicator__DRCRK",
+          "Posting_Period__POPER",
+          "Fiscal_Year_Variant__PERIV",
+          "Period_Year__FISCYEARPER",
+          "Posting_Date_in_the_Document__BUDAT",
+          "Document_Date_in_Document__BLDAT",
+          "Document_Type__BLART",
+          "Number_of_Line_Item_Within_Accounting_Document__BUZEI",
+          "Assignment_number__ZUONR",
+          "Posting_Key__BSCHL",
+          "Document_Status__BSTAT",
+          "Item_Category__LINETYPE",
+          "Transaction_Key__KTOSL",
+          "Subledger_Specific_Line_Item_Type__SLALITTYPE",
+          "Item_Changed_by_Document_Splitting__XSPLITMOD",
+          "User_Name__USNAM",
+          "UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__TIMESTAMP",
+          "Partner_profit_center_for_elimination_of_internal_business__EPRCTR",
+          "Type_of_origin_object__RHOART",
+          "Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE",
+          "Chart_of_Accounts__KTOPL",
+          "Account_Number_in_the_Local_Chart_of_Accounts__LOKKT",
+          "Alternative_Chart_of_Accounts__KTOP2",
+          "Document_No_of_the_Invoice_to_Which_the_Transaction_Belongs__REBZG",
+          "Fiscal_Year_of_the_Relevant_Invoice_for_Credit_Memo__REBZJ",
+          "Line_Item_in_the_Relevant_Invoice__REBZZ",
+          "Follow_On_Document_Type__REBZT",
+          "Category_of_Reference_Purchase_Order__RBEST",
+          "Purchasing_Document_Number__EBELN",
+          "Item_Number_of_Purchasing_Document__EBELP",
+          "Sequential_Number_of_Account_Assignment__ZEKKN",
+          "Item_Text__SGTXT",
+          "Sales_Order_Number__KDAUF",
+          "Item_number_in_Sales_Order__KDPOS",
+          "Material_Number__MATNR",
+          "Plant__WERKS",
+          "Account_Number_of_Supplier__LIFNR",
+          "Customer_Number__KUNNR",
+          "Date_on_which_services_are_rendered__FBUDA",
+          "Account_type__KOART",
+          "Special_G_L_Indicator__UMSKZ",
+          "Tax_on_sales_purchases_code__MWSKZ",
+          "Short_Key_for_a_House_Bank__HBKID",
+          "ID_for_Account_Details__HKTID",
+          "Indicator_Open_Item_Management__XOPVW",
+          "Clearing_Date__AUGDT",
+          "Document_Number_of_the_Clearing_Document__AUGBL",
+          "Fiscal_Year_of_Clearing_Document__AUGGJ",
+          "Depreciation_Area_Real_or_Derived__AFABE",
+          "Main_Asset_Number__ANLN1",
+          "Asset_Subnumber__ANLN2",
+          "Asset_Value_Date__BZDAT",
+          "Asset_Transaction_Type__ANBWA",
+          "Transaction_Type_Category__MOVCAT",
+          "Posting_Period_of_Depreciation__DEPR_PERIOD",
+          "Group_Asset__ANLGR",
+          "Subnumber_of_Group_Asset__ANLGR2",
+          "Distribution_Rule_Group__SETTLEMENT_RULE",
+          "Asset_Class__ANLKL",
+          "Account_Determination__KTOGR",
+          "Main_Number_Partner_Asset_Transfer__PANL1",
+          "Partner_Asset_Subnumber_Transfer__PANL2",
+          "Original_Value_Date_of_Transaction__UBZDT_PN",
+          "Indicator_Post_Complete_Retirement__XVABG_PN",
+          "Asset_Retirement_Percentage_Rate__PROZS_PN",
+          "Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN",
+          "Cost_Estimate_Number_Unit_Costing__KALNR",
+          "Price_control_indicator__VPRSV",
+          "Material_Price_Determination_Control__MLAST",
+          "Valuation_of_Special_Stock__KZBWS",
+          "Vendor_Stock_Valuation_Indicator__XOBEW",
+          "Special_Stock_Indicator__SOBKZ",
+          "Valuation_Time_Stamp__VTSTAMP",
+          "Sales_order_number_of_valuated_sales_order_stock__MAT_KDAUF",
+          "Sales_Order_Item_of_Valuated_Sales_Order_Stock__MAT_KDPOS",
+          "Valuated_Sales_Order_Stock_WBS_Element__MAT_PSPNR",
+          "WBS_Element_external_of_Valuated_Special_Inventory__MAT_PS_POSID",
+          "Valuated_Vendor_Stocks__MAT_LIFNR",
+          "Valuation_Type__BWTAR",
+          "Valuation_area__BWKEY",
+          "Price_Unit_in_Local_Currency__HPEINH",
+          "Price_Unit_in_Group_Currency__KPEINH",
+          "Price_Unit_in_Another_Currency__OPEINH",
+          "Price_Unit_in_Fourth_Currency__VPEINH",
+          "Original_Process_Category__MLPTYP",
+          "Category_in_Material_Update_Structure__MLCATEG",
+          "Procurement_Alternative_Process__QSBVALT",
+          "Production_Process__QSPROCESS",
+          "Type_of_Period__PERART",
+          "Item_in_Material_Ledger_Document__MLPOSNR",
+          "Company_Code_in_Sender_System__BUKRS_SENDER",
+          "General_Ledger_Account_in_Sender_System__RACCT_SENDER",
+          "Account_Assignment_in_Sender_System__ACCAS_SENDER",
+          "Account_Assignment_Type_in_Sender_System__ACCASTY_SENDER",
+          "Object_number_forecast__OBJNR",
+          "Origin_Group_as_Subdivision_of_Cost_Element__HRKFT",
+          "Origin_Group_as_Subdivision_of_Cost_Element__HKGRP",
+          "Partner_object_always_filled__PAROB1",
+          "Source_of_PAROB_PAROB1_or_type_of_partner_object__PAROBSRC",
+          "Source_Object_Cost_Center_Activity_Type__USPOB",
+          "CO_Debit_Credit_Indicator__CO_BELKZ",
+          "Debit_Credit_Indicator_Origin__CO_BEKNZ",
+          "Reference_document_category__BELTP",
+          "Indicator_Quantity_Is_Incomplete__MUVFLG",
+          "Offsetting_Account_Number__GKONT",
+          "Offsetting_Account_Type__GKOAR",
+          "Completed_Indicator_for_Open_Items__ERLKZ",
+          "Personnel_Number__PERNR",
+          "Profitability_Segment_Number_CO_PA__PAOBJNR",
+          "Indicator_Profitability_segm_relevant_for_CO_compatibility__XPAOBJNR_CO_REL",
+          "Object_class_language_independent__SCOPE",
+          "Logical_System_of_Object__LOGSYSO",
+          "Company_Code_of_Partner__PBUKRS",
+          "Partner_object_class__PSCOPE",
+          "Logical_system_of_partner_object__LOGSYSP",
+          "Strategy_for_Determining_an_Allocation_Price__BWSTRAT",
+          "Object_Number_of_Origin_Object__OBJNR_HK",
+          "Origin_Order_Number__AUFNR_ORG",
+          "Original_cost_center__UKOSTL",
+          "Origin_activity__ULSTAR",
+          "Source_Business_Process__UPRZNR",
+          "Origin_Profit_Center__UPRCTR",
+          "Account_Assignment__ACCAS",
+          "Account_Assignment_Category__ACCASTY",
+          "Activity_Type__LSTAR",
+          "Order_Number__AUFNR",
+          "Order_category__AUTYP",
+          "Work_Breakdown_Structure_Element_WBS_Element__PS_PSP_PNR",
+          "Work_Breakdown_Structure_Element_WBS_Element__PS_POSID",
+          "Project_definition__PS_PSPID",
+          "Network_Number_for_Account_Assignment__NPLNR",
+          "Network_activity__NPLNR_VORGN",
+          "Pointer_to_attendances__PRZNR",
+          "Cost_Object__KSTRG",
+          "Accounting_Indicator__BEMOT",
+          "Resource__RSRCE",
+          "Notification_Number__QMNUM",
+          "Operating_concern__ERKRS",
+          "Partner_Account_Assignment__PACCAS",
+          "Partner_Object_Type__PACCASTY",
+          "Partner_activity__PLSTAR",
+          "Partner_order_number__PAUFNR",
+          "Partner_Order_Category__PAUTYP",
+          "Partner_Work_Breakdown_Structure_Element__PPS_POSID",
+          "Partner_Project__PPS_PSPID",
+          "Number_of_Partner_Sales_Order__PKDAUF",
+          "Partner_Sales_Order_Item__PKDPOS",
+          "Partner_profitability_segment_number_CO_PA__PPAOBJNR",
+          "Partner_Project_Network__PNPLNR",
+          "Partner_Project_Network_Activity__PNPLNR_VORGN",
+          "Partner_Business_Process__PPRZNR",
+          "Partner_Cost_Object__PKSTRG",
+          "Type_of_first_statistical_account_assignment__CO_ACCASTY_N1",
+          "Type_of_second_statistical_account_assignment__CO_ACCASTY_N2",
+          "Type_of_third_statistical_account_assignment__CO_ACCASTY_N3",
+          "Document_Item_Number__CO_ZLENR",
+          "Document_Number__CO_BELNR",
+          "Posting_Row__CO_BUZEI",
+          "Posting_row_of_CO_item_in_first_additional_valuation__CO_BUZEI1",
+          "Posting_row_of_CO_item_in_second_additional_valuation__CO_BUZEI2",
+          "Posting_row_of_CO_item_in_valuation_view_5__CO_BUZEI5",
+          "Posting_row_of_CO_item_in_valuation_view_6__CO_BUZEI6",
+          "Posting_row_of_CO_item_in_valuation_view_7__CO_BUZEI7",
+          "Posting_Row_of_Reference_Document__CO_REFBZ",
+          "Posting_row_of_reference_document_in_first_addl_valuation__CO_REFBZ1",
+          "Posting_row_of_reference_document_in_second_addl_valuation__CO_REFBZ2",
+          "Posting_row_of_reference_document_in_valuation_view_5__CO_REFBZ5",
+          "Posting_row_of_reference_document_in_valuation_view_6__CO_REFBZ6",
+          "Posting_row_of_reference_document_in_valuation_view_7__CO_REFBZ7",
+          "Work_Item_ID__WORK_ITEM_ID",
+          "Application_area_ID_Purchasing__ARBID",
+          "Operation_Activity_Number__VORNR",
+          "Order_item_number__AUFPS",
+          "Suboperation__UVORN",
+          "Equipment_Number__EQUNR",
+          "Functional_Location__TPLNR",
+          "Assembly__ISTRU",
+          "Maintenance_activity_type__ILART",
+          "Planning_type_of_object__PLKNZ",
+          "Priority_Type__ARTPR",
+          "Priority__PRIOK",
+          "Number_of_Superior_Order__MAUFNR",
+          "Material_Group__MATKL_MM",
+          "Planned_Parts_Work__PLANNED_PARTS_WORK",
+          "Billing_Type__FKART",
+          "Sales_Organization__VKORG",
+          "Distribution_Channel__VTWEG",
+          "Division__SPART",
+          "Product_Sold__MATNR_COPA",
+          "Material_Group__MATKL",
+          "Customer_Group__KDGRP",
+          "Country_Region_Key__LAND1",
+          "Industry_key__BRSCH",
+          "Sales_District__BZIRK",
+          "Bill_to_Party__KUNRE",
+          "Ship_to_Party__KUNWE",
+          "Group_key__KONZS",
+          "Dummy_function_in_length_1__ACDOC_COPA_EEW_DUMMY_PA",
+          "Cash_Origin_Company_Code__RE_BUKRS",
+          "Cash_Origin_Account__RE_ACCOUNT",
+          "Financial_Management_Area__FIKRS",
+          "Funds_Center__FISTL",
+          "Funded_Program__MEASURE",
+          "Fund__RFUND",
+          "Grant__RGRANT_NBR",
+          "Budget_Period__RBUDGET_PD",
+          "Partner_Fund__SFUND",
+          "Partner_Grant__SGRANT_NBR",
+          "FM_Partner_Budget_Period__SBUDGET_PD",
+          "Layout__VNAME",
+          "Equity_group__EGRUP",
+          "Rules_for_Issuing_an_Invoice__RECID",
+          "Partner_account_number__VPTNR",
+          "Branching_Type__BTYPE",
+          "Equity_type__ETYPE",
+          "Production_Month_for_JVA_in_CO__PRODPER",
+          "Business_Entity_Number__SWENR",
+          "Building_Number__SGENR",
+          "Land_Number_for_BE__SGRNR",
+          "Number_of_Rental_Unit__SMENR",
+          "Real_Estate_Contract_Number__RECNNR",
+          "Service_Charge_Key__SNKSL",
+          "Settlement_Unit__SEMPSL",
+          "Reference_date_for_settlement__DABRZ",
+          "Partner_Business_Entity_Number__PSWENR",
+          "Partner_Building_Number__PSGENR",
+          "Partner_Land_Number__PSGRNR",
+          "Number_of_Partner_Rental_Unit__PSMENR",
+          "Partner_Contract_Number__PRECNNR",
+          "Partner_Service_Charge_Key__PSNKSL",
+          "Partner_Settlement_Unit__PSEMPSL",
+          "Partner_Reference_Date_for_Settlement__PDABRZ",
+          "Custom_Fields_Dummy_for_Use_in_Extension_Includes__ACDOC_EEW_DUMMY",
+          "Custom_Fields_Dummy_for_Use_in_Extension_Includes__DUMMY_INCL_EEW_COBL",
+          "Follow_up_action_for_this_Universal_Journal_Entry_Line_Item__FUP_ACTION",
+          "Source_of_a_migrated_journal_entry_item__MIG_SOURCE",
+          "Item_ID_of_migrated_G_L_line_item__MIG_DOCLN",
+          "Data_Filter_Value_for_Data_Aging___DATAAGING",
+          "Source_Document_Type__SRC_AWTYP",
+          "Source_Document_System__SRC_AWSYS",
+          "Organizational_Unit_of_Source_Document__SRC_AWORG",
+          "Source_Document_Number__SRC_AWREF",
+          "Line_Item_in_Source_Document__SRC_AWITEM",
+          "Subitem_in_Source_Document__SRC_AWSUBIT",
+          "Indicator_Commitment__XCOMMITMENT",
+          "Reason_why_this_item_is_obsolete__OBS_REASON",
+          "Alternative_Value_in_Freely_Defined_Currency_3__BSLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_4__CSLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_5__DSLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_6__ESLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_7__FSLALT",
+          "Alternative_Value_in_Freely_Defined_Currency_8__GSLALT",
+          "External_Value_in_Freely_Defined_Currency_3__BSLEXT",
+          "External_Value_in_Freely_Defined_Currency_4__CSLEXT",
+          "External_Value_in_Freely_Defined_Currency_5__DSLEXT",
+          "External_Value_in_Freely_Defined_Currency_6__ESLEXT",
+          "External_Value_in_Freely_Defined_Currency_7__FSLEXT",
+          "External_Value_in_Freely_Defined_Currency_8__GSLEXT",
+          "Condition_Contract__COCO_NUM",
+          "Project_internal__PS_PRJ_PNR",
+          "Partner_Work_Breakdown_Structure_Element_internal_ID__PPS_PSP_PNR",
+          "Partner_Project_internal_ID__PPS_PRJ_PNR",
+          "Custom_Fields_Dummy_for_Use_in_Extension_Includes__DUMMY_MRKT_SGMNT_EEW_PS",
+          "Billing_Month__BILLM",
+          "Processing_operational_month__POM",
+          "Cutback_Run_ID_Joint_Venture_Accounting__CBRUNID",
+          "JVA_Activity_Joint_Venture_Accounting__JVACTIVITY",
+          "Partner_Venture_Joint_Venture_Accounting__PVNAME",
+          "Partner_Equity_Group_Joint_Venture_Accounting__PEGRUP",
+          "Allocation_Sender_Credit_Recovery_Indicator__S_RECIND",
+          "Cutback_Account_Joint_Venture_Accounting__CBRACCT",
+          "Cutback_Cost_Object_Joint_Venture_Accounting__CBOBJNR",
+          "Type_of_the_Accrual_Object__ACROBJTYPE",
+          "Identifier_of_the_Accrual_Object__ACROBJ_ID",
+          "Identifier_of_the_Accrual_Subobject__ACRSOBJ_ID",
+          "Type_of_the_Item_of_the_Accrual_Subobject__ACRITMTYPE",
+          "Type_of_the_Financial_Valuation_Object__VALOBJTYPE",
+          "Identifier_of_the_Financial_Valuation_Object__VALOBJ_ID",
+          "Identifier_of_the_Financial_Valuation_Subobject__VALSOBJ_ID",
+          "Net_Due_Date__NETDT",
+          "Risk_Class__RISK_CLASS",
+          "Preceding_Journal_Entry_Company_Code__PREC_BUKRS",
+          "Preceding_Journal_Entry_Fiscal_Year__PREC_GJAHR",
+          "Preceding_Journal_Entry_Document_Number__PREC_BELNR",
+          "Preceding_Journal_Entry_Line_Item__PREC_DOCLN",
+          "UUID_of_Financial_Closing_Run__CLOSING_RUN_ID",
+          "Translation_Date__WWERT",
+          "Balance_Sheet_Valuation_Inventory_Movement_Category__INV_MOV_CATEG",
+          "Service_Document_Type__SERVICE_DOC_TYPE",
+          "Service_Document_ID__SERVICE_DOC_ID",
+          "Service_Document_Item_ID__SERVICE_DOC_ITEM_ID",
+          "Service_Contract_Type__SERVICE_CONTRACT_TYPE",
+          "Service_Contract_ID__SERVICE_CONTRACT_ID",
+          "Service_Contract_Item_ID__SERVICE_CONTRACT_ITEM_ID",
+          "Partner_Service_Document_Type__PSERVICE_DOC_TYPE",
+          "Partner_Service_Document_ID__PSERVICE_DOC_ID",
+          "Partner_Service_Document_Item_ID__PSERVICE_DOC_ITEM_ID",
+          "Overtime_Category__OVERTIMECAT",
+          "Budget_Account__BDGT_ACCOUNT",
+          "Budget_Account_Company_Code__BDGT_ACCOUNT_COCODE",
+          "Budget_Consumption_Date__BDGT_CNSMPN_DATE",
+          "CC_Fiscal_Period_for_Budget_Consumption_Date__BDGT_CNSMPN_PERIOD",
+          "CC_Fiscal_Year_for_Budget_Consumption_Date__BDGT_CNSMPN_YEAR",
+          "Budget_Relevant_Indicator__BDGT_RELEVANT",
+          "Budget_Consumption_Type__BDGT_CNSMPN_TYPE",
+          "Budget_Consumption_Amount_Type__BDGT_CNSMPN_AMOUNT_TYPE",
+          "Accrual_Value_Date__ACRVALDAT",
+          "SDM_Version_field_for_ACDOCA__SDM_VERSION",
+          "Logical_System_of_Purchasing_Document__EBELN_LOGSYS",
+          "Value_date__VALUT",
+          "Logical_System_of_the_Accrual_Object__ACRLOGSYS",
+          "Business_Transaction_Type__CBTTYPE",
+          "Reversal_Reference_Doc_Line_Itm_of_Document_to_Be_Reversed__AWITEM_REV",
+          "Orgl_Change__ORGL_CHANGE",
+          "Grant_currency__RGM_OCUR",
+          "Quantity_Type_Code_of_the_Reference_Quantity__RMSL_TYPE",
+          "Grant_Amount_in_Grant_Currency__GM_OSL",
+          "Billing_Period_of_Performance_Start_Date__PEROP_BEG",
+          "Billing_Period_of_Performance_End_Date__PEROP_END",
+          "Profit_Center_Source__PRCTR_DRVTN_SOURCE_TYPE",
+          "Tax_Country_Region__TAX_COUNTRY",
+          "Origin_Material_Number__UMATNR",
+          "Origin_G_L_Account_of_a_Variance__VARC_UACCT",
+          "Solution_Order_ID__SOLUTION_ORDER_ID",
+          "Solution_Order_Item_ID__SOLUTION_ORDER_ITEM_ID",
+          "Partner_Order_Item_Number__PAUFPS",
+          "Commitment_Item_No_Longer_in_Use_FM_FIPEX__FIPEX",
+          "Sponsored_Program__RSPONSORED_PROG",
+          "Sponsored_Class__RSPONSORED_CLASS",
+          "Budget_Validity_Number__RBDGT_VLDTY_NBR",
+          "Document_Number_for_Earmarked_Funds__KBLNR",
+          "Earmarked_Funds_Document_Item__KBLPOS",
+          "Closing_step__CLOSINGSTEP",
+          "Functional_Currency__RFCCUR",
+          "Amount_in_Functional_Currency__FCSL",
+          "Consolidation_Unit__RBUNIT",
+          "Partner_Consolidation_Unit__RBUPTR",
+          "Company__RCOMP",
+          "Consolidation_Chart_of_Accounts__RITCLG",
+          "Consolidation_item__RITEM",
+          "Subitem_Category__SITYP",
+          "Subitem__SUBIT",
+          "Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN",
+          "Asset_Transaction_Type__BWASL_PN",
+          "Prima_Nota_Information_for_BZDAT__BZDAT_PN",
+          "Amount_Posted__ANBTR_PN",
+          "Identification_of_a_Provider_Contract__VTKEY",
+          "Item_number_of_characteristic_in_variant_table__VTPOS",
+          "Revenue_Accounting_Contract_ID__RA_CONTRACT_ID",
+          "Performance_Obligation_ID__RA_POB_ID",
+          "Identifier_of_the_Accrual_Reference_Object__ACRREFOBJ_ID",
+          "Business_Transaction_Item_Category__BUS_TRANS_ITEM_CATEGORY",
+          "Aging__AGING",
+          "Aging_Increment__AGING_INCRMNT",
+          "Type_of_Profitability_Segment__PROF_SEG_TYPE",
+          "Variance_Origin_Group__VARC_HKGRP",
+          "Origin_Operation_Number__VORNR_ORG",
+          "Client__RCLNT",
+          "Indicator_controls_X_activity_element__VRGNG"
+        FROM ${Universal_Journal_Entry_Line_Items__ACDOCA}
+      alias:
+        - name: Universal_Journal_Entry_Line_Items__ACDOCA
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$universal_journal_entry_line_items__acdoca-riyv'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

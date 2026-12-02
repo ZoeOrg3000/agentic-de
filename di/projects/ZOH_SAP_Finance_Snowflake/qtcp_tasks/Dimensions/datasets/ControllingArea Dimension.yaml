@@ -1,0 +1,491 @@
+properties:
+  name: ControllingArea Dimension
+  id: controllingarea_dimension-1218
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: controlling_areas__tka01-riyi
+      name: Controlling_Areas__TKA01
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Name_of_the_controlling_area__BEZEI
+        datatype:
+          type: WSTRING
+          length: 25
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Key__WAERS
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Chart_of_Accounts__KTOPL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fiscal_Year_Variant__LMONA
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Allocation_Indicator__KOKFI
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System__LOGSYSTEM
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_center_distribution_method_using_ALE__ALEMT
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_system_for_master_data_maintenance__MD_LOGSYSTEM
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Hierarchy_Area__KHINR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Revenue_must_be_converted__KOMP1
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Productive_indicator_for_controlling_area__KOMP0
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_reserve_not_used_at_present__KOMP2
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Operating_concern__ERKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Dummy_Profit_Center__DPRCT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_center_area__PHINR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_center_ledger__PCLDG
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Hierarchy_Area__BPHINR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_ALE_for_active_business_process_process_costs__XBPALE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Local_Currency_for_Profit_Center_Accounting__PCACUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_type_of_the_profit_center_report_currency__PCACURTP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Store_transaction_currency_in_EC_PCA__PCATRCUR
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Type_for_Controlling_Area__CTYP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reconciliation_Ledger_Active__RCLAC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Type__BLART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Financial_Management_Area__FIKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_View__PCA_VALU
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_and_Valuation_Profile__CVPROF
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Ind_Currency_and_Valuation_Profile_Active__CVACT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Layout__VNAME
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valuation_View_for_Calculation_Base__TP_VALOHB
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Hide_Entry_in_Value_Help__F_OBSOLETE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Leading_Controlling_Financial_Statement_Version__LEADING_FSV
+        datatype:
+          type: WSTRING
+          length: 42
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Exchange_Rate_Type__OBJCUR_KURST
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_translation_date__OBJCUR_CURDT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_Currency_Type__OBJCUR_SRCCT
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT DISTINCT
+          "Controlling_Area__KOKRS",
+          "Name_of_the_controlling_area__BEZEI",
+          "Currency_Key__WAERS",
+          "Chart_of_Accounts__KTOPL",
+          "Fiscal_Year_Variant__LMONA",
+          "Allocation_Indicator__KOKFI",
+          "Logical_System__LOGSYSTEM",
+          "Cost_center_distribution_method_using_ALE__ALEMT",
+          "Logical_system_for_master_data_maintenance__MD_LOGSYSTEM",
+          "Standard_Hierarchy_Area__KHINR",
+          "Indicator_Revenue_must_be_converted__KOMP1",
+          "Productive_indicator_for_controlling_area__KOMP0",
+          "Indicator_reserve_not_used_at_present__KOMP2",
+          "Operating_concern__ERKRS",
+          "Dummy_Profit_Center__DPRCT",
+          "Profit_center_area__PHINR",
+          "Profit_center_ledger__PCLDG",
+          "Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL",
+          "Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK",
+          "Standard_Hierarchy_Area__BPHINR",
+          "Indicator_ALE_for_active_business_process_process_costs__XBPALE",
+          "Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN",
+          "Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID",
+          "Local_Currency_for_Profit_Center_Accounting__PCACUR",
+          "Currency_type_of_the_profit_center_report_currency__PCACURTP",
+          "Store_transaction_currency_in_EC_PCA__PCATRCUR",
+          "Currency_Type_for_Controlling_Area__CTYP",
+          "Reconciliation_Ledger_Active__RCLAC",
+          "Document_Type__BLART",
+          "Financial_Management_Area__FIKRS",
+          "Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC",
+          "Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT",
+          "Valuation_View__PCA_VALU",
+          "Currency_and_Valuation_Profile__CVPROF",
+          "Ind_Currency_and_Valuation_Profile_Active__CVACT",
+          "Layout__VNAME",
+          "Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF",
+          "Valuation_View_for_Calculation_Base__TP_VALOHB",
+          "Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR",
+          "Hide_Entry_in_Value_Help__F_OBSOLETE",
+          "Leading_Controlling_Financial_Statement_Version__LEADING_FSV",
+          "Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD",
+          "Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1",
+          "Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2",
+          "Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD",
+          "Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1",
+          "Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2",
+          "Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE",
+          "Exchange_Rate_Type__OBJCUR_KURST",
+          "Type_of_translation_date__OBJCUR_CURDT",
+          "Source_Currency_Type__OBJCUR_SRCCT",
+          "Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL"
+        FROM ${Controlling_Areas__TKA01}
+      alias:
+        - name: Controlling_Areas__TKA01
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$controlling_areas__tka01-riyi'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

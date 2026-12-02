@@ -1,0 +1,12 @@
+properties:
+  name: Supplier Dimension
+  id: supplier_dimension-5060
+  inputDatasets:
+    - taskId: dimensions-6155
+      datasetId: supplier_dimension-6406
+      name: Supplier_Dimension
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,24 @@
+explicitlySelected:
+  - name: Accounting_Document_Header__BKPF
+    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    sourceTask: sap_finance_snowflake_mirror-bfsq
+    type: TABLE
+    sourceTableId: accounting_document_header__bkpf-riyw
+  - name: Controlling_area_assignment__TKA02
+    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    sourceTask: sap_finance_snowflake_mirror-bfsq
+    type: TABLE
+    sourceTableId: controlling_area_assignment__tka02-riyh
+  - name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
+    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    sourceTask: sap_finance_snowflake_mirror-bfsq
+    type: TABLE
+    sourceTableId: statistical_line_item_in_asset_accounting__faat_doc_it-riy2
+  - name: Universal_Journal_Entry_Line_Items__ACDOCA
+    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    sourceTask: sap_finance_snowflake_mirror-bfsq
+    type: TABLE
+    sourceTableId: universal_journal_entry_line_items__acdoca-riyv
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,939 @@
+properties:
+  name: DepreciationsWriteups
+  id: depreciationswriteups-2418
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: statistical_line_item_in_asset_accounting__faat_doc_it-riy2
+      name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: controlling_area_assignment__tka02-riyh
+      name: Controlling_area_assignment__TKA02
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Main_Asset_Number__ANLN1
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Asset_Subnumber__ANLN2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Fiscal_Year__GJAHR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Reference_procedure__AWTYP
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Reference_document_number__AWREF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Reference_Organizational_Units__AWORG
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Logical_system_of_source_document__AWSYS
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Real_depreciation_area__AFABE
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Subledger_Specific_Line_Item_Type__SLALITTYPE
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Debit_Credit_Indicator__DRCRK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Reference_Document_Line_Item__AWITEM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: HCM_Localization_Including_MOLGA_00__LDGRP
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_Type_for_General_Ledger__VORGN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Date_in_the_Document__BUDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Value_Date__BZDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Period__POPER
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Transaction_Type__BWASL
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_Type_Category__MOVCAT
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Company_Code_Currency__HSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Global_Currency__KSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_1__OSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_2__VSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_3__BSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_4__CSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_5__DSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_6__ESL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_7__FSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_in_Freely_Defined_Currency_8__GSL
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code_Currency__RHCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Global_Currency__RKCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_1__ROCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_2__RVCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_3__RBCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Store_third_currency__RCCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_5__RDCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_6__RECUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_7__RFCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Freely_Defined_Currency_8__RGCUR
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Item_is_Reversing_Another_Item__XREVERSING
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Item_is_Reversed__XREVERSED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Document_Reference_Transaction__PREC_AWTYP
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Document_Reference_Document_Number__PREC_AWREF
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Class__ANLKL
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Account_Determination__KTOGR
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Main_Number_Partner_Asset_Transfer__PANL1
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Partner_Asset_Subnumber_Transfer__PANL2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Asset__ANLGR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subnumber_of_Group_Asset__ANLGR2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Rules_for_Issuing_an_Invoice__RECID
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Date_in_Document__BLDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Time_of_Entry__CPUTM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: User_Name__USNAM
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transaction_Code__TCODE
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Item_Text__SGTXT
+        datatype:
+          type: WSTRING
+          length: 50
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Reference_Document_Number__XBLNR
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Assignment_number__ZUONR
+        datatype:
+          type: WSTRING
+          length: 18
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Object_type__OBART
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Estimate_Number__OBJID
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Original_Value_Date_of_Transaction__UBZDT_PN
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Post_Complete_Retirement__XVABG_PN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Retirement_Percentage_Rate__PROZS_PN
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 5
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Silent_Data_Migration_Status__SDM_STATUS
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Asset_Transaction_Type__BWASL_PN
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Prima_Nota_Information_for_BZDAT__BZDAT_PN
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Amount_Posted__ANBTR_PN
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 23
+          scale: 2
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code__BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: TransactionType
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Area__GSBER
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          l."Main_Asset_Number__ANLN1",
+          l."Asset_Subnumber__ANLN2",
+          l."Fiscal_Year__GJAHR",
+          l."Reference_procedure__AWTYP",
+          l."Reference_document_number__AWREF",
+          l."Reference_Organizational_Units__AWORG",
+          l."Logical_system_of_source_document__AWSYS",
+          l."Partial_Document_to_Be_Balanced_to_Zero__SUBTA",
+          l."Real_depreciation_area__AFABE",
+          l."Subledger_Specific_Line_Item_Type__SLALITTYPE",
+          l."Debit_Credit_Indicator__DRCRK",
+          l."Reference_Document_Line_Item__AWITEM",
+          l."HCM_Localization_Including_MOLGA_00__LDGRP",
+          l."Transaction_Type_for_General_Ledger__VORGN",
+          l."Posting_Date_in_the_Document__BUDAT",
+          l."Asset_Value_Date__BZDAT",
+          l."Posting_Period__POPER",
+          l."Asset_Transaction_Type__BWASL",
+          l."Transaction_Type_Category__MOVCAT",
+          l."Amount_in_Company_Code_Currency__HSL",
+          l."Amount_in_Global_Currency__KSL",
+          l."Amount_in_Freely_Defined_Currency_1__OSL",
+          l."Amount_in_Freely_Defined_Currency_2__VSL",
+          l."Amount_in_Freely_Defined_Currency_3__BSL",
+          l."Amount_in_Freely_Defined_Currency_4__CSL",
+          l."Amount_in_Freely_Defined_Currency_5__DSL",
+          l."Amount_in_Freely_Defined_Currency_6__ESL",
+          l."Amount_in_Freely_Defined_Currency_7__FSL",
+          l."Amount_in_Freely_Defined_Currency_8__GSL",
+          l."Company_Code_Currency__RHCUR",
+          l."Global_Currency__RKCUR",
+          l."Freely_Defined_Currency_1__ROCUR",
+          l."Freely_Defined_Currency_2__RVCUR",
+          l."Freely_Defined_Currency_3__RBCUR",
+          l."Store_third_currency__RCCUR",
+          l."Freely_Defined_Currency_5__RDCUR",
+          l."Freely_Defined_Currency_6__RECUR",
+          l."Freely_Defined_Currency_7__RFCUR",
+          l."Freely_Defined_Currency_8__RGCUR",
+          l."There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC",
+          l."Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC",
+          l."Indicator_Item_is_Reversing_Another_Item__XREVERSING",
+          l."Indicator_Item_is_Reversed__XREVERSED",
+          l."Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING",
+          l."Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED",
+          l."Preceding_Document_Reference_Transaction__PREC_AWTYP",
+          l."Preceding_Document_Reference_Organizational_Units__PREC_AWORG",
+          l."Preceding_Document_Reference_Document_Number__PREC_AWREF",
+          l."Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA",
+          l."Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV",
+          l."Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV",
+          l."Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV",
+          l."Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV",
+          l."Asset_Class__ANLKL",
+          l."Account_Determination__KTOGR",
+          l."Main_Number_Partner_Asset_Transfer__PANL1",
+          l."Partner_Asset_Subnumber_Transfer__PANL2",
+          l."Group_Asset__ANLGR",
+          l."Subnumber_of_Group_Asset__ANLGR2",
+          l."Source_of_a_migrated_journal_entry_item__MIG_SOURCE",
+          l."Rules_for_Issuing_an_Invoice__RECID",
+          l."Document_Date_in_Document__BLDAT",
+          l."Day_On_Which_Accounting_Document_Was_Entered__CPUDT",
+          l."Time_of_Entry__CPUTM",
+          l."User_Name__USNAM",
+          l."Transaction_Code__TCODE",
+          l."Item_Text__SGTXT",
+          l."Reference_Document_Number__XBLNR",
+          l."Assignment_number__ZUONR",
+          l."Object_type__OBART",
+          l."Cost_Estimate_Number__OBJID",
+          l."Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN",
+          l."Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN",
+          l."Indicator_Posting_with_Area_Limitation__AFABESPEC_PN",
+          l."Original_Value_Date_of_Transaction__UBZDT_PN",
+          l."Indicator_Post_Complete_Retirement__XVABG_PN",
+          l."Asset_Retirement_Percentage_Rate__PROZS_PN",
+          l."Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN",
+          l."Silent_Data_Migration_Status__SDM_STATUS",
+          l."Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN",
+          l."Asset_Transaction_Type__BWASL_PN",
+          l."Prima_Nota_Information_for_BZDAT__BZDAT_PN",
+          l."Amount_Posted__ANBTR_PN",
+          l."SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC",
+          l."SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST",
+          l."SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET",
+          l."Company_Code__BUKRS",
+          l."TransactionType",
+          r."Business_Area__GSBER",
+          r."Controlling_Area__KOKRS"
+        FROM (
+          SELECT DISTINCT
+            "Main_Asset_Number__ANLN1",
+            "Asset_Subnumber__ANLN2",
+            "Fiscal_Year__GJAHR",
+            "Reference_procedure__AWTYP",
+            "Reference_document_number__AWREF",
+            "Reference_Organizational_Units__AWORG",
+            "Logical_system_of_source_document__AWSYS",
+            "Partial_Document_to_Be_Balanced_to_Zero__SUBTA",
+            "Real_depreciation_area__AFABE",
+            "Subledger_Specific_Line_Item_Type__SLALITTYPE",
+            "Debit_Credit_Indicator__DRCRK",
+            "Reference_Document_Line_Item__AWITEM",
+            "HCM_Localization_Including_MOLGA_00__LDGRP",
+            "Transaction_Type_for_General_Ledger__VORGN",
+            "Posting_Date_in_the_Document__BUDAT",
+            "Asset_Value_Date__BZDAT",
+            "Posting_Period__POPER",
+            "Asset_Transaction_Type__BWASL",
+            "Transaction_Type_Category__MOVCAT",
+            "Amount_in_Company_Code_Currency__HSL",
+            "Amount_in_Global_Currency__KSL",
+            "Amount_in_Freely_Defined_Currency_1__OSL",
+            "Amount_in_Freely_Defined_Currency_2__VSL",
+            "Amount_in_Freely_Defined_Currency_3__BSL",
+            "Amount_in_Freely_Defined_Currency_4__CSL",
+            "Amount_in_Freely_Defined_Currency_5__DSL",
+            "Amount_in_Freely_Defined_Currency_6__ESL",
+            "Amount_in_Freely_Defined_Currency_7__FSL",
+            "Amount_in_Freely_Defined_Currency_8__GSL",
+            "Company_Code_Currency__RHCUR",
+            "Global_Currency__RKCUR",
+            "Freely_Defined_Currency_1__ROCUR",
+            "Freely_Defined_Currency_2__RVCUR",
+            "Freely_Defined_Currency_3__RBCUR",
+            "Store_third_currency__RCCUR",
+            "Freely_Defined_Currency_5__RDCUR",
+            "Freely_Defined_Currency_6__RECUR",
+            "Freely_Defined_Currency_7__RFCUR",
+            "Freely_Defined_Currency_8__RGCUR",
+            "There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC",
+            "Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC",
+            "Indicator_Item_is_Reversing_Another_Item__XREVERSING",
+            "Indicator_Item_is_Reversed__XREVERSED",
+            "Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING",
+            "Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED",
+            "Preceding_Document_Reference_Transaction__PREC_AWTYP",
+            "Preceding_Document_Reference_Organizational_Units__PREC_AWORG",
+            "Preceding_Document_Reference_Document_Number__PREC_AWREF",
+            "Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA",
+            "Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV",
+            "Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV",
+            "Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV",
+            "Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV",
+            "Asset_Class__ANLKL",
+            "Account_Determination__KTOGR",
+            "Main_Number_Partner_Asset_Transfer__PANL1",
+            "Partner_Asset_Subnumber_Transfer__PANL2",
+            "Group_Asset__ANLGR",
+            "Subnumber_of_Group_Asset__ANLGR2",
+            "Source_of_a_migrated_journal_entry_item__MIG_SOURCE",
+            "Rules_for_Issuing_an_Invoice__RECID",
+            "Document_Date_in_Document__BLDAT",
+            "Day_On_Which_Accounting_Document_Was_Entered__CPUDT",
+            "Time_of_Entry__CPUTM",
+            "User_Name__USNAM",
+            "Transaction_Code__TCODE",
+            "Item_Text__SGTXT",
+            "Reference_Document_Number__XBLNR",
+            "Assignment_number__ZUONR",
+            "Object_type__OBART",
+            "Cost_Estimate_Number__OBJID",
+            "Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN",
+            "Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN",
+            "Indicator_Posting_with_Area_Limitation__AFABESPEC_PN",
+            "Original_Value_Date_of_Transaction__UBZDT_PN",
+            "Indicator_Post_Complete_Retirement__XVABG_PN",
+            "Asset_Retirement_Percentage_Rate__PROZS_PN",
+            "Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN",
+            "Silent_Data_Migration_Status__SDM_STATUS",
+            "Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN",
+            "Asset_Transaction_Type__BWASL_PN",
+            "Prima_Nota_Information_for_BZDAT__BZDAT_PN",
+            "Amount_Posted__ANBTR_PN",
+            "SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC",
+            "SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST",
+            "SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET",
+            "Company_Code__BUKRS",
+            CASE WHEN "Asset_Transaction_Type__BWASL" = '400' THEN 'Ordinary Depreciation' WHEN "Asset_Transaction_Type__BWASL" = '410' THEN 'Special Depreciation' WHEN "Asset_Transaction_Type__BWASL" = '640' THEN 'Write-Up' WHEN "Asset_Transaction_Type__BWASL" = '720' THEN 'Unplanned Depreciation' ELSE 'Unknown Deprc. Transaction Type' END AS "TransactionType"
+          FROM ${Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT}
+          WHERE "Asset_Transaction_Type__BWASL" IN ('400', '410', '640', '720')
+        ) AS l
+        INNER JOIN (
+          SELECT DISTINCT
+            "Company_Code__BUKRS",
+            "Business_Area__GSBER",
+            "Controlling_Area__KOKRS"
+          FROM ${Controlling_area_assignment__TKA02}
+        ) AS r
+          ON l."Company_Code__BUKRS" = r."Company_Code__BUKRS"
+      alias:
+        - name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$statistical_line_item_in_asset_accounting__faat_doc_it-riy2'
+        - name: Controlling_area_assignment__TKA02
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$controlling_area_assignment__tka02-riyh'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

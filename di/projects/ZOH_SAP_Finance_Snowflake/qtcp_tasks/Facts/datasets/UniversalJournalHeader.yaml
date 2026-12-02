@@ -1,0 +1,13 @@
+properties:
+  name: UniversalJournalHeader
+  id: universaljournalheader-4773
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: accounting_document_header__bkpf-riyw
+      name: Accounting_Document_Header__BKPF
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

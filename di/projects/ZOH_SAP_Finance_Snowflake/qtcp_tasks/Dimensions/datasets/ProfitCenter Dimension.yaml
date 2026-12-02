@@ -1,0 +1,560 @@
+properties:
+  name: ProfitCenter Dimension
+  id: profitcenter_dimension-9496
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: profit_center_master_data_table__cepc-riy1
+      name: Profit_Center_Master_Data_Table__CEPC
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: texts_for_profit_center_master_data__cepct-riy4
+      name: Texts_for_Profit_Center_Master_Data__CEPCT
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Profit_Center__PRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: LEFT_Valid_To_Date__DATBI
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Valid_From_Date__DATAB
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Created_On__ERSDA
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: User_Name__USNAM
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Classification_System_Characteristics__MERKMAL
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Department__ABTEI
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Person_Responsible__VERAK
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: User_Responsible__VERAK_USER
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Key__WAERS
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Successor_profit_center__NPRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Country_Region_Key__LAND1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Title__ANRED
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name__NAME1
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name_2__NAME2
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name_3__NAME3
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name__NAME4
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: City__ORT01
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: District__ORT02
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Street_and_House_Number__STRAS
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PO_Box__PFACH
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Postal_Code__PSTLZ
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PO_Box_Postal_Code__PSTL2
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Language_Key__SPRAS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Telebox_number__TELBX
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: First_telephone_number__TELF1
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Second_telephone_number__TELF2
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fax_Number__TELFX
+        datatype:
+          type: WSTRING
+          length: 31
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Teletex_number__TELTX
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Telex_number__TELX1
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Data_communication_line_no__DATLT
+        datatype:
+          type: WSTRING
+          length: 14
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Printer_name_for_profit_center__DRNAM
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Hierarchy_Area__KHINR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code__BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Layout__VNAME
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Rules_for_Issuing_an_Invoice__RECID
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Equity_type__ETYPE
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Tax_Jurisdiction__TXJCD
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Region_State_Province_County__REGIO
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Usage_of_the_condition_table__KVEWE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Application__KAPPL
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Procedure_Pricing_Output_Control_Acct_Det_Costing__KALSM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System__LOGSYSTEM
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_indicator__LOCK_IND
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Template_for_Formula_Planning_in_Profit_Centers__PCA_TEMPLATE
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Dummy_function_in_length_1__EEW_CEPC_PS_DUMMY
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: RIGHT_Valid_To_Date__DATBI
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: General_Name__KTEXT
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Long_Text__LTEXT
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Description_of_merchant_ID_of_credit_card_company__MCTXT
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          l."Profit_Center__PRCTR",
+          l."Valid_To_Date__DATBI" AS "LEFT_Valid_To_Date__DATBI",
+          l."Controlling_Area__KOKRS",
+          l."Valid_From_Date__DATAB",
+          l."Created_On__ERSDA",
+          l."User_Name__USNAM",
+          l."Classification_System_Characteristics__MERKMAL",
+          l."Department__ABTEI",
+          l."Person_Responsible__VERAK",
+          l."User_Responsible__VERAK_USER",
+          l."Currency_Key__WAERS",
+          l."Successor_profit_center__NPRCTR",
+          l."Country_Region_Key__LAND1",
+          l."Title__ANRED",
+          l."Name__NAME1",
+          l."Name_2__NAME2",
+          l."Name_3__NAME3",
+          l."Name__NAME4",
+          l."City__ORT01",
+          l."District__ORT02",
+          l."Street_and_House_Number__STRAS",
+          l."PO_Box__PFACH",
+          l."Postal_Code__PSTLZ",
+          l."PO_Box_Postal_Code__PSTL2",
+          l."Language_Key__SPRAS",
+          l."Telebox_number__TELBX",
+          l."First_telephone_number__TELF1",
+          l."Second_telephone_number__TELF2",
+          l."Fax_Number__TELFX",
+          l."Teletex_number__TELTX",
+          l."Telex_number__TELX1",
+          l."Data_communication_line_no__DATLT",
+          l."Printer_name_for_profit_center__DRNAM",
+          l."Standard_Hierarchy_Area__KHINR",
+          l."Company_Code__BUKRS",
+          l."Layout__VNAME",
+          l."Rules_for_Issuing_an_Invoice__RECID",
+          l."Equity_type__ETYPE",
+          l."Tax_Jurisdiction__TXJCD",
+          l."Region_State_Province_County__REGIO",
+          l."Usage_of_the_condition_table__KVEWE",
+          l."Application__KAPPL",
+          l."Procedure_Pricing_Output_Control_Acct_Det_Costing__KALSM",
+          l."Logical_System__LOGSYSTEM",
+          l."Lock_indicator__LOCK_IND",
+          l."Template_for_Formula_Planning_in_Profit_Centers__PCA_TEMPLATE",
+          l."Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT",
+          l."Dummy_function_in_length_1__EEW_CEPC_PS_DUMMY",
+          r."Valid_To_Date__DATBI" AS "RIGHT_Valid_To_Date__DATBI",
+          r."General_Name__KTEXT",
+          r."Long_Text__LTEXT",
+          r."Description_of_merchant_ID_of_credit_card_company__MCTXT"
+        FROM (
+          SELECT DISTINCT
+            "Profit_Center__PRCTR",
+            "Valid_To_Date__DATBI",
+            "Controlling_Area__KOKRS",
+            "Valid_From_Date__DATAB",
+            "Created_On__ERSDA",
+            "User_Name__USNAM",
+            "Classification_System_Characteristics__MERKMAL",
+            "Department__ABTEI",
+            "Person_Responsible__VERAK",
+            "User_Responsible__VERAK_USER",
+            "Currency_Key__WAERS",
+            "Successor_profit_center__NPRCTR",
+            "Country_Region_Key__LAND1",
+            "Title__ANRED",
+            "Name__NAME1",
+            "Name_2__NAME2",
+            "Name_3__NAME3",
+            "Name__NAME4",
+            "City__ORT01",
+            "District__ORT02",
+            "Street_and_House_Number__STRAS",
+            "PO_Box__PFACH",
+            "Postal_Code__PSTLZ",
+            "PO_Box_Postal_Code__PSTL2",
+            "Language_Key__SPRAS",
+            "Telebox_number__TELBX",
+            "First_telephone_number__TELF1",
+            "Second_telephone_number__TELF2",
+            "Fax_Number__TELFX",
+            "Teletex_number__TELTX",
+            "Telex_number__TELX1",
+            "Data_communication_line_no__DATLT",
+            "Printer_name_for_profit_center__DRNAM",
+            "Standard_Hierarchy_Area__KHINR",
+            "Company_Code__BUKRS",
+            "Layout__VNAME",
+            "Rules_for_Issuing_an_Invoice__RECID",
+            "Equity_type__ETYPE",
+            "Tax_Jurisdiction__TXJCD",
+            "Region_State_Province_County__REGIO",
+            "Usage_of_the_condition_table__KVEWE",
+            "Application__KAPPL",
+            "Procedure_Pricing_Output_Control_Acct_Det_Costing__KALSM",
+            "Logical_System__LOGSYSTEM",
+            "Lock_indicator__LOCK_IND",
+            "Template_for_Formula_Planning_in_Profit_Centers__PCA_TEMPLATE",
+            "Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT",
+            "Dummy_function_in_length_1__EEW_CEPC_PS_DUMMY"
+          FROM ${Profit_Center_Master_Data_Table__CEPC}
+        ) AS l
+        INNER JOIN (
+          SELECT DISTINCT
+            "Profit_Center__PRCTR",
+            "Valid_To_Date__DATBI",
+            "Controlling_Area__KOKRS",
+            "General_Name__KTEXT",
+            "Long_Text__LTEXT",
+            "Description_of_merchant_ID_of_credit_card_company__MCTXT"
+          FROM ${Texts_for_Profit_Center_Master_Data__CEPCT}
+        ) AS r
+          ON l."Profit_Center__PRCTR" = r."Profit_Center__PRCTR"
+          AND l."Controlling_Area__KOKRS" = r."Controlling_Area__KOKRS"
+      alias:
+        - name: Profit_Center_Master_Data_Table__CEPC
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$profit_center_master_data_table__cepc-riy1'
+        - name: Texts_for_Profit_Center_Master_Data__CEPCT
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$texts_for_profit_center_master_data__cepct-riy4'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

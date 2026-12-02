@@ -1,10 +1,5 @@
 {
   "variables": {
-    "cloudStagingConnection": "",
-    "platformConnection": "",
-    "projectName": "",
-    "project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId": "",
-    "project.current.prefixSchema": "",
     "task-type.datamart.databaseName": "",
     "task-type.datamart.databaseSelectionMethod": "",
     "task-type.datamart.warehouseName": "",
@@ -41,10 +36,23 @@
     "task-type.transform.databaseSelectionMethod": "",
     "task-type.transform.warehouseName": "",
     "task-type.transform.warehouseSelectionMethod": "",
-    "task.transform-sbsy.databaseName": "{{task-type.transform.databaseName}}",
-    "task.transform-sbsy.internalSchema": "",
-    "task.transform-sbsy.taskSchema": "",
-    "task.transform-sbsy.warehouseName": "{{task-type.transform.warehouseName}}"
+    "cloudStagingConnection": "",
+    "platformConnection": "",
+    "projectName": "",
+    "project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId": "",
+    "project.current.prefixSchema": "",
+    "task.dimensions-6155.databaseName": "{{task-type.transform.databaseName}}",
+    "task.dimensions-6155.internalSchema": "",
+    "task.dimensions-6155.taskSchema": "",
+    "task.dimensions-6155.warehouseName": "{{task-type.transform.warehouseName}}",
+    "task.facts-2473.databaseName": "{{task-type.transform.databaseName}}",
+    "task.facts-2473.internalSchema": "",
+    "task.facts-2473.taskSchema": "",
+    "task.facts-2473.warehouseName": "{{task-type.transform.warehouseName}}",
+    "task.finance_model-0684.databaseName": "{{task-type.transform.databaseName}}",
+    "task.finance_model-0684.internalSchema": "",
+    "task.finance_model-0684.taskSchema": "",
+    "task.finance_model-0684.warehouseName": "{{task-type.transform.warehouseName}}"
   },
   "connectionProperties": {}
 }

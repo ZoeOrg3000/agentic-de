@@ -1,0 +1,12 @@
+properties:
+  name: ChartOfAccounts Dimension
+  id: chartofaccounts_dimension-2490
+  inputDatasets:
+    - taskId: dimensions-6155
+      datasetId: chartofaccounts_dimension-1715
+      name: ChartOfAccounts Dimension
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,12 @@
+properties:
+  name: AccountsReceivables
+  id: accountsreceivables-2101
+  inputDatasets:
+    - taskId: facts-2473
+      datasetId: accountsreceivables-2824
+      name: AccountsReceivables
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

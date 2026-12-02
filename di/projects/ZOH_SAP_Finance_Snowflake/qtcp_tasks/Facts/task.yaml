@@ -1,0 +1,15 @@
+properties:
+  name: Facts
+  id: facts-2473
+  type: TRANSFORM
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.facts-2473.internalSchema}}'
+    taskSchema: '{{task.facts-2473.taskSchema}}'
+    databaseName: '{{task.facts-2473.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.facts-2473.warehouseName}}'
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,77 @@
+properties:
+  name: AssetAccountingTransactionType Dimension
+  id: assetaccountingtransactiontype_dimension-7503
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: value_field_names_for_depreciation_areas__t093s-riy6
+      name: Value_Field_Names_for_Depreciation_Areas__T093S
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Language_Key__SPRAS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Chart_of_Depreciaton_for_Asset_Valuation__AFAPL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Depreciation_Area_Real_or_Derived__AFABER
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Sequence_number_of_value_field_in_derived_depreciation_area__LNRFLD
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Public_holidays_short_text__TEXTK
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Long_key_word_for_value_field_in_derived_depreciation_area__TEXTL
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT DISTINCT
+          "Language_Key__SPRAS",
+          "Chart_of_Depreciaton_for_Asset_Valuation__AFAPL",
+          "Depreciation_Area_Real_or_Derived__AFABER",
+          "Sequence_number_of_value_field_in_derived_depreciation_area__LNRFLD",
+          "Public_holidays_short_text__TEXTK",
+          "Long_key_word_for_value_field_in_derived_depreciation_area__TEXTL"
+        FROM ${Value_Field_Names_for_Depreciation_Areas__T093S}
+      alias:
+        - name: Value_Field_Names_for_Depreciation_Areas__T093S
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$value_field_names_for_depreciation_areas__t093s-riy6'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

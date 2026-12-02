@@ -1,0 +1,15 @@
+properties:
+  name: Dimensions
+  id: dimensions-6155
+  type: TRANSFORM
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.dimensions-6155.internalSchema}}'
+    taskSchema: '{{task.dimensions-6155.taskSchema}}'
+    databaseName: '{{task.dimensions-6155.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.dimensions-6155.warehouseName}}'
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

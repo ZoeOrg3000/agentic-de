@@ -1,0 +1,12 @@
+properties:
+  name: Profitability
+  id: profitability-7035
+  inputDatasets:
+    - taskId: facts-2473
+      datasetId: profitability-8214
+      name: Profitability
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,752 @@
+properties:
+  name: CompanyCode Dimension
+  id: companycode_dimension-9384
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: company_codes__t001-riyg
+      name: Company_Codes__T001
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Company_Code__BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Name_of_Company_Code_or_Company__BUTXT
+        datatype:
+          type: WSTRING
+          length: 25
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: City__ORT01
+        datatype:
+          type: WSTRING
+          length: 25
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Country_Region_Key__LAND1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Key__WAERS
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Language_Key__SPRAS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Chart_of_Accounts__KTOPL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Maximum_exchange_rate_deviation_in_percent__WAABW
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fiscal_Year_Variant__PERIV
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Allocation_Indicator__KOKFI
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company__RCOMP
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Address__ADRNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: VAT_Registration_Number__STCEG
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Financial_Management_Area__FIKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Project_Cash_Management_active__XFMCO
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Cash_Budget_Management_Active__XFMCB
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Activate_Update_in_Funds_Management__XFMCA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Tax_Jurisdiction__TXJCD
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_code_is_a_template__XTEMPLT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Transit_Plant__TRANSIT_PLANT
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code_Variant_Screen__BUVAR
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cash_Management_and_Forecast_Company_Code__FDBUK
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Cash_Management_Activated__XFDIS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Propose_Current_Date_As_Value_Date__XVALV
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Discount_base_amount_is_the_net_value__XSKFN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Credit_Control_Area__KKBER
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Business_Area_Financial_Statements_Required__XGSBE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Propose_Fiscal_Year__XGJRV
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Productive_Company_Code__XPROD
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Purchase_Account_Processing_Is_Active__XEINK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_JVA_Active__XJVAA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Financial_Assets_Management_Active__XVVWA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Company_Code_Is_in_Another_System__XEXTB
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Receiver_Company_Code__EBUKR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Chart_of_Accounts__KTOP2
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Taxes_on_Sales_Purchases_Group__UMKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name_of_global_company_code__BUKRS_GLOB
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Field_Status_Variant__FSTVA
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Posting_Period_Variant__OPVAR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_hedge_request_active__XCOVR
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Workflow_Variant__WFVAR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_account_authorization_check_in_inventory_management__XBBBF
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_account_authorization_check_in_purchase_requisitions__XBBBA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_account_authorization_check_in_contracts__XBBKO
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Negative_Posting__XNEGP
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Extended_Withholding_Tax_Active__WT_NEWWT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Procedure_for_Setting_the_Posting_Date__PP_PDATE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Inflation_Method__INFMT
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Funds_Reservation_Field_Status_Variant__FSTVARE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Foreign_trade_Import_data_copying_control_for_GR__KOPIM
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Method_for_Offsetting_Account_Determination__OFFSACCT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_of_Sales_Accounting_Status__XCOS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Accounts_Receivable_Pledging_Active__XCESSION
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Term_for_Installment_Payment__XSPLT
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Surcharge_Calculation_Method__SURCCM
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Document_Type_for_Remittance_Challans__DTTDSP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Deferred_Tax_Rule__DTAXR
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Tax_Reporting_Date_Active_in_Documents__XVATDATE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_account_authorization_check_in_shopping_cart__XBBSC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Hide_Entry_in_Value_Help__F_OBSOLETE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT DISTINCT
+          "Company_Code__BUKRS",
+          "Name_of_Company_Code_or_Company__BUTXT",
+          "City__ORT01",
+          "Country_Region_Key__LAND1",
+          "Currency_Key__WAERS",
+          "Language_Key__SPRAS",
+          "Chart_of_Accounts__KTOPL",
+          "Maximum_exchange_rate_deviation_in_percent__WAABW",
+          "Fiscal_Year_Variant__PERIV",
+          "Allocation_Indicator__KOKFI",
+          "Company__RCOMP",
+          "Address__ADRNR",
+          "VAT_Registration_Number__STCEG",
+          "Financial_Management_Area__FIKRS",
+          "Indicator_Project_Cash_Management_active__XFMCO",
+          "Indicator_Cash_Budget_Management_Active__XFMCB",
+          "Activate_Update_in_Funds_Management__XFMCA",
+          "Tax_Jurisdiction__TXJCD",
+          "Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE",
+          "Company_code_is_a_template__XTEMPLT",
+          "Transit_Plant__TRANSIT_PLANT",
+          "Company_Code_Variant_Screen__BUVAR",
+          "Cash_Management_and_Forecast_Company_Code__FDBUK",
+          "Indicator_Cash_Management_Activated__XFDIS",
+          "Indicator_Propose_Current_Date_As_Value_Date__XVALV",
+          "Indicator_Discount_base_amount_is_the_net_value__XSKFN",
+          "Credit_Control_Area__KKBER",
+          "Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN",
+          "Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL",
+          "Indicator_Business_Area_Financial_Statements_Required__XGSBE",
+          "Indicator_Propose_Fiscal_Year__XGJRV",
+          "Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT",
+          "Indicator_Productive_Company_Code__XPROD",
+          "Indicator_Purchase_Account_Processing_Is_Active__XEINK",
+          "Indicator_JVA_Active__XJVAA",
+          "Indicator_Financial_Assets_Management_Active__XVVWA",
+          "Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA",
+          "Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM",
+          "Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD",
+          "Indicator_Company_Code_Is_in_Another_System__XEXTB",
+          "Receiver_Company_Code__EBUKR",
+          "Alternative_Chart_of_Accounts__KTOP2",
+          "Taxes_on_Sales_Purchases_Group__UMKRS",
+          "Name_of_global_company_code__BUKRS_GLOB",
+          "Field_Status_Variant__FSTVA",
+          "Posting_Period_Variant__OPVAR",
+          "Indicator_hedge_request_active__XCOVR",
+          "Foreign_Currency_Translation_for_Tax_Items__TXKRS",
+          "Workflow_Variant__WFVAR",
+          "G_L_account_authorization_check_in_inventory_management__XBBBF",
+          "G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE",
+          "G_L_account_authorization_check_in_purchase_requisitions__XBBBA",
+          "G_L_account_authorization_check_in_contracts__XBBKO",
+          "Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT",
+          "Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV",
+          "Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA",
+          "Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA",
+          "Indicator_Negative_Posting__XNEGP",
+          "Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI",
+          "Indicator_Extended_Withholding_Tax_Active__WT_NEWWT",
+          "Procedure_for_Setting_the_Posting_Date__PP_PDATE",
+          "Inflation_Method__INFMT",
+          "Funds_Reservation_Field_Status_Variant__FSTVARE",
+          "Foreign_trade_Import_data_copying_control_for_GR__KOPIM",
+          "Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG",
+          "Method_for_Offsetting_Account_Determination__OFFSACCT",
+          "Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR",
+          "Cost_of_Sales_Accounting_Status__XCOS",
+          "Accounts_Receivable_Pledging_Active__XCESSION",
+          "Indicator_Term_for_Installment_Payment__XSPLT",
+          "Surcharge_Calculation_Method__SURCCM",
+          "Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV",
+          "Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC",
+          "Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC",
+          "Document_Type_for_Remittance_Challans__DTTDSP",
+          "Deferred_Tax_Rule__DTAXR",
+          "Tax_Reporting_Date_Active_in_Documents__XVATDATE",
+          "Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR",
+          "G_L_account_authorization_check_in_shopping_cart__XBBSC",
+          "Hide_Entry_in_Value_Help__F_OBSOLETE",
+          "Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC"
+        FROM ${Company_Codes__T001}
+      alias:
+        - name: Company_Codes__T001
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$company_codes__t001-riyg'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

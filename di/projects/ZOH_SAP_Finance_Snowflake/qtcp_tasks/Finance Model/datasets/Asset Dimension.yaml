@@ -1,0 +1,12 @@
+properties:
+  name: Asset Dimension
+  id: asset_dimension-2807
+  inputDatasets:
+    - taskId: dimensions-6155
+      datasetId: asset_dimension-4294
+      name: Asset Dimension
+  tableDef:
+    columns: []
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

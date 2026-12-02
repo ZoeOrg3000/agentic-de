@@ -1,4 +1,0 @@
-includePatterns:
-  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
-    sourceTask: sap_finance_snowflake_mirror-bfsq
-    tablePattern: '%'

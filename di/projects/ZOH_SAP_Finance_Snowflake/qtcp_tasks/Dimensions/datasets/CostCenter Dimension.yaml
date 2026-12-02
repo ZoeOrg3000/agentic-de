@@ -1,0 +1,910 @@
+properties:
+  name: CostCenter Dimension
+  id: costcenter_dimension-3672
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: cost_center_master_record__csks-riyj
+      name: Cost_Center_Master_Record__CSKS
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: cost_center_texts__cskt-riyk
+      name: Cost_Center_Texts__CSKT
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Cost_Center__KOSTL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: LEFT_Valid_To_Date__DATBI
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Valid_From_Date__DATAB
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_Code__BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Business_Area__GSBER
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Center_Category__KOSAR
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Person_Responsible__VERAK
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: User_Responsible__VERAK_USER
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Currency_Key__WAERS
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Costing_Sheet__KALSM
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Tax_Jurisdiction__TXJCD
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Profit_Center__PRCTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Plant__WERKS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Logical_System__LOGSYSTEM
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Created_On__ERSDA
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: User_Name__USNAM
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Commitment_Update__BKZOB
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Lock_Indicator_for_Planning_Revenues__PKZER
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_for_Allowed_Allocation_Methods__VMETH
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_for_Recording_Consumption_Quantities__MGEFL
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Department__ABTEI
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subsequent_Cost_Center__NKOST
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Usage_of_the_condition_table__KVEWE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Application__KAPPL
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CO_CCA_Overhead_Key__KOSZSCHL
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Country_Region_Key__LAND1
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Title__ANRED
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name__NAME1
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name_2__NAME2
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name_3__NAME3
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name__NAME4
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: City__ORT01
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: District__ORT02
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Street_and_House_Number__STRAS
+        datatype:
+          type: WSTRING
+          length: 35
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PO_Box__PFACH
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Postal_Code__PSTLZ
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PO_Box_Postal_Code__PSTL2
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Region_State_Province_County__REGIO
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Language_Key__SPRAS
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Telebox_number__TELBX
+        datatype:
+          type: WSTRING
+          length: 15
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: First_telephone_number__TELF1
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Second_telephone_number__TELF2
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fax_Number__TELFX
+        datatype:
+          type: WSTRING
+          length: 31
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Teletex_number__TELTX
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Telex_number__TELX1
+        datatype:
+          type: WSTRING
+          length: 30
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Data_communication_line_no__DATLT
+        datatype:
+          type: WSTRING
+          length: 14
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Printer_Destination_for_CCtr_Report__DRNAM
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Standard_Hierarchy_Area__KHINR
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Cost_Collector_Key__CCKEY
+        datatype:
+          type: WSTRING
+          length: 23
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Object_Is_Statistical__STAKZ
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Object_number_forecast__OBJNR
+        datatype:
+          type: WSTRING
+          length: 22
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Function_of_Transaction_TPPL__FUNKT
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Alternative_Function_of_Cost_Center__AFUNK
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Functional_Area__FUNC_AREA
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: CCA_TEMPL_SKI__SKI_TEMPL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Layout__VNAME
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Rules_for_Issuing_an_Invoice__RECID
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Equity_type__ETYPE
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Joint_Venture_Object_Type__JV_OTYPE
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: JIB_JIBE_Class__JV_JIBCL
+        datatype:
+          type: WSTRING
+          length: 3
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: JIB_JIBE_Subclass_A__JV_JIBSA
+        datatype:
+          type: WSTRING
+          length: 5
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Regulatory_indicator__FERC_IND
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Availability_Control_Profile__AVC_PROFILE
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Fund__FUND
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Grant__GRANT_ID
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: RIGHT_Valid_To_Date__DATBI
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: General_Name__KTEXT
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Long_Text__LTEXT
+        datatype:
+          type: WSTRING
+          length: 40
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Description_of_merchant_ID_of_credit_card_company__MCTXT
+        datatype:
+          type: WSTRING
+          length: 20
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          l."Controlling_Area__KOKRS",
+          l."Cost_Center__KOSTL",
+          l."Valid_To_Date__DATBI" AS "LEFT_Valid_To_Date__DATBI",
+          l."Valid_From_Date__DATAB",
+          l."Lock_Indicator_for_Actual_Primary_Postings__BKZKP",
+          l."Lock_Indicator_for_Plan_Primary_Costs__PKZKP",
+          l."Company_Code__BUKRS",
+          l."Business_Area__GSBER",
+          l."Cost_Center_Category__KOSAR",
+          l."Person_Responsible__VERAK",
+          l."User_Responsible__VERAK_USER",
+          l."Currency_Key__WAERS",
+          l."Costing_Sheet__KALSM",
+          l."Tax_Jurisdiction__TXJCD",
+          l."Profit_Center__PRCTR",
+          l."Plant__WERKS",
+          l."Logical_System__LOGSYSTEM",
+          l."Created_On__ERSDA",
+          l."User_Name__USNAM",
+          l."Lock_Indicator_for_Actual_Secondary_Costs__BKZKS",
+          l."Lock_Indicator_for_Actual_Revenue_Postings__BKZER",
+          l."Lock_Indicator_for_Commitment_Update__BKZOB",
+          l."Lock_Indicator_for_Plan_Secondary_Costs__PKZKS",
+          l."Lock_Indicator_for_Planning_Revenues__PKZER",
+          l."Indicator_for_Allowed_Allocation_Methods__VMETH",
+          l."Indicator_for_Recording_Consumption_Quantities__MGEFL",
+          l."Department__ABTEI",
+          l."Subsequent_Cost_Center__NKOST",
+          l."Usage_of_the_condition_table__KVEWE",
+          l."Application__KAPPL",
+          l."CO_CCA_Overhead_Key__KOSZSCHL",
+          l."Country_Region_Key__LAND1",
+          l."Title__ANRED",
+          l."Name__NAME1",
+          l."Name_2__NAME2",
+          l."Name_3__NAME3",
+          l."Name__NAME4",
+          l."City__ORT01",
+          l."District__ORT02",
+          l."Street_and_House_Number__STRAS",
+          l."PO_Box__PFACH",
+          l."Postal_Code__PSTLZ",
+          l."PO_Box_Postal_Code__PSTL2",
+          l."Region_State_Province_County__REGIO",
+          l."Language_Key__SPRAS",
+          l."Telebox_number__TELBX",
+          l."First_telephone_number__TELF1",
+          l."Second_telephone_number__TELF2",
+          l."Fax_Number__TELFX",
+          l."Teletex_number__TELTX",
+          l."Telex_number__TELX1",
+          l."Data_communication_line_no__DATLT",
+          l."Printer_Destination_for_CCtr_Report__DRNAM",
+          l."Standard_Hierarchy_Area__KHINR",
+          l."Cost_Collector_Key__CCKEY",
+          l."Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL",
+          l."Indicator_Object_Is_Statistical__STAKZ",
+          l."Object_number_forecast__OBJNR",
+          l."Function_of_Transaction_TPPL__FUNKT",
+          l."Alternative_Function_of_Cost_Center__AFUNK",
+          l."Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL",
+          l."Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL",
+          l."Functional_Area__FUNC_AREA",
+          l."Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL",
+          l."Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL",
+          l."CCA_TEMPL_SKI__SKI_TEMPL",
+          l."Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL",
+          l."Layout__VNAME",
+          l."Rules_for_Issuing_an_Invoice__RECID",
+          l."Equity_type__ETYPE",
+          l."Joint_Venture_Object_Type__JV_OTYPE",
+          l."JIB_JIBE_Class__JV_JIBCL",
+          l."JIB_JIBE_Subclass_A__JV_JIBSA",
+          l."Regulatory_indicator__FERC_IND",
+          l."Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY",
+          l."Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR",
+          l."Budget_Availability_Control_Profile__AVC_PROFILE",
+          l."Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE",
+          l."Fund__FUND",
+          l."Grant__GRANT_ID",
+          l."Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED",
+          l."Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED",
+          l."Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED",
+          r."Valid_To_Date__DATBI" AS "RIGHT_Valid_To_Date__DATBI",
+          r."General_Name__KTEXT",
+          r."Long_Text__LTEXT",
+          r."Description_of_merchant_ID_of_credit_card_company__MCTXT"
+        FROM (
+          SELECT DISTINCT
+            "Controlling_Area__KOKRS",
+            "Cost_Center__KOSTL",
+            "Valid_To_Date__DATBI",
+            "Valid_From_Date__DATAB",
+            "Lock_Indicator_for_Actual_Primary_Postings__BKZKP",
+            "Lock_Indicator_for_Plan_Primary_Costs__PKZKP",
+            "Company_Code__BUKRS",
+            "Business_Area__GSBER",
+            "Cost_Center_Category__KOSAR",
+            "Person_Responsible__VERAK",
+            "User_Responsible__VERAK_USER",
+            "Currency_Key__WAERS",
+            "Costing_Sheet__KALSM",
+            "Tax_Jurisdiction__TXJCD",
+            "Profit_Center__PRCTR",
+            "Plant__WERKS",
+            "Logical_System__LOGSYSTEM",
+            "Created_On__ERSDA",
+            "User_Name__USNAM",
+            "Lock_Indicator_for_Actual_Secondary_Costs__BKZKS",
+            "Lock_Indicator_for_Actual_Revenue_Postings__BKZER",
+            "Lock_Indicator_for_Commitment_Update__BKZOB",
+            "Lock_Indicator_for_Plan_Secondary_Costs__PKZKS",
+            "Lock_Indicator_for_Planning_Revenues__PKZER",
+            "Indicator_for_Allowed_Allocation_Methods__VMETH",
+            "Indicator_for_Recording_Consumption_Quantities__MGEFL",
+            "Department__ABTEI",
+            "Subsequent_Cost_Center__NKOST",
+            "Usage_of_the_condition_table__KVEWE",
+            "Application__KAPPL",
+            "CO_CCA_Overhead_Key__KOSZSCHL",
+            "Country_Region_Key__LAND1",
+            "Title__ANRED",
+            "Name__NAME1",
+            "Name_2__NAME2",
+            "Name_3__NAME3",
+            "Name__NAME4",
+            "City__ORT01",
+            "District__ORT02",
+            "Street_and_House_Number__STRAS",
+            "PO_Box__PFACH",
+            "Postal_Code__PSTLZ",
+            "PO_Box_Postal_Code__PSTL2",
+            "Region_State_Province_County__REGIO",
+            "Language_Key__SPRAS",
+            "Telebox_number__TELBX",
+            "First_telephone_number__TELF1",
+            "Second_telephone_number__TELF2",
+            "Fax_Number__TELFX",
+            "Teletex_number__TELTX",
+            "Telex_number__TELX1",
+            "Data_communication_line_no__DATLT",
+            "Printer_Destination_for_CCtr_Report__DRNAM",
+            "Standard_Hierarchy_Area__KHINR",
+            "Cost_Collector_Key__CCKEY",
+            "Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL",
+            "Indicator_Object_Is_Statistical__STAKZ",
+            "Object_number_forecast__OBJNR",
+            "Function_of_Transaction_TPPL__FUNKT",
+            "Alternative_Function_of_Cost_Center__AFUNK",
+            "Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL",
+            "Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL",
+            "Functional_Area__FUNC_AREA",
+            "Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL",
+            "Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL",
+            "CCA_TEMPL_SKI__SKI_TEMPL",
+            "Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL",
+            "Layout__VNAME",
+            "Rules_for_Issuing_an_Invoice__RECID",
+            "Equity_type__ETYPE",
+            "Joint_Venture_Object_Type__JV_OTYPE",
+            "JIB_JIBE_Class__JV_JIBCL",
+            "JIB_JIBE_Subclass_A__JV_JIBSA",
+            "Regulatory_indicator__FERC_IND",
+            "Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY",
+            "Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR",
+            "Budget_Availability_Control_Profile__AVC_PROFILE",
+            "Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE",
+            "Fund__FUND",
+            "Grant__GRANT_ID",
+            "Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED",
+            "Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED",
+            "Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED"
+          FROM ${Cost_Center_Master_Record__CSKS}
+        ) AS l
+        INNER JOIN (
+          SELECT DISTINCT
+            "Controlling_Area__KOKRS",
+            "Cost_Center__KOSTL",
+            "Valid_To_Date__DATBI",
+            "General_Name__KTEXT",
+            "Long_Text__LTEXT",
+            "Description_of_merchant_ID_of_credit_card_company__MCTXT"
+          FROM ${Cost_Center_Texts__CSKT}
+        ) AS r
+          ON l."Controlling_Area__KOKRS" = r."Controlling_Area__KOKRS"
+          AND l."Cost_Center__KOSTL" = r."Cost_Center__KOSTL"
+      alias:
+        - name: Cost_Center_Master_Record__CSKS
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$cost_center_master_record__csks-riyj'
+        - name: Cost_Center_Texts__CSKT
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$cost_center_texts__cskt-riyk'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

@@ -1,0 +1,260 @@
+properties:
+  name: ChartOfAccounts Dimension
+  id: chartofaccounts_dimension-1715
+  type: CUSTOM
+  inputDatasets:
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: g_l_account_master_chart_of_accounts__ska1-riys
+      name: G_L_Account_Master_Chart_of_Accounts__SKA1
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+    - taskId: sap_finance_snowflake_mirror-bfsq
+      datasetId: g_l_account_master_record_chart_of_accounts_description__skat-riyu
+      name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
+      projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  tableDef:
+    columns:
+      - name: Chart_of_Accounts__KTOPL
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: G_L_Account_Number__SAKNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: false
+        primaryKeyOrdinal: 1
+      - name: Indicator_Account_is_a_balance_sheet_account__XBILK
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_Account_Number_Significant_Length__SAKAN
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Group_Account_Number__BILKT
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Record_Created_On__ERDAT
+        datatype:
+          type: WSTRING
+          length: 8
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        datatype:
+          type: WSTRING
+          length: 12
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: PL_statement_account_type__GVTYP
+        datatype:
+          type: WSTRING
+          length: 2
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_Account_Group__KTOKS
+        datatype:
+          type: WSTRING
+          length: 4
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Number_of_the_Sample_Account__MUSTR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Company_ID__VBUND
+        datatype:
+          type: WSTRING
+          length: 6
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Account_Marked_for_Deletion__XLOEV
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Account_Is_Blocked_for_Creation___XSPEA
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Indicator_Account_Blocked_for_Planning___XSPEP
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Search_Term_for_Using_Matchcode__MCOD1
+        datatype:
+          type: WSTRING
+          length: 25
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Functional_Area__FUNC_AREA
+        datatype:
+          type: WSTRING
+          length: 16
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
+        datatype:
+          type: NUMERIC
+          length: 0
+          precision: 15
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
+        datatype:
+          type: WSTRING
+          length: 1
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: Bank_Reconciliation_Account__MAIN_SAKNR
+        datatype:
+          type: WSTRING
+          length: 10
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+      - name: G_L_Account_Long_Text__TXT50
+        datatype:
+          type: WSTRING
+          length: 50
+          precision: 0
+          scale: 0
+        nullable: true
+        primaryKeyOrdinal: 0
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          l."Chart_of_Accounts__KTOPL",
+          l."G_L_Account_Number__SAKNR",
+          l."Indicator_Account_is_a_balance_sheet_account__XBILK",
+          l."G_L_Account_Number_Significant_Length__SAKAN",
+          l."Group_Account_Number__BILKT",
+          l."Record_Created_On__ERDAT",
+          l."Name_of_Person_Responsible_for_Creating_the_Object__ERNAM",
+          l."PL_statement_account_type__GVTYP",
+          l."G_L_Account_Group__KTOKS",
+          l."Number_of_the_Sample_Account__MUSTR",
+          l."Company_ID__VBUND",
+          l."Indicator_Account_Marked_for_Deletion__XLOEV",
+          l."Indicator_Account_Is_Blocked_for_Creation___XSPEA",
+          l."Indicator_Is_Account_Blocked_for_Posting__XSPEB",
+          l."Indicator_Account_Blocked_for_Planning___XSPEP",
+          l."Search_Term_for_Using_Matchcode__MCOD1",
+          l."Functional_Area__FUNC_AREA",
+          l."Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE",
+          l."UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS",
+          l."Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE",
+          l."Bank_Reconciliation_Account__MAIN_SAKNR",
+          r."G_L_Account_Long_Text__TXT50"
+        FROM (
+          SELECT
+            "Chart_of_Accounts__KTOPL",
+            "G_L_Account_Number__SAKNR",
+            "Indicator_Account_is_a_balance_sheet_account__XBILK",
+            "G_L_Account_Number_Significant_Length__SAKAN",
+            "Group_Account_Number__BILKT",
+            "Record_Created_On__ERDAT",
+            "Name_of_Person_Responsible_for_Creating_the_Object__ERNAM",
+            "PL_statement_account_type__GVTYP",
+            "G_L_Account_Group__KTOKS",
+            "Number_of_the_Sample_Account__MUSTR",
+            "Company_ID__VBUND",
+            "Indicator_Account_Marked_for_Deletion__XLOEV",
+            "Indicator_Account_Is_Blocked_for_Creation___XSPEA",
+            "Indicator_Is_Account_Blocked_for_Posting__XSPEB",
+            "Indicator_Account_Blocked_for_Planning___XSPEP",
+            "Search_Term_for_Using_Matchcode__MCOD1",
+            "Functional_Area__FUNC_AREA",
+            "Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE",
+            "UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS",
+            "Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE",
+            "Bank_Reconciliation_Account__MAIN_SAKNR"
+          FROM ${G_L_Account_Master_Chart_of_Accounts__SKA1}
+        ) AS l
+        INNER JOIN (
+          SELECT
+            "Chart_of_Accounts__KTOPL",
+            "G_L_Account_Number__SAKNR",
+            "G_L_Account_Long_Text__TXT50"
+          FROM ${G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT}
+        ) AS r
+          ON l."Chart_of_Accounts__KTOPL" = r."Chart_of_Accounts__KTOPL"
+          AND l."G_L_Account_Number__SAKNR" = r."G_L_Account_Number__SAKNR"
+      alias:
+        - name: G_L_Account_Master_Chart_of_Accounts__SKA1
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$g_l_account_master_chart_of_accounts__ska1-riys'
+        - name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
+          value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$g_l_account_master_record_chart_of_accounts_description__skat-riyu'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5
