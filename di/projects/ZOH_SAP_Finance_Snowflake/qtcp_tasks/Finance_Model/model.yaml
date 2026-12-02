@@ -498,6 +498,3 @@ relationships:
         targetColumnId: gjahr
     name: UniversalJournal_UniversalJournalHeader
     id: universaljournal_universaljournalheader-1631
-modifiedByAi:
-  lastUpdated: '2026-12-02T14:42:18.476Z'
-  model: Claude Opus 5.5
