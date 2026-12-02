@@ -1,1166 +1,891 @@
 properties:
-  name: Asset Dimension
   id: asset_dimension-4294
-  type: CUSTOM
+  name: Asset Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: asset_master_record_segment__anla-riyz
+    - datasetId: asset_master_record_segment__anla-riyz
       name: Asset_Master_Record_Segment__ANLA
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Company_Code__BUKRS
-        datatype:
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Company_Code__BUKRS
         primaryKeyOrdinal: 1
-      - name: Main_Asset_Number__ANLN1
-        datatype:
+        id: company_code__bukrs
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Main_Asset_Number__ANLN1
         primaryKeyOrdinal: 1
-      - name: Asset_Subnumber__ANLN2
-        datatype:
+        id: main_asset_number__anln1
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Asset_Subnumber__ANLN2
         primaryKeyOrdinal: 1
-      - name: Asset_Class__ANLKL
-        datatype:
+        id: asset_subnumber__anln2
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Asset_Class__ANLKL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Technical_Asset_Number__GEGST
-        datatype:
+        id: asset_class__anlkl
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Technical_Asset_Number__GEGST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_types__ANLAR
-        datatype:
+        id: technical_asset_number__gegst
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Asset_types__ANLAR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-        datatype:
+        id: asset_types__anlar
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Record_Created_On__ERDAT
-        datatype:
+        id: name_of_person_responsible_for_creating_the_object__ernam
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Record_Created_On__ERDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_Person_Who_Changed_Object__AENAM
-        datatype:
+        id: record_created_on__erdat
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_Person_Who_Changed_Object__AENAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Last_Changed_On__AEDAT
-        datatype:
+        id: name_of_person_who_changed_object__aenam
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Last_Changed_On__AEDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Account_Marked_for_Deletion__XLOEV
-        datatype:
+        id: last_changed_on__aedat
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Account_Marked_for_Deletion__XLOEV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
-        datatype:
+        id: indicator_account_marked_for_deletion__xloev
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Screen_Layout_for_Asset_Accounting__FELEI
-        datatype:
+        id: indicator_is_account_blocked_for_posting__xspeb
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Screen_Layout_for_Asset_Accounting__FELEI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Determination__KTOGR
-        datatype:
+        id: screen_layout_for_asset_accounting__felei
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Account_Determination__KTOGR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Open_Item_Management__XOPVW
-        datatype:
+        id: account_determination__ktogr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Open_Item_Management__XOPVW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Category__ANLTP
-        datatype:
+        id: indicator_open_item_management__xopvw
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Asset_Category__ANLTP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fiscal_Year_in_Which_First_Acquisition_Was_Posted__ZUJHR
-        datatype:
+        id: asset_category__anltp
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Fiscal_Year_in_Which_First_Acquisition_Was_Posted__ZUJHR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Period_in_Which_First_Acquisition_Was_Posted__ZUPER
-        datatype:
+        id: fiscal_year_in_which_first_acquisition_was_posted__zujhr
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Period_in_Which_First_Acquisition_Was_Posted__ZUPER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Value_Date_of_the_First_Posting__ZUGDT
-        datatype:
+        id: period_in_which_first_acquisition_was_posted__zuper
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Asset_Value_Date_of_the_First_Posting__ZUGDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Total_of_the_Active_Items_Displayed__AKTIV
-        datatype:
+        id: asset_value_date_of_the_first_posting__zugdt
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Total_of_the_Active_Items_Displayed__AKTIV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Value_Date_for_the_Last_Retirement__ABGDT
-        datatype:
+        id: total_of_the_active_items_displayed__aktiv
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Asset_Value_Date_for_the_Last_Retirement__ABGDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Deactivation_Date__DEAKT
-        datatype:
+        id: asset_value_date_for_the_last_retirement__abgdt
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Deactivation_Date__DEAKT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Planned_Retirement_Date__GPLAB
-        datatype:
+        id: deactivation_date__deakt
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Planned_Retirement_Date__GPLAB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Purchase_Order_Date__BSTDT
-        datatype:
+        id: planned_retirement_date__gplab
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Asset_Purchase_Order_Date__BSTDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Evaluation_group_1__ORD41
-        datatype:
+        id: asset_purchase_order_date__bstdt
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Evaluation_group_1__ORD41
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Evaluation_Group_2__ORD42
-        datatype:
+        id: evaluation_group_1__ord41
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Evaluation_Group_2__ORD42
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Evaluation_Group_3__ORD43
-        datatype:
+        id: evaluation_group_2__ord42
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Evaluation_Group_3__ORD43
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Evaluation_group_4__ORD44
-        datatype:
+        id: evaluation_group_3__ord43
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Evaluation_group_4__ORD44
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Super_Number__ANLUE
-        datatype:
+        id: evaluation_group_4__ord44
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Asset_Super_Number__ANLUE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Key_for_sorting_according_to_assignment_numbers__ZUAWA
-        datatype:
+        id: asset_super_number__anlue
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Key_for_sorting_according_to_assignment_numbers__ZUAWA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Historical_management__ANEQK
-        datatype:
+        id: key_for_sorting_according_to_assignment_numbers__zuawa
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Historical_management__ANEQK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Completeness_indicator_for_the_asset__ANEQS
-        datatype:
+        id: indicator_historical_management__aneqk
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Completeness_indicator_for_the_asset__ANEQS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Number_of_Supplier__LIFNR
-        datatype:
+        id: completeness_indicator_for_the_asset__aneqs
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Account_Number_of_Supplier__LIFNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Country_Region_Key__LAND1
-        datatype:
+        id: account_number_of_supplier__lifnr
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Country_Region_Key__LAND1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_asset_supplier__LIEFE
-        datatype:
+        id: country_region_key__land1
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Name_of_asset_supplier__LIEFE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Manufacturer_of_Asset__HERST
-        datatype:
+        id: name_of_asset_supplier__liefe
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Manufacturer_of_Asset__HERST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Property_Indicator__EIGKZ
-        datatype:
+        id: manufacturer_of_asset__herst
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Property_Indicator__EIGKZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Original_Asset_That_Was_Transferred__AIBN1
-        datatype:
+        id: property_indicator__eigkz
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Original_Asset_That_Was_Transferred__AIBN1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Original_Asset_That_Was_Transferred__AIBN2
-        datatype:
+        id: original_asset_that_was_transferred__aibn1
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Original_Asset_That_Was_Transferred__AIBN2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Original_Acquisition_Date_of_AuC_Transferred_Asset__AIBDT
-        datatype:
+        id: original_asset_that_was_transferred__aibn2
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Original_Acquisition_Date_of_AuC_Transferred_Asset__AIBDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fiscal_Year_of_Original_Acquisition__URJHR
-        datatype:
+        id: original_acquisition_date_of_auc_transferred_asset__aibdt
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Fiscal_Year_of_Original_Acquisition__URJHR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Original_Acquisition_Value__URWRT
-        datatype:
+        id: fiscal_year_of_original_acquisition__urjhr
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Original_Acquisition_Value__URWRT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: In_house_production_percentage__ANTEI
-        datatype:
+        id: original_acquisition_value__urwrt
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 5
           scale: 2
+        name: In_house_production_percentage__ANTEI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Old_Project_number_No_longer_used__PS_POSNR__PROJN
-        datatype:
+        id: in_house_production_percentage__antei
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Old_Project_number_No_longer_used__PS_POSNR__PROJN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Investment_Order__EAUFN
-        datatype:
+        id: old_project_number_no_longer_used__ps_posnr__projn
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Investment_Order__EAUFN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Base_Unit_of_Measure__MEINS
-        datatype:
+        id: investment_order__eaufn
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Base_Unit_of_Measure__MEINS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Quantity__MENGE
-        datatype:
+        id: base_unit_of_measure__meins
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 13
           scale: 3
+        name: Quantity__MENGE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Manufacturer_model_number__TYPBZ
-        datatype:
+        id: quantity__menge
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Manufacturer_model_number__TYPBZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reason_for_Investment__IZWEK
-        datatype:
+        id: manufacturer_model_number__typbz
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Reason_for_Investment__IZWEK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Inventory_Indicator__INKEN
-        datatype:
+        id: reason_for_investment__izwek
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Inventory_Indicator__INKEN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Last_Inventory_Date__IVDAT
-        datatype:
+        id: inventory_indicator__inken
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Last_Inventory_Date__IVDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Supplementary_Inventory_Specifications__INVZU
-        datatype:
+        id: last_inventory_date__ivdat
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Supplementary_Inventory_Specifications__INVZU
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Property_classification_key__VMGLI
-        datatype:
+        id: supplementary_inventory_specifications__invzu
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Property_classification_key__VMGLI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Manual_net_worth_tax_value__XVRMW
-        datatype:
+        id: property_classification_key__vmgli
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Manual_net_worth_tax_value__XVRMW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Manual_net_worth_tax_value__WRTMA
-        datatype:
+        id: manual_net_worth_tax_value__xvrmw
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Manual_net_worth_tax_value__WRTMA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Assessed_Value__EHWRT
-        datatype:
+        id: manual_net_worth_tax_value__wrtma
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Assessed_Value__EHWRT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
-        datatype:
+        id: assessed_value__ehwrt
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Date_of_last_notice_of_assessment__EHWZU
-        datatype:
+        id: foreign_payments_netherlands_ordering_party_ctry_reg__aufla
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Date_of_last_notice_of_assessment__EHWZU
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_of_the_Notice_of_Assessment__EHWNR
-        datatype:
+        id: date_of_last_notice_of_assessment__ehwzu
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Tax_Number_of_the_Notice_of_Assessment__EHWNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Land_Register_of__GRUVO
-        datatype:
+        id: tax_number_of_the_notice_of_assessment__ehwnr
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Land_Register_of__GRUVO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Land_Register_Entry_on__GREIN
-        datatype:
+        id: land_register_of__gruvo
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Land_Register_Entry_on__GREIN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Land_Register_Volume__GRBND
-        datatype:
+        id: land_register_entry_on__grein
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Land_Register_Volume__GRBND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Land_Register_Page__GRBLT
-        datatype:
+        id: land_register_volume__grbnd
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Land_Register_Page__GRBLT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Land_Register_Entry_Sequence_Number__GRLFD
-        datatype:
+        id: land_register_page__grblt
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Land_Register_Entry_Sequence_Number__GRLFD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Land_Register_Map_Number__FLURK
-        datatype:
+        id: land_register_entry_sequence_number__grlfd
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Land_Register_Map_Number__FLURK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Plot_Number__FLURN
-        datatype:
+        id: land_register_map_number__flurk
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Plot_Number__FLURN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Local_Tax_Office__FIAMT
-        datatype:
+        id: plot_number__flurn
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Local_Tax_Office__FIAMT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Start_date__STADT
-        datatype:
+        id: local_tax_office__fiamt
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Start_date__STADT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reason_for_Manual_Valuation_of_Net_Assets__GRUND
-        datatype:
+        id: start_date__stadt
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Reason_for_Manual_Valuation_of_Net_Assets__GRUND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Area_Unit__FEINS
-        datatype:
+        id: reason_for_manual_valuation_of_net_assets__grund
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Area_Unit__FEINS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Surface_Area__GRUFL
-        datatype:
+        id: area_unit__feins
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 13
           scale: 3
+        name: Surface_Area__GRUFL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Inventory_number__INVNR
-        datatype:
+        id: surface_area__grufl
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Inventory_number__INVNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_ID__VBUND
-        datatype:
+        id: inventory_number__invnr
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Company_ID__VBUND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Language_Key__SPRAS
-        datatype:
+        id: company_id__vbund
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Language_Key__SPRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__TXT50
-        datatype:
+        id: language_key__spras
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Name__TXT50
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Additional_Asset_Description__TXA50
-        datatype:
+        id: name__txt50
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Additional_Asset_Description__TXA50
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Long_Text_Active__XLTXID
-        datatype:
+        id: additional_asset_description__txa50
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Long_Text_Active__XLTXID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Long_text_indicatorProperty_values__XVERID
-        datatype:
+        id: indicator_long_text_active__xltxid
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Long_text_indicatorProperty_values__XVERID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Technical_View_Long_Text__XTCHID
-        datatype:
+        id: long_text_indicatorproperty_values__xverid
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Technical_View_Long_Text__XTCHID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Long_Text_Active__XKALID
-        datatype:
+        id: indicator_technical_view_long_text__xtchid
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Long_Text_Active__XKALID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Long_text_for_manufacturer_origin__XHERID
-        datatype:
+        id: indicator_long_text_active__xkalid
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Long_text_for_manufacturer_origin__XHERID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Leasing_Data_Long_Text__XLEAID
-        datatype:
+        id: indicator_long_text_for_manufacturer_origin__xherid
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Leasing_Data_Long_Text__XLEAID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_company__LEAFI
-        datatype:
+        id: indicator_leasing_data_long_text__xleaid
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Leasing_company__LEAFI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_agreement_date__LVDAT
-        datatype:
+        id: leasing_company__leafi
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Leasing_agreement_date__LVDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_agreement_notice_date__LKDAT
-        datatype:
+        id: leasing_agreement_date__lvdat
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Leasing_agreement_notice_date__LKDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lease_start_date__LEABG
-        datatype:
+        id: leasing_agreement_notice_date__lkdat
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Lease_start_date__LEABG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Length_of_Lease_in_Years__LEJAR
-        datatype:
+        id: lease_start_date__leabg
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Length_of_Lease_in_Years__LEJAR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Length_of_lease_in_periods__LEPER
-        datatype:
+        id: length_of_lease_in_years__lejar
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Length_of_lease_in_periods__LEPER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lease_payment_cycle__LRYTH
-        datatype:
+        id: length_of_lease_in_periods__leper
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Lease_payment_cycle__LRYTH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Periodic_lease_payment_paid_to_leasing_company_lessor__LEGEB
-        datatype:
+        id: lease_payment_cycle__lryth
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Periodic_lease_payment_paid_to_leasing_company_lessor__LEGEB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_base_value_as_new__LBASW
-        datatype:
+        id: periodic_lease_payment_paid_to_leasing_company_lessor__legeb
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Leasing_base_value_as_new__LBASW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leased_asset_purchase_price__LKAUF
-        datatype:
+        id: leasing_base_value_as_new__lbasw
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Leased_asset_purchase_price__LKAUF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_monthly_interest_rate_Capital_Lease__LMZIN
-        datatype:
+        id: leased_asset_purchase_price__lkauf
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 7
           scale: 4
+        name: Leasing_monthly_interest_rate_Capital_Lease__LMZIN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_Interest_Rate_Capital_Lease__LZINS
-        datatype:
+        id: leasing_monthly_interest_rate_capital_lease__lmzin
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 7
           scale: 4
+        name: Leasing_Interest_Rate_Capital_Lease__LZINS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Posting_date_of_the_last_lease_payment__LTZBW
-        datatype:
+        id: leasing_interest_rate_capital_lease__lzins
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Posting_date_of_the_last_lease_payment__LTZBW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Total_of_posted_leasing_payments__LKUZA
-        datatype:
+        id: posting_date_of_the_last_lease_payment__ltzbw
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Total_of_posted_leasing_payments__LKUZA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Total_leasing_interest_posted__LKUZI
-        datatype:
+        id: total_of_posted_leasing_payments__lkuza
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Total_leasing_interest_posted__LKUZI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Total_of_long_term_leasing_liability__LLAVB
-        datatype:
+        id: total_leasing_interest_posted__lkuzi
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Total_of_long_term_leasing_liability__LLAVB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Number_of_Lease_Payments__LEANZ
-        datatype:
+        id: total_of_long_term_leasing_liability__llavb
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 5
-          scale: 0
+        name: Number_of_Lease_Payments__LEANZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_agreement_number__LVTNR
-        datatype:
+        id: number_of_lease_payments__leanz
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Leasing_agreement_number__LVTNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_data_text__LETXT
-        datatype:
+        id: leasing_agreement_number__lvtnr
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Leasing_data_text__LETXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Capitalize_Fixed_Asset__XAKTIV
-        datatype:
+        id: leasing_data_text__letxt
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Capitalize_Fixed_Asset__XAKTIV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Type_of_change_to_table__ANUPD
-        datatype:
+        id: indicator_capitalize_fixed_asset__xaktiv
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Type_of_change_to_table__ANUPD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: No_of_Last_Document_with_Which_Posting_to_Asset_Was_Made__LBLNR
-        datatype:
+        id: indicator_type_of_change_to_table__anupd
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: No_of_Last_Document_with_Which_Posting_to_Asset_Was_Made__LBLNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_date_View_0__XV0DT
-        datatype:
+        id: no_of_last_document_with_which_posting_to_asset_was_made__lblnr
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_date_View_0__XV0DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_person_in_charge_who_changed_View0__XV0NM
-        datatype:
+        id: change_date_view_0__xv0dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_person_in_charge_who_changed_View0__XV0NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_date_View_1__XV1DT
-        datatype:
+        id: name_of_person_in_charge_who_changed_view0__xv0nm
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_date_View_1__XV1DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_person_in_charge_who_changed_view_1__XV1NM
-        datatype:
+        id: change_date_view_1__xv1dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_person_in_charge_who_changed_view_1__XV1NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_date_View_2__XV2DT
-        datatype:
+        id: name_of_person_in_charge_who_changed_view_1__xv1nm
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_date_View_2__XV2DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_the_person_in_charge_who_changed_view_2__XV2NM
-        datatype:
+        id: change_date_view_2__xv2dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_the_person_in_charge_who_changed_view_2__XV2NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_date_View_3__XV3DT
-        datatype:
+        id: name_of_the_person_in_charge_who_changed_view_2__xv2nm
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_date_View_3__XV3DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_the_person_in_charge_who_changed_view_3__XV3NM
-        datatype:
+        id: change_date_view_3__xv3dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_the_person_in_charge_who_changed_view_3__XV3NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_date_View_4__XV4DT
-        datatype:
+        id: name_of_the_person_in_charge_who_changed_view_3__xv3nm
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_date_View_4__XV4DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_the_person_in_charge_who_changed_view_4__XV4NM
-        datatype:
+        id: change_date_view_4__xv4dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_the_person_in_charge_who_changed_view_4__XV4NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_dateView_5__XV5DT
-        datatype:
+        id: name_of_the_person_in_charge_who_changed_view_4__xv4nm
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_dateView_5__XV5DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_the_person_in_charge_who_changed_view_5__XV5NM
-        datatype:
+        id: change_dateview_5__xv5dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_the_person_in_charge_who_changed_view_5__XV5NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_dateView_6__XV6DT
-        datatype:
+        id: name_of_the_person_in_charge_who_changed_view_5__xv5nm
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Change_dateView_6__XV6DT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_the_person_in_charge_who_changed_view_6__XV6NM
-        datatype:
+        id: change_dateview_6__xv6dt
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_the_person_in_charge_who_changed_view_6__XV6NM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Real_Estate__AIMMO
-        datatype:
+        id: name_of_the_person_in_charge_who_changed_view_6__xv6nm
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Real_Estate__AIMMO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Object_number_forecast__OBJNR
-        datatype:
+        id: indicator_real_estate__aimmo
+      - datatype:
           type: WSTRING
           length: 22
-          precision: 0
-          scale: 0
+        name: Object_number_forecast__OBJNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leasing_type__LEART
-        datatype:
+        id: object_number_forecast__objnr
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Leasing_type__LEART
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Advance_payments__LVORS
-        datatype:
+        id: leasing_type__leart
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Advance_payments__LVORS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Evaluation_Group_5__GDLGRP
-        datatype:
+        id: advance_payments__lvors
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Evaluation_Group_5__GDLGRP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Item_number_of_the_SD_document__POSNR
-        datatype:
+        id: evaluation_group_5__gdlgrp
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Item_number_of_the_SD_document__POSNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Ignore_memo_value__XERWRT
-        datatype:
+        id: item_number_of_the_sd_document__posnr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Ignore_memo_value__XERWRT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_acquired_used__XAFABCH
-        datatype:
+        id: indicator_ignore_memo_value__xerwrt
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Asset_acquired_used__XAFABCH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_asset_class_managed_as_group_asset__XANLGR
-        datatype:
+        id: asset_acquired_used__xafabch
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_asset_class_managed_as_group_asset__XANLGR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Search_Term_for_Matchcode_Search__MCOA1
-        datatype:
+        id: indicator_asset_class_managed_as_group_asset__xanlgr
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Search_Term_for_Matchcode_Search__MCOA1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_under_Construction_for_Investment_Measures__XINVM
-        datatype:
+        id: search_term_for_matchcode_search__mcoa1
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Asset_under_Construction_for_Investment_Measures__XINVM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: BOM_explosion_number__SERNR
-        datatype:
+        id: asset_under_construction_for_investment_measures__xinvm
+      - datatype:
           type: WSTRING
           length: 18
-          precision: 0
-          scale: 0
+        name: BOM_explosion_number__SERNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reason_for_Environmental_Investment__UMWKZ
-        datatype:
+        id: bom_explosion_number__sernr
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Reason_for_Environmental_Investment__UMWKZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Date_of_Last_Revaluation__LRVDAT
-        datatype:
+        id: reason_for_environmental_investment__umwkz
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Date_of_Last_Revaluation__LRVDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Change_Asset_Master_Record_from_Equipment_Master__ACT_CHANGE_PM
-        datatype:
+        id: date_of_last_revaluation__lrvdat
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Change_Asset_Master_Record_from_Equipment_Master__ACT_CHANGE_PM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Has_Time_Dependent_Valuation_Parameters_in_ANLBZA__HAS_TDDP
-        datatype:
+        id: change_asset_master_record_from_equipment_master__act_change_pm
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Asset_Has_Time_Dependent_Valuation_Parameters_in_ANLBZA__HAS_TDDP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Date_of_Last_Reorganization__LAST_REORG_DATE
-        datatype:
+        id: asset_has_time_dependent_valuation_parameters_in_anlbza__has_tddp
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Date_of_Last_Reorganization__LAST_REORG_DATE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Legacy_Data_Transfer_Date__LDT_DATE
-        datatype:
+        id: date_of_last_reorganization__last_reorg_date
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Legacy_Data_Transfer_Date__LDT_DATE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Legacy_Data_Transfer_sequence_number__LDT_SEQNO
-        datatype:
+        id: legacy_data_transfer_date__ldt_date
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Legacy_Data_Transfer_sequence_number__LDT_SEQNO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Data_Element_for_Extension_Include_Asset_Worklist__DUMMY_FAA_ASSET_INCL_EEW_PS
-        datatype:
+        id: legacy_data_transfer_sequence_number__ldt_seqno
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Data_Element_for_Extension_Include_Asset_Worklist__DUMMY_FAA_ASSET_INCL_EEW_PS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Internal_code__INTERNAL_CODE
-        datatype:
+        id: data_element_for_extension_include_asset_worklist__dummy_faa_asset_incl_eew_ps
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Internal_code__INTERNAL_CODE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Approval_document_number__APPROVAL_NUMBER
-        datatype:
+        id: internal_code__internal_code
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Approval_document_number__APPROVAL_NUMBER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Approval_version__APPROVAL_VERSION
-        datatype:
+        id: approval_document_number__approval_number
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Approval_version__APPROVAL_VERSION
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: bogus_asset_number__BOGUS_ANLN1
-        datatype:
+        id: approval_version__approval_version
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: bogus_asset_number__BOGUS_ANLN1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_version__ASSET_VERSION
-        datatype:
+        id: bogus_asset_number__bogus_anln1
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Asset_version__ASSET_VERSION
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Silent_Data_Migration_Status__SDM_STATUS
-        datatype:
+        id: asset_version__asset_version
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Silent_Data_Migration_Status__SDM_STATUS
         nullable: true
-        primaryKeyOrdinal: 0
+        id: silent_data_migration_status__sdm_status
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -1313,7 +1038,6 @@ properties:
       alias:
         - name: Asset_Master_Record_Segment__ANLA
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$asset_master_record_segment__anla-riyz'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

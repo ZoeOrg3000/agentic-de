@@ -1,0 +1,1056 @@
+properties:
+  id: costcenter_dimension-0553
+  name: CostCenter Dimension
+  inputDatasets:
+    - datasetId: costcenter_dimension-3672
+      name: CostCenter Dimension
+      taskId: dimensions-6155
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Controlling_Area__KOKRS}
+          alias:
+            - name: Controlling_Area__KOKRS
+              value: Controlling_Area__KOKRS
+        id: controlling_area__kokrs
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Cost_Center__KOSTL
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Cost_Center__KOSTL}
+          alias:
+            - name: Cost_Center__KOSTL
+              value: Cost_Center__KOSTL
+        id: cost_center__kostl
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: LEFT_Valid_To_Date__DATBI
+        nullable: true
+        expression:
+          expressionStatement: ${LEFT_Valid_To_Date__DATBI}
+          alias:
+            - name: LEFT_Valid_To_Date__DATBI
+              value: LEFT_Valid_To_Date__DATBI
+        id: left_valid_to_date__datbi
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Valid_From_Date__DATAB
+        nullable: true
+        expression:
+          expressionStatement: ${Valid_From_Date__DATAB}
+          alias:
+            - name: Valid_From_Date__DATAB
+              value: Valid_From_Date__DATAB
+        id: valid_from_date__datab
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Actual_Primary_Postings__BKZKP}
+          alias:
+            - name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+              value: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+        id: lock_indicator_for_actual_primary_postings__bkzkp
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Plan_Primary_Costs__PKZKP}
+          alias:
+            - name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+              value: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+        id: lock_indicator_for_plan_primary_costs__pkzkp
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__BUKRS
+        nullable: true
+        expression:
+          expressionStatement: ${Company_Code__BUKRS}
+          alias:
+            - name: Company_Code__BUKRS
+              value: Company_Code__BUKRS
+        id: company_code__bukrs
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Business_Area__GSBER
+        nullable: true
+        expression:
+          expressionStatement: ${Business_Area__GSBER}
+          alias:
+            - name: Business_Area__GSBER
+              value: Business_Area__GSBER
+        id: business_area__gsber
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Cost_Center_Category__KOSAR
+        nullable: true
+        expression:
+          expressionStatement: ${Cost_Center_Category__KOSAR}
+          alias:
+            - name: Cost_Center_Category__KOSAR
+              value: Cost_Center_Category__KOSAR
+        id: cost_center_category__kosar
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Person_Responsible__VERAK
+        nullable: true
+        expression:
+          expressionStatement: ${Person_Responsible__VERAK}
+          alias:
+            - name: Person_Responsible__VERAK
+              value: Person_Responsible__VERAK
+        id: person_responsible__verak
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Responsible__VERAK_USER
+        nullable: true
+        expression:
+          expressionStatement: ${User_Responsible__VERAK_USER}
+          alias:
+            - name: User_Responsible__VERAK_USER
+              value: User_Responsible__VERAK_USER
+        id: user_responsible__verak_user
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__WAERS
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_Key__WAERS}
+          alias:
+            - name: Currency_Key__WAERS
+              value: Currency_Key__WAERS
+        id: currency_key__waers
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Costing_Sheet__KALSM
+        nullable: true
+        expression:
+          expressionStatement: ${Costing_Sheet__KALSM}
+          alias:
+            - name: Costing_Sheet__KALSM
+              value: Costing_Sheet__KALSM
+        id: costing_sheet__kalsm
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Tax_Jurisdiction__TXJCD
+        nullable: true
+        expression:
+          expressionStatement: ${Tax_Jurisdiction__TXJCD}
+          alias:
+            - name: Tax_Jurisdiction__TXJCD
+              value: Tax_Jurisdiction__TXJCD
+        id: tax_jurisdiction__txjcd
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Profit_Center__PRCTR
+        nullable: true
+        expression:
+          expressionStatement: ${Profit_Center__PRCTR}
+          alias:
+            - name: Profit_Center__PRCTR
+              value: Profit_Center__PRCTR
+        id: profit_center__prctr
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Plant__WERKS
+        nullable: true
+        expression:
+          expressionStatement: ${Plant__WERKS}
+          alias:
+            - name: Plant__WERKS
+              value: Plant__WERKS
+        id: plant__werks
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_System__LOGSYSTEM
+        nullable: true
+        expression:
+          expressionStatement: ${Logical_System__LOGSYSTEM}
+          alias:
+            - name: Logical_System__LOGSYSTEM
+              value: Logical_System__LOGSYSTEM
+        id: logical_system__logsystem
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Created_On__ERSDA
+        nullable: true
+        expression:
+          expressionStatement: ${Created_On__ERSDA}
+          alias:
+            - name: Created_On__ERSDA
+              value: Created_On__ERSDA
+        id: created_on__ersda
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Name__USNAM
+        nullable: true
+        expression:
+          expressionStatement: ${User_Name__USNAM}
+          alias:
+            - name: User_Name__USNAM
+              value: User_Name__USNAM
+        id: user_name__usnam
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Actual_Secondary_Costs__BKZKS}
+          alias:
+            - name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+              value: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+        id: lock_indicator_for_actual_secondary_costs__bkzks
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Actual_Revenue_Postings__BKZER}
+          alias:
+            - name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+              value: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+        id: lock_indicator_for_actual_revenue_postings__bkzer
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Commitment_Update__BKZOB
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Commitment_Update__BKZOB}
+          alias:
+            - name: Lock_Indicator_for_Commitment_Update__BKZOB
+              value: Lock_Indicator_for_Commitment_Update__BKZOB
+        id: lock_indicator_for_commitment_update__bkzob
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Plan_Secondary_Costs__PKZKS}
+          alias:
+            - name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+              value: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+        id: lock_indicator_for_plan_secondary_costs__pkzks
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Planning_Revenues__PKZER
+        nullable: true
+        expression:
+          expressionStatement: ${Lock_Indicator_for_Planning_Revenues__PKZER}
+          alias:
+            - name: Lock_Indicator_for_Planning_Revenues__PKZER
+              value: Lock_Indicator_for_Planning_Revenues__PKZER
+        id: lock_indicator_for_planning_revenues__pkzer
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Indicator_for_Allowed_Allocation_Methods__VMETH
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_for_Allowed_Allocation_Methods__VMETH}
+          alias:
+            - name: Indicator_for_Allowed_Allocation_Methods__VMETH
+              value: Indicator_for_Allowed_Allocation_Methods__VMETH
+        id: indicator_for_allowed_allocation_methods__vmeth
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Recording_Consumption_Quantities__MGEFL
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_for_Recording_Consumption_Quantities__MGEFL}
+          alias:
+            - name: Indicator_for_Recording_Consumption_Quantities__MGEFL
+              value: Indicator_for_Recording_Consumption_Quantities__MGEFL
+        id: indicator_for_recording_consumption_quantities__mgefl
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Department__ABTEI
+        nullable: true
+        expression:
+          expressionStatement: ${Department__ABTEI}
+          alias:
+            - name: Department__ABTEI
+              value: Department__ABTEI
+        id: department__abtei
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Subsequent_Cost_Center__NKOST
+        nullable: true
+        expression:
+          expressionStatement: ${Subsequent_Cost_Center__NKOST}
+          alias:
+            - name: Subsequent_Cost_Center__NKOST
+              value: Subsequent_Cost_Center__NKOST
+        id: subsequent_cost_center__nkost
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Usage_of_the_condition_table__KVEWE
+        nullable: true
+        expression:
+          expressionStatement: ${Usage_of_the_condition_table__KVEWE}
+          alias:
+            - name: Usage_of_the_condition_table__KVEWE
+              value: Usage_of_the_condition_table__KVEWE
+        id: usage_of_the_condition_table__kvewe
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Application__KAPPL
+        nullable: true
+        expression:
+          expressionStatement: ${Application__KAPPL}
+          alias:
+            - name: Application__KAPPL
+              value: Application__KAPPL
+        id: application__kappl
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: CO_CCA_Overhead_Key__KOSZSCHL
+        nullable: true
+        expression:
+          expressionStatement: ${CO_CCA_Overhead_Key__KOSZSCHL}
+          alias:
+            - name: CO_CCA_Overhead_Key__KOSZSCHL
+              value: CO_CCA_Overhead_Key__KOSZSCHL
+        id: co_cca_overhead_key__koszschl
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Country_Region_Key__LAND1
+        nullable: true
+        expression:
+          expressionStatement: ${Country_Region_Key__LAND1}
+          alias:
+            - name: Country_Region_Key__LAND1
+              value: Country_Region_Key__LAND1
+        id: country_region_key__land1
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Title__ANRED
+        nullable: true
+        expression:
+          expressionStatement: ${Title__ANRED}
+          alias:
+            - name: Title__ANRED
+              value: Title__ANRED
+        id: title__anred
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name__NAME1
+        nullable: true
+        expression:
+          expressionStatement: ${Name__NAME1}
+          alias:
+            - name: Name__NAME1
+              value: Name__NAME1
+        id: name__name1
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_2__NAME2
+        nullable: true
+        expression:
+          expressionStatement: ${Name_2__NAME2}
+          alias:
+            - name: Name_2__NAME2
+              value: Name_2__NAME2
+        id: name_2__name2
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_3__NAME3
+        nullable: true
+        expression:
+          expressionStatement: ${Name_3__NAME3}
+          alias:
+            - name: Name_3__NAME3
+              value: Name_3__NAME3
+        id: name_3__name3
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name__NAME4
+        nullable: true
+        expression:
+          expressionStatement: ${Name__NAME4}
+          alias:
+            - name: Name__NAME4
+              value: Name__NAME4
+        id: name__name4
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: City__ORT01
+        nullable: true
+        expression:
+          expressionStatement: ${City__ORT01}
+          alias:
+            - name: City__ORT01
+              value: City__ORT01
+        id: city__ort01
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: District__ORT02
+        nullable: true
+        expression:
+          expressionStatement: ${District__ORT02}
+          alias:
+            - name: District__ORT02
+              value: District__ORT02
+        id: district__ort02
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Street_and_House_Number__STRAS
+        nullable: true
+        expression:
+          expressionStatement: ${Street_and_House_Number__STRAS}
+          alias:
+            - name: Street_and_House_Number__STRAS
+              value: Street_and_House_Number__STRAS
+        id: street_and_house_number__stras
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: PO_Box__PFACH
+        nullable: true
+        expression:
+          expressionStatement: ${PO_Box__PFACH}
+          alias:
+            - name: PO_Box__PFACH
+              value: PO_Box__PFACH
+        id: po_box__pfach
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Postal_Code__PSTLZ
+        nullable: true
+        expression:
+          expressionStatement: ${Postal_Code__PSTLZ}
+          alias:
+            - name: Postal_Code__PSTLZ
+              value: Postal_Code__PSTLZ
+        id: postal_code__pstlz
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: PO_Box_Postal_Code__PSTL2
+        nullable: true
+        expression:
+          expressionStatement: ${PO_Box_Postal_Code__PSTL2}
+          alias:
+            - name: PO_Box_Postal_Code__PSTL2
+              value: PO_Box_Postal_Code__PSTL2
+        id: po_box_postal_code__pstl2
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Region_State_Province_County__REGIO
+        nullable: true
+        expression:
+          expressionStatement: ${Region_State_Province_County__REGIO}
+          alias:
+            - name: Region_State_Province_County__REGIO
+              value: Region_State_Province_County__REGIO
+        id: region_state_province_county__regio
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Language_Key__SPRAS
+        nullable: true
+        expression:
+          expressionStatement: ${Language_Key__SPRAS}
+          alias:
+            - name: Language_Key__SPRAS
+              value: Language_Key__SPRAS
+        id: language_key__spras
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Telebox_number__TELBX
+        nullable: true
+        expression:
+          expressionStatement: ${Telebox_number__TELBX}
+          alias:
+            - name: Telebox_number__TELBX
+              value: Telebox_number__TELBX
+        id: telebox_number__telbx
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: First_telephone_number__TELF1
+        nullable: true
+        expression:
+          expressionStatement: ${First_telephone_number__TELF1}
+          alias:
+            - name: First_telephone_number__TELF1
+              value: First_telephone_number__TELF1
+        id: first_telephone_number__telf1
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Second_telephone_number__TELF2
+        nullable: true
+        expression:
+          expressionStatement: ${Second_telephone_number__TELF2}
+          alias:
+            - name: Second_telephone_number__TELF2
+              value: Second_telephone_number__TELF2
+        id: second_telephone_number__telf2
+      - datatype:
+          type: WSTRING
+          length: 31
+          originalTypeFull: NVARCHAR(31)
+        name: Fax_Number__TELFX
+        nullable: true
+        expression:
+          expressionStatement: ${Fax_Number__TELFX}
+          alias:
+            - name: Fax_Number__TELFX
+              value: Fax_Number__TELFX
+        id: fax_number__telfx
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Teletex_number__TELTX
+        nullable: true
+        expression:
+          expressionStatement: ${Teletex_number__TELTX}
+          alias:
+            - name: Teletex_number__TELTX
+              value: Teletex_number__TELTX
+        id: teletex_number__teltx
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Telex_number__TELX1
+        nullable: true
+        expression:
+          expressionStatement: ${Telex_number__TELX1}
+          alias:
+            - name: Telex_number__TELX1
+              value: Telex_number__TELX1
+        id: telex_number__telx1
+      - datatype:
+          type: WSTRING
+          length: 14
+          originalTypeFull: NVARCHAR(14)
+        name: Data_communication_line_no__DATLT
+        nullable: true
+        expression:
+          expressionStatement: ${Data_communication_line_no__DATLT}
+          alias:
+            - name: Data_communication_line_no__DATLT
+              value: Data_communication_line_no__DATLT
+        id: data_communication_line_no__datlt
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Printer_Destination_for_CCtr_Report__DRNAM
+        nullable: true
+        expression:
+          expressionStatement: ${Printer_Destination_for_CCtr_Report__DRNAM}
+          alias:
+            - name: Printer_Destination_for_CCtr_Report__DRNAM
+              value: Printer_Destination_for_CCtr_Report__DRNAM
+        id: printer_destination_for_cctr_report__drnam
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Standard_Hierarchy_Area__KHINR
+        nullable: true
+        expression:
+          expressionStatement: ${Standard_Hierarchy_Area__KHINR}
+          alias:
+            - name: Standard_Hierarchy_Area__KHINR
+              value: Standard_Hierarchy_Area__KHINR
+        id: standard_hierarchy_area__khinr
+      - datatype:
+          type: WSTRING
+          length: 23
+          originalTypeFull: NVARCHAR(23)
+        name: Cost_Collector_Key__CCKEY
+        nullable: true
+        expression:
+          expressionStatement: ${Cost_Collector_Key__CCKEY}
+          alias:
+            - name: Cost_Collector_Key__CCKEY
+              value: Cost_Collector_Key__CCKEY
+        id: cost_collector_key__cckey
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+        nullable: true
+        expression:
+          expressionStatement: ${Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL}
+          alias:
+            - name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+              value: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+        id: completion_flag_for_the_cost_center_master_record__kompl
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Object_Is_Statistical__STAKZ
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Object_Is_Statistical__STAKZ}
+          alias:
+            - name: Indicator_Object_Is_Statistical__STAKZ
+              value: Indicator_Object_Is_Statistical__STAKZ
+        id: indicator_object_is_statistical__stakz
+      - datatype:
+          type: WSTRING
+          length: 22
+          originalTypeFull: NVARCHAR(22)
+        name: Object_number_forecast__OBJNR
+        nullable: true
+        expression:
+          expressionStatement: ${Object_number_forecast__OBJNR}
+          alias:
+            - name: Object_number_forecast__OBJNR
+              value: Object_number_forecast__OBJNR
+        id: object_number_forecast__objnr
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Function_of_Transaction_TPPL__FUNKT
+        nullable: true
+        expression:
+          expressionStatement: ${Function_of_Transaction_TPPL__FUNKT}
+          alias:
+            - name: Function_of_Transaction_TPPL__FUNKT
+              value: Function_of_Transaction_TPPL__FUNKT
+        id: function_of_transaction_tppl__funkt
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Alternative_Function_of_Cost_Center__AFUNK
+        nullable: true
+        expression:
+          expressionStatement: ${Alternative_Function_of_Cost_Center__AFUNK}
+          alias:
+            - name: Alternative_Function_of_Cost_Center__AFUNK
+              value: Alternative_Function_of_Cost_Center__AFUNK
+        id: alternative_function_of_cost_center__afunk
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+        nullable: true
+        expression:
+          expressionStatement: ${Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL}
+          alias:
+            - name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+              value: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+        id: template_for_activity_independent_formula_planning__cpi_templ
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+        nullable: true
+        expression:
+          expressionStatement: ${Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL}
+          alias:
+            - name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+              value: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+        id: template_for_activity_dependent_formula_planning__cpd_templ
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Functional_Area__FUNC_AREA
+        nullable: true
+        expression:
+          expressionStatement: ${Functional_Area__FUNC_AREA}
+          alias:
+            - name: Functional_Area__FUNC_AREA
+              value: Functional_Area__FUNC_AREA
+        id: functional_area__func_area
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+        nullable: true
+        expression:
+          expressionStatement: ${Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL}
+          alias:
+            - name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+              value: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+        id: template_activity_independent_allocation_to_cost_center__sci_templ
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+        nullable: true
+        expression:
+          expressionStatement: ${Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL}
+          alias:
+            - name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+              value: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+        id: template_activity_dependent_allocation_to_cost_center__scd_templ
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: CCA_TEMPL_SKI__SKI_TEMPL
+        nullable: true
+        expression:
+          expressionStatement: ${CCA_TEMPL_SKI__SKI_TEMPL}
+          alias:
+            - name: CCA_TEMPL_SKI__SKI_TEMPL
+              value: CCA_TEMPL_SKI__SKI_TEMPL
+        id: cca_templ_ski__ski_templ
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+        nullable: true
+        expression:
+          expressionStatement: ${Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL}
+          alias:
+            - name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+              value: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+        id: template_act_stat_key_figure_cost_center_activity_type__skd_templ
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Layout__VNAME
+        nullable: true
+        expression:
+          expressionStatement: ${Layout__VNAME}
+          alias:
+            - name: Layout__VNAME
+              value: Layout__VNAME
+        id: layout__vname
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Rules_for_Issuing_an_Invoice__RECID
+        nullable: true
+        expression:
+          expressionStatement: ${Rules_for_Issuing_an_Invoice__RECID}
+          alias:
+            - name: Rules_for_Issuing_an_Invoice__RECID
+              value: Rules_for_Issuing_an_Invoice__RECID
+        id: rules_for_issuing_an_invoice__recid
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Equity_type__ETYPE
+        nullable: true
+        expression:
+          expressionStatement: ${Equity_type__ETYPE}
+          alias:
+            - name: Equity_type__ETYPE
+              value: Equity_type__ETYPE
+        id: equity_type__etype
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Joint_Venture_Object_Type__JV_OTYPE
+        nullable: true
+        expression:
+          expressionStatement: ${Joint_Venture_Object_Type__JV_OTYPE}
+          alias:
+            - name: Joint_Venture_Object_Type__JV_OTYPE
+              value: Joint_Venture_Object_Type__JV_OTYPE
+        id: joint_venture_object_type__jv_otype
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: JIB_JIBE_Class__JV_JIBCL
+        nullable: true
+        expression:
+          expressionStatement: ${JIB_JIBE_Class__JV_JIBCL}
+          alias:
+            - name: JIB_JIBE_Class__JV_JIBCL
+              value: JIB_JIBE_Class__JV_JIBCL
+        id: jib_jibe_class__jv_jibcl
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: JIB_JIBE_Subclass_A__JV_JIBSA
+        nullable: true
+        expression:
+          expressionStatement: ${JIB_JIBE_Subclass_A__JV_JIBSA}
+          alias:
+            - name: JIB_JIBE_Subclass_A__JV_JIBSA
+              value: JIB_JIBE_Subclass_A__JV_JIBSA
+        id: jib_jibe_subclass_a__jv_jibsa
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Regulatory_indicator__FERC_IND
+        nullable: true
+        expression:
+          expressionStatement: ${Regulatory_indicator__FERC_IND}
+          alias:
+            - name: Regulatory_indicator__FERC_IND
+              value: Regulatory_indicator__FERC_IND
+        id: regulatory_indicator__ferc_ind
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+        nullable: true
+        expression:
+          expressionStatement: ${Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY}
+          alias:
+            - name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+              value: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+        id: dummy_function_in_length_1__eew_csks_ps_dummy
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+        nullable: true
+        expression:
+          expressionStatement: ${Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR}
+          alias:
+            - name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+              value: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+        id: budget_carrying_cost_center__budget_carrying_cost_ctr
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Budget_Availability_Control_Profile__AVC_PROFILE
+        nullable: true
+        expression:
+          expressionStatement: ${Budget_Availability_Control_Profile__AVC_PROFILE}
+          alias:
+            - name: Budget_Availability_Control_Profile__AVC_PROFILE
+              value: Budget_Availability_Control_Profile__AVC_PROFILE
+        id: budget_availability_control_profile__avc_profile
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+        nullable: true
+        expression:
+          expressionStatement: ${Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE}
+          alias:
+            - name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+              value: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+        id: budget_availability_control_for_cost_centers_is_active__avc_active
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Fund__FUND
+        nullable: true
+        expression:
+          expressionStatement: ${Fund__FUND}
+          alias:
+            - name: Fund__FUND
+              value: Fund__FUND
+        id: fund__fund
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Grant__GRANT_ID
+        nullable: true
+        expression:
+          expressionStatement: ${Grant__GRANT_ID}
+          alias:
+            - name: Grant__GRANT_ID
+              value: Grant__GRANT_ID
+        id: grant__grant_id
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED}
+          alias:
+            - name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+              value: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+        id: indicator_for_fund_with_fixed_assignment__fund_fix_assigned
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED}
+          alias:
+            - name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+              value: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+        id: indicator_for_grant_with_fixed_assignment__grant_fix_assigned
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED}
+          alias:
+            - name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+              value: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+        id: indicator_for_functional_area_with_fixed_assignment__func_area_fix_assigned
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: RIGHT_Valid_To_Date__DATBI
+        nullable: true
+        expression:
+          expressionStatement: ${RIGHT_Valid_To_Date__DATBI}
+          alias:
+            - name: RIGHT_Valid_To_Date__DATBI
+              value: RIGHT_Valid_To_Date__DATBI
+        id: right_valid_to_date__datbi
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: General_Name__KTEXT
+        nullable: true
+        expression:
+          expressionStatement: ${General_Name__KTEXT}
+          alias:
+            - name: General_Name__KTEXT
+              value: General_Name__KTEXT
+        id: general_name__ktext
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Long_Text__LTEXT
+        nullable: true
+        expression:
+          expressionStatement: ${Long_Text__LTEXT}
+          alias:
+            - name: Long_Text__LTEXT
+              value: Long_Text__LTEXT
+        id: long_text__ltext
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Description_of_merchant_ID_of_credit_card_company__MCTXT
+        nullable: true
+        expression:
+          expressionStatement: ${Description_of_merchant_ID_of_credit_card_company__MCTXT}
+          alias:
+            - name: Description_of_merchant_ID_of_credit_card_company__MCTXT
+              value: Description_of_merchant_ID_of_credit_card_company__MCTXT
+        id: description_of_merchant_id_of_credit_card_company__mctxt
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

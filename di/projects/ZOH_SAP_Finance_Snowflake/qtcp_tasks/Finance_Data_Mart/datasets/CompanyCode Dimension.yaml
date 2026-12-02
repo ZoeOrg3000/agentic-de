@@ -1,0 +1,1320 @@
+properties:
+  id: companycode_dimension-nl9i
+  name: CompanyCode Dimension
+  inputDatasets:
+    - datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+  datasetAttributes:
+    materialized: ON
+    hasStandardViewsWithHeaders: ON
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__BUKRS
+        nullable: true
+        primaryKeyOrdinal: 1
+        id: company_code__bukrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Name_of_Company_Code_or_Company__BUTXT
+        nullable: true
+        id: name_of_company_code_or_company__butxt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: City__ORT01
+        nullable: true
+        id: city__ort01
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Country_Region_Key__LAND1
+        nullable: true
+        id: country_region_key__land1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__WAERS
+        nullable: true
+        id: currency_key__waers
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Language_Key__SPRAS
+        nullable: true
+        id: language_key__spras
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Chart_of_Accounts__KTOPL
+        nullable: true
+        id: chart_of_accounts__ktopl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Maximum_exchange_rate_deviation_in_percent__WAABW
+        nullable: true
+        id: maximum_exchange_rate_deviation_in_percent__waabw
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Fiscal_Year_Variant__PERIV
+        nullable: true
+        id: fiscal_year_variant__periv
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Allocation_Indicator__KOKFI
+        nullable: true
+        id: allocation_indicator__kokfi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Company__RCOMP
+        nullable: true
+        id: company__rcomp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Address__ADRNR
+        nullable: true
+        id: address__adrnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: VAT_Registration_Number__STCEG
+        nullable: true
+        id: vat_registration_number__stceg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Financial_Management_Area__FIKRS
+        nullable: true
+        id: financial_management_area__fikrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Project_Cash_Management_active__XFMCO
+        nullable: true
+        id: indicator_project_cash_management_active__xfmco
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Cash_Budget_Management_Active__XFMCB
+        nullable: true
+        id: indicator_cash_budget_management_active__xfmcb
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Activate_Update_in_Funds_Management__XFMCA
+        nullable: true
+        id: activate_update_in_funds_management__xfmca
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Tax_Jurisdiction__TXJCD
+        nullable: true
+        id: tax_jurisdiction__txjcd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE
+        nullable: true
+        id: funds_center_can_be_assigned_to_an_account_in_hr_from__fmhrdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Company_code_is_a_template__XTEMPLT
+        nullable: true
+        id: company_code_is_a_template__xtemplt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Transit_Plant__TRANSIT_PLANT
+        nullable: true
+        id: transit_plant__transit_plant
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Company_Code_Variant_Screen__BUVAR
+        nullable: true
+        id: company_code_variant_screen__buvar
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Cash_Management_and_Forecast_Company_Code__FDBUK
+        nullable: true
+        id: cash_management_and_forecast_company_code__fdbuk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Cash_Management_Activated__XFDIS
+        nullable: true
+        id: indicator_cash_management_activated__xfdis
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Propose_Current_Date_As_Value_Date__XVALV
+        nullable: true
+        id: indicator_propose_current_date_as_value_date__xvalv
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Discount_base_amount_is_the_net_value__XSKFN
+        nullable: true
+        id: indicator_discount_base_amount_is_the_net_value__xskfn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Credit_Control_Area__KKBER
+        nullable: true
+        id: credit_control_area__kkber
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN
+        nullable: true
+        id: indicator_base_amount_for_tax_is_net_of_discount___xmwsn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL
+        nullable: true
+        id: rules_for_copying_from_the_sample_account_for_g_l_accounts__mregl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Business_Area_Financial_Statements_Required__XGSBE
+        nullable: true
+        id: indicator_business_area_financial_statements_required__xgsbe
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Propose_Fiscal_Year__XGJRV
+        nullable: true
+        id: indicator_propose_fiscal_year__xgjrv
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT
+        nullable: true
+        id: indicator_post_translations_for_exchange_rate_differences__xkdft
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Productive_Company_Code__XPROD
+        nullable: true
+        id: indicator_productive_company_code__xprod
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Purchase_Account_Processing_Is_Active__XEINK
+        nullable: true
+        id: indicator_purchase_account_processing_is_active__xeink
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_JVA_Active__XJVAA
+        nullable: true
+        id: indicator_jva_active__xjvaa
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Financial_Assets_Management_Active__XVVWA
+        nullable: true
+        id: indicator_financial_assets_management_active__xvvwa
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA
+        nullable: true
+        id: indicator_no_exchange_rate_difference_when_clearing_in_lc__xslta
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM
+        nullable: true
+        id: indicator_updating_mm_in_cash_mgmt_forecast_activated__xfdmm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD
+        nullable: true
+        id: indicator_updating_sd_in_cash_mgmt_forecast_activated__xfdsd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Company_Code_Is_in_Another_System__XEXTB
+        nullable: true
+        id: indicator_company_code_is_in_another_system__xextb
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Receiver_Company_Code__EBUKR
+        nullable: true
+        id: receiver_company_code__ebukr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Alternative_Chart_of_Accounts__KTOP2
+        nullable: true
+        id: alternative_chart_of_accounts__ktop2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Taxes_on_Sales_Purchases_Group__UMKRS
+        nullable: true
+        id: taxes_on_sales_purchases_group__umkrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Name_of_global_company_code__BUKRS_GLOB
+        nullable: true
+        id: name_of_global_company_code__bukrs_glob
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Field_Status_Variant__FSTVA
+        nullable: true
+        id: field_status_variant__fstva
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Posting_Period_Variant__OPVAR
+        nullable: true
+        id: posting_period_variant__opvar
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_hedge_request_active__XCOVR
+        nullable: true
+        id: indicator_hedge_request_active__xcovr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        nullable: true
+        id: foreign_currency_translation_for_tax_items__txkrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Workflow_Variant__WFVAR
+        nullable: true
+        id: workflow_variant__wfvar
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: G_L_account_authorization_check_in_inventory_management__XBBBF
+        nullable: true
+        id: g_l_account_authorization_check_in_inventory_management__xbbbf
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE
+        nullable: true
+        id: g_l_account_authorization_check_in_po_scheduling_agreement__xbbbe
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: G_L_account_authorization_check_in_purchase_requisitions__XBBBA
+        nullable: true
+        id: g_l_account_authorization_check_in_purchase_requisitions__xbbba
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: G_L_account_authorization_check_in_contracts__XBBKO
+        nullable: true
+        id: g_l_account_authorization_check_in_contracts__xbbko
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT
+        nullable: true
+        id: indicator_document_date_as_the_basis_for_tax_determination__xstdt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV
+        nullable: true
+        id: input_tax_code_for_non_taxable_transactions__mwskv
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA
+        nullable: true
+        id: output_tax_code_for_non_taxable_transactions__mwska
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA
+        nullable: true
+        id: foreign_trade_import_data_control_in_mm_purchase_orders__impda
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Negative_Posting__XNEGP
+        nullable: true
+        id: indicator_negative_posting__xnegp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI
+        nullable: true
+        id: indicator_can_credit_control_area_be_overwritten__xkkbi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Extended_Withholding_Tax_Active__WT_NEWWT
+        nullable: true
+        id: indicator_extended_withholding_tax_active__wt_newwt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Procedure_for_Setting_the_Posting_Date__PP_PDATE
+        nullable: true
+        id: procedure_for_setting_the_posting_date__pp_pdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Inflation_Method__INFMT
+        nullable: true
+        id: inflation_method__infmt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Funds_Reservation_Field_Status_Variant__FSTVARE
+        nullable: true
+        id: funds_reservation_field_status_variant__fstvare
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Foreign_trade_Import_data_copying_control_for_GR__KOPIM
+        nullable: true
+        id: foreign_trade_import_data_copying_control_for_gr__kopim
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG
+        nullable: true
+        id: foreign_trade_screen_ctrl_of_impdata_f_mm_goods_rececipt__dkweg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Method_for_Offsetting_Account_Determination__OFFSACCT
+        nullable: true
+        id: method_for_offsetting_account_determination__offsacct
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR
+        nullable: true
+        id: additional_settings_variant_for_busarea_financial_statemnts__bapovar
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Cost_of_Sales_Accounting_Status__XCOS
+        nullable: true
+        id: cost_of_sales_accounting_status__xcos
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Accounts_Receivable_Pledging_Active__XCESSION
+        nullable: true
+        id: accounts_receivable_pledging_active__xcession
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Term_for_Installment_Payment__XSPLT
+        nullable: true
+        id: indicator_term_for_installment_payment__xsplt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Surcharge_Calculation_Method__SURCCM
+        nullable: true
+        id: surcharge_calculation_method__surccm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV
+        nullable: true
+        id: document_type_for_provisions_for_taxes_on_services_received__dtprov
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC
+        nullable: true
+        id: document_type_for_journal_voucher_amount_correction__dtamtc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC
+        nullable: true
+        id: document_type_for_journal_voucher_tax_code_correction__dttaxc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type_for_Remittance_Challans__DTTDSP
+        nullable: true
+        id: document_type_for_remittance_challans__dttdsp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Deferred_Tax_Rule__DTAXR
+        nullable: true
+        id: deferred_tax_rule__dtaxr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Tax_Reporting_Date_Active_in_Documents__XVATDATE
+        nullable: true
+        id: tax_reporting_date_active_in_documents__xvatdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR
+        nullable: true
+        id: manage_variant_of_posting_period_for_company_code_ledger__pst_per_var
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: G_L_account_authorization_check_in_shopping_cart__XBBSC
+        nullable: true
+        id: g_l_account_authorization_check_in_shopping_cart__xbbsc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Hide_Entry_in_Value_Help__F_OBSOLETE
+        nullable: true
+        id: hide_entry_in_value_help__f_obsolete
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC
+        nullable: true
+        id: activate_account_assignment_derivation_in_funds_management__fm_derive_acc
+        properties:
+          documentMetadata: false
+  dimensionDatasetSettings:
+    type: TYPE1
+    rootDataEntityId:
+      datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+    mapping:
+      columns:
+        - columnName: Company_Code__BUKRS
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Company_Code__BUKRS}
+            alias:
+              - name: Company_Code__BUKRS
+                value: Company_Code__BUKRS
+        - columnName: Name_of_Company_Code_or_Company__BUTXT
+          type: NONE
+          expression:
+            expressionStatement: ${Name_of_Company_Code_or_Company__BUTXT}
+            alias:
+              - name: Name_of_Company_Code_or_Company__BUTXT
+                value: Name_of_Company_Code_or_Company__BUTXT
+        - columnName: City__ORT01
+          type: NONE
+          expression:
+            expressionStatement: ${City__ORT01}
+            alias:
+              - name: City__ORT01
+                value: City__ORT01
+        - columnName: Country_Region_Key__LAND1
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Key__LAND1}
+            alias:
+              - name: Country_Region_Key__LAND1
+                value: Country_Region_Key__LAND1
+        - columnName: Currency_Key__WAERS
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key__WAERS}
+            alias:
+              - name: Currency_Key__WAERS
+                value: Currency_Key__WAERS
+        - columnName: Language_Key__SPRAS
+          type: NONE
+          expression:
+            expressionStatement: ${Language_Key__SPRAS}
+            alias:
+              - name: Language_Key__SPRAS
+                value: Language_Key__SPRAS
+        - columnName: Chart_of_Accounts__KTOPL
+          type: NONE
+          expression:
+            expressionStatement: ${Chart_of_Accounts__KTOPL}
+            alias:
+              - name: Chart_of_Accounts__KTOPL
+                value: Chart_of_Accounts__KTOPL
+        - columnName: Maximum_exchange_rate_deviation_in_percent__WAABW
+          type: NONE
+          expression:
+            expressionStatement: ${Maximum_exchange_rate_deviation_in_percent__WAABW}
+            alias:
+              - name: Maximum_exchange_rate_deviation_in_percent__WAABW
+                value: Maximum_exchange_rate_deviation_in_percent__WAABW
+        - columnName: Fiscal_Year_Variant__PERIV
+          type: NONE
+          expression:
+            expressionStatement: ${Fiscal_Year_Variant__PERIV}
+            alias:
+              - name: Fiscal_Year_Variant__PERIV
+                value: Fiscal_Year_Variant__PERIV
+        - columnName: Allocation_Indicator__KOKFI
+          type: NONE
+          expression:
+            expressionStatement: ${Allocation_Indicator__KOKFI}
+            alias:
+              - name: Allocation_Indicator__KOKFI
+                value: Allocation_Indicator__KOKFI
+        - columnName: Company__RCOMP
+          type: NONE
+          expression:
+            expressionStatement: ${Company__RCOMP}
+            alias:
+              - name: Company__RCOMP
+                value: Company__RCOMP
+        - columnName: Address__ADRNR
+          type: NONE
+          expression:
+            expressionStatement: ${Address__ADRNR}
+            alias:
+              - name: Address__ADRNR
+                value: Address__ADRNR
+        - columnName: VAT_Registration_Number__STCEG
+          type: NONE
+          expression:
+            expressionStatement: ${VAT_Registration_Number__STCEG}
+            alias:
+              - name: VAT_Registration_Number__STCEG
+                value: VAT_Registration_Number__STCEG
+        - columnName: Financial_Management_Area__FIKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Financial_Management_Area__FIKRS}
+            alias:
+              - name: Financial_Management_Area__FIKRS
+                value: Financial_Management_Area__FIKRS
+        - columnName: Indicator_Project_Cash_Management_active__XFMCO
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Project_Cash_Management_active__XFMCO}
+            alias:
+              - name: Indicator_Project_Cash_Management_active__XFMCO
+                value: Indicator_Project_Cash_Management_active__XFMCO
+        - columnName: Indicator_Cash_Budget_Management_Active__XFMCB
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Cash_Budget_Management_Active__XFMCB}
+            alias:
+              - name: Indicator_Cash_Budget_Management_Active__XFMCB
+                value: Indicator_Cash_Budget_Management_Active__XFMCB
+        - columnName: Activate_Update_in_Funds_Management__XFMCA
+          type: NONE
+          expression:
+            expressionStatement: ${Activate_Update_in_Funds_Management__XFMCA}
+            alias:
+              - name: Activate_Update_in_Funds_Management__XFMCA
+                value: Activate_Update_in_Funds_Management__XFMCA
+        - columnName: Tax_Jurisdiction__TXJCD
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Jurisdiction__TXJCD}
+            alias:
+              - name: Tax_Jurisdiction__TXJCD
+                value: Tax_Jurisdiction__TXJCD
+        - columnName: Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE}
+            alias:
+              - name: Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE
+                value: Funds_center_can_be_assigned_to_an_account_in_HR_from__FMHRDATE
+        - columnName: Company_code_is_a_template__XTEMPLT
+          type: NONE
+          expression:
+            expressionStatement: ${Company_code_is_a_template__XTEMPLT}
+            alias:
+              - name: Company_code_is_a_template__XTEMPLT
+                value: Company_code_is_a_template__XTEMPLT
+        - columnName: Transit_Plant__TRANSIT_PLANT
+          type: NONE
+          expression:
+            expressionStatement: ${Transit_Plant__TRANSIT_PLANT}
+            alias:
+              - name: Transit_Plant__TRANSIT_PLANT
+                value: Transit_Plant__TRANSIT_PLANT
+        - columnName: Company_Code_Variant_Screen__BUVAR
+          type: NONE
+          expression:
+            expressionStatement: ${Company_Code_Variant_Screen__BUVAR}
+            alias:
+              - name: Company_Code_Variant_Screen__BUVAR
+                value: Company_Code_Variant_Screen__BUVAR
+        - columnName: Cash_Management_and_Forecast_Company_Code__FDBUK
+          type: NONE
+          expression:
+            expressionStatement: ${Cash_Management_and_Forecast_Company_Code__FDBUK}
+            alias:
+              - name: Cash_Management_and_Forecast_Company_Code__FDBUK
+                value: Cash_Management_and_Forecast_Company_Code__FDBUK
+        - columnName: Indicator_Cash_Management_Activated__XFDIS
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Cash_Management_Activated__XFDIS}
+            alias:
+              - name: Indicator_Cash_Management_Activated__XFDIS
+                value: Indicator_Cash_Management_Activated__XFDIS
+        - columnName: Indicator_Propose_Current_Date_As_Value_Date__XVALV
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Propose_Current_Date_As_Value_Date__XVALV}
+            alias:
+              - name: Indicator_Propose_Current_Date_As_Value_Date__XVALV
+                value: Indicator_Propose_Current_Date_As_Value_Date__XVALV
+        - columnName: Indicator_Discount_base_amount_is_the_net_value__XSKFN
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Discount_base_amount_is_the_net_value__XSKFN}
+            alias:
+              - name: Indicator_Discount_base_amount_is_the_net_value__XSKFN
+                value: Indicator_Discount_base_amount_is_the_net_value__XSKFN
+        - columnName: Credit_Control_Area__KKBER
+          type: NONE
+          expression:
+            expressionStatement: ${Credit_Control_Area__KKBER}
+            alias:
+              - name: Credit_Control_Area__KKBER
+                value: Credit_Control_Area__KKBER
+        - columnName: Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN}
+            alias:
+              - name: Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN
+                value: Indicator_Base_amount_for_tax_is_net_of_discount___XMWSN
+        - columnName: Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL
+          type: NONE
+          expression:
+            expressionStatement: ${Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL}
+            alias:
+              - name: Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL
+                value: Rules_for_Copying_from_the_Sample_Account_for_G_L_Accounts__MREGL
+        - columnName: Indicator_Business_Area_Financial_Statements_Required__XGSBE
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Business_Area_Financial_Statements_Required__XGSBE}
+            alias:
+              - name: Indicator_Business_Area_Financial_Statements_Required__XGSBE
+                value: Indicator_Business_Area_Financial_Statements_Required__XGSBE
+        - columnName: Indicator_Propose_Fiscal_Year__XGJRV
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Propose_Fiscal_Year__XGJRV}
+            alias:
+              - name: Indicator_Propose_Fiscal_Year__XGJRV
+                value: Indicator_Propose_Fiscal_Year__XGJRV
+        - columnName: Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT}
+            alias:
+              - name: Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT
+                value: Indicator_Post_Translations_for_Exchange_Rate_Differences__XKDFT
+        - columnName: Indicator_Productive_Company_Code__XPROD
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Productive_Company_Code__XPROD}
+            alias:
+              - name: Indicator_Productive_Company_Code__XPROD
+                value: Indicator_Productive_Company_Code__XPROD
+        - columnName: Indicator_Purchase_Account_Processing_Is_Active__XEINK
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Purchase_Account_Processing_Is_Active__XEINK}
+            alias:
+              - name: Indicator_Purchase_Account_Processing_Is_Active__XEINK
+                value: Indicator_Purchase_Account_Processing_Is_Active__XEINK
+        - columnName: Indicator_JVA_Active__XJVAA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_JVA_Active__XJVAA}
+            alias:
+              - name: Indicator_JVA_Active__XJVAA
+                value: Indicator_JVA_Active__XJVAA
+        - columnName: Indicator_Financial_Assets_Management_Active__XVVWA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Financial_Assets_Management_Active__XVVWA}
+            alias:
+              - name: Indicator_Financial_Assets_Management_Active__XVVWA
+                value: Indicator_Financial_Assets_Management_Active__XVVWA
+        - columnName: Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA}
+            alias:
+              - name: Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA
+                value: Indicator_No_Exchange_Rate_Difference_When_Clearing_in_LC__XSLTA
+        - columnName: Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM}
+            alias:
+              - name: Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM
+                value: Indicator_Updating_MM_in_Cash_Mgmt_Forecast_Activated__XFDMM
+        - columnName: Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD}
+            alias:
+              - name: Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD
+                value: Indicator_Updating_SD_in_Cash_Mgmt_Forecast_Activated__XFDSD
+        - columnName: Indicator_Company_Code_Is_in_Another_System__XEXTB
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Company_Code_Is_in_Another_System__XEXTB}
+            alias:
+              - name: Indicator_Company_Code_Is_in_Another_System__XEXTB
+                value: Indicator_Company_Code_Is_in_Another_System__XEXTB
+        - columnName: Receiver_Company_Code__EBUKR
+          type: NONE
+          expression:
+            expressionStatement: ${Receiver_Company_Code__EBUKR}
+            alias:
+              - name: Receiver_Company_Code__EBUKR
+                value: Receiver_Company_Code__EBUKR
+        - columnName: Alternative_Chart_of_Accounts__KTOP2
+          type: NONE
+          expression:
+            expressionStatement: ${Alternative_Chart_of_Accounts__KTOP2}
+            alias:
+              - name: Alternative_Chart_of_Accounts__KTOP2
+                value: Alternative_Chart_of_Accounts__KTOP2
+        - columnName: Taxes_on_Sales_Purchases_Group__UMKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Taxes_on_Sales_Purchases_Group__UMKRS}
+            alias:
+              - name: Taxes_on_Sales_Purchases_Group__UMKRS
+                value: Taxes_on_Sales_Purchases_Group__UMKRS
+        - columnName: Name_of_global_company_code__BUKRS_GLOB
+          type: NONE
+          expression:
+            expressionStatement: ${Name_of_global_company_code__BUKRS_GLOB}
+            alias:
+              - name: Name_of_global_company_code__BUKRS_GLOB
+                value: Name_of_global_company_code__BUKRS_GLOB
+        - columnName: Field_Status_Variant__FSTVA
+          type: NONE
+          expression:
+            expressionStatement: ${Field_Status_Variant__FSTVA}
+            alias:
+              - name: Field_Status_Variant__FSTVA
+                value: Field_Status_Variant__FSTVA
+        - columnName: Posting_Period_Variant__OPVAR
+          type: NONE
+          expression:
+            expressionStatement: ${Posting_Period_Variant__OPVAR}
+            alias:
+              - name: Posting_Period_Variant__OPVAR
+                value: Posting_Period_Variant__OPVAR
+        - columnName: Indicator_hedge_request_active__XCOVR
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_hedge_request_active__XCOVR}
+            alias:
+              - name: Indicator_hedge_request_active__XCOVR
+                value: Indicator_hedge_request_active__XCOVR
+        - columnName: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Foreign_Currency_Translation_for_Tax_Items__TXKRS}
+            alias:
+              - name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+                value: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        - columnName: Workflow_Variant__WFVAR
+          type: NONE
+          expression:
+            expressionStatement: ${Workflow_Variant__WFVAR}
+            alias:
+              - name: Workflow_Variant__WFVAR
+                value: Workflow_Variant__WFVAR
+        - columnName: G_L_account_authorization_check_in_inventory_management__XBBBF
+          type: NONE
+          expression:
+            expressionStatement: ${G_L_account_authorization_check_in_inventory_management__XBBBF}
+            alias:
+              - name: G_L_account_authorization_check_in_inventory_management__XBBBF
+                value: G_L_account_authorization_check_in_inventory_management__XBBBF
+        - columnName: G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE
+          type: NONE
+          expression:
+            expressionStatement: ${G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE}
+            alias:
+              - name: G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE
+                value: G_L_account_authorization_check_in_PO_scheduling_agreement__XBBBE
+        - columnName: G_L_account_authorization_check_in_purchase_requisitions__XBBBA
+          type: NONE
+          expression:
+            expressionStatement: ${G_L_account_authorization_check_in_purchase_requisitions__XBBBA}
+            alias:
+              - name: G_L_account_authorization_check_in_purchase_requisitions__XBBBA
+                value: G_L_account_authorization_check_in_purchase_requisitions__XBBBA
+        - columnName: G_L_account_authorization_check_in_contracts__XBBKO
+          type: NONE
+          expression:
+            expressionStatement: ${G_L_account_authorization_check_in_contracts__XBBKO}
+            alias:
+              - name: G_L_account_authorization_check_in_contracts__XBBKO
+                value: G_L_account_authorization_check_in_contracts__XBBKO
+        - columnName: Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT}
+            alias:
+              - name: Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT
+                value: Indicator_Document_Date_As_the_Basis_for_Tax_Determination__XSTDT
+        - columnName: Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV
+          type: NONE
+          expression:
+            expressionStatement: ${Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV}
+            alias:
+              - name: Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV
+                value: Input_Tax_Code_for_Non_Taxable_Transactions__MWSKV
+        - columnName: Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA
+          type: NONE
+          expression:
+            expressionStatement: ${Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA}
+            alias:
+              - name: Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA
+                value: Output_Tax_Code_for_Non_Taxable_Transactions__MWSKA
+        - columnName: Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA
+          type: NONE
+          expression:
+            expressionStatement: ${Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA}
+            alias:
+              - name: Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA
+                value: Foreign_Trade_Import_Data_Control_in_MM_Purchase_Orders__IMPDA
+        - columnName: Indicator_Negative_Posting__XNEGP
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Negative_Posting__XNEGP}
+            alias:
+              - name: Indicator_Negative_Posting__XNEGP
+                value: Indicator_Negative_Posting__XNEGP
+        - columnName: Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI}
+            alias:
+              - name: Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI
+                value: Indicator_Can_Credit_Control_Area_Be_Overwritten__XKKBI
+        - columnName: Indicator_Extended_Withholding_Tax_Active__WT_NEWWT
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Extended_Withholding_Tax_Active__WT_NEWWT}
+            alias:
+              - name: Indicator_Extended_Withholding_Tax_Active__WT_NEWWT
+                value: Indicator_Extended_Withholding_Tax_Active__WT_NEWWT
+        - columnName: Procedure_for_Setting_the_Posting_Date__PP_PDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Procedure_for_Setting_the_Posting_Date__PP_PDATE}
+            alias:
+              - name: Procedure_for_Setting_the_Posting_Date__PP_PDATE
+                value: Procedure_for_Setting_the_Posting_Date__PP_PDATE
+        - columnName: Inflation_Method__INFMT
+          type: NONE
+          expression:
+            expressionStatement: ${Inflation_Method__INFMT}
+            alias:
+              - name: Inflation_Method__INFMT
+                value: Inflation_Method__INFMT
+        - columnName: Funds_Reservation_Field_Status_Variant__FSTVARE
+          type: NONE
+          expression:
+            expressionStatement: ${Funds_Reservation_Field_Status_Variant__FSTVARE}
+            alias:
+              - name: Funds_Reservation_Field_Status_Variant__FSTVARE
+                value: Funds_Reservation_Field_Status_Variant__FSTVARE
+        - columnName: Foreign_trade_Import_data_copying_control_for_GR__KOPIM
+          type: NONE
+          expression:
+            expressionStatement: ${Foreign_trade_Import_data_copying_control_for_GR__KOPIM}
+            alias:
+              - name: Foreign_trade_Import_data_copying_control_for_GR__KOPIM
+                value: Foreign_trade_Import_data_copying_control_for_GR__KOPIM
+        - columnName: Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG
+          type: NONE
+          expression:
+            expressionStatement: ${Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG}
+            alias:
+              - name: Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG
+                value: Foreign_Trade_Screen_ctrl_of_impdata_f_MM_goods_rececipt__DKWEG
+        - columnName: Method_for_Offsetting_Account_Determination__OFFSACCT
+          type: NONE
+          expression:
+            expressionStatement: ${Method_for_Offsetting_Account_Determination__OFFSACCT}
+            alias:
+              - name: Method_for_Offsetting_Account_Determination__OFFSACCT
+                value: Method_for_Offsetting_Account_Determination__OFFSACCT
+        - columnName: Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR
+          type: NONE
+          expression:
+            expressionStatement: ${Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR}
+            alias:
+              - name: Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR
+                value: Additional_settings_variant_for_busarea_financial_statemnts__BAPOVAR
+        - columnName: Cost_of_Sales_Accounting_Status__XCOS
+          type: NONE
+          expression:
+            expressionStatement: ${Cost_of_Sales_Accounting_Status__XCOS}
+            alias:
+              - name: Cost_of_Sales_Accounting_Status__XCOS
+                value: Cost_of_Sales_Accounting_Status__XCOS
+        - columnName: Accounts_Receivable_Pledging_Active__XCESSION
+          type: NONE
+          expression:
+            expressionStatement: ${Accounts_Receivable_Pledging_Active__XCESSION}
+            alias:
+              - name: Accounts_Receivable_Pledging_Active__XCESSION
+                value: Accounts_Receivable_Pledging_Active__XCESSION
+        - columnName: Indicator_Term_for_Installment_Payment__XSPLT
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Term_for_Installment_Payment__XSPLT}
+            alias:
+              - name: Indicator_Term_for_Installment_Payment__XSPLT
+                value: Indicator_Term_for_Installment_Payment__XSPLT
+        - columnName: Surcharge_Calculation_Method__SURCCM
+          type: NONE
+          expression:
+            expressionStatement: ${Surcharge_Calculation_Method__SURCCM}
+            alias:
+              - name: Surcharge_Calculation_Method__SURCCM
+                value: Surcharge_Calculation_Method__SURCCM
+        - columnName: Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV}
+            alias:
+              - name: Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV
+                value: Document_Type_for_Provisions_for_Taxes_on_Services_Received__DTPROV
+        - columnName: Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC}
+            alias:
+              - name: Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC
+                value: Document_Type_for_Journal_Voucher_Amount_Correction__DTAMTC
+        - columnName: Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC}
+            alias:
+              - name: Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC
+                value: Document_Type_for_Journal_Voucher_Tax_Code_Correction__DTTAXC
+        - columnName: Document_Type_for_Remittance_Challans__DTTDSP
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Type_for_Remittance_Challans__DTTDSP}
+            alias:
+              - name: Document_Type_for_Remittance_Challans__DTTDSP
+                value: Document_Type_for_Remittance_Challans__DTTDSP
+        - columnName: Deferred_Tax_Rule__DTAXR
+          type: NONE
+          expression:
+            expressionStatement: ${Deferred_Tax_Rule__DTAXR}
+            alias:
+              - name: Deferred_Tax_Rule__DTAXR
+                value: Deferred_Tax_Rule__DTAXR
+        - columnName: Tax_Reporting_Date_Active_in_Documents__XVATDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Reporting_Date_Active_in_Documents__XVATDATE}
+            alias:
+              - name: Tax_Reporting_Date_Active_in_Documents__XVATDATE
+                value: Tax_Reporting_Date_Active_in_Documents__XVATDATE
+        - columnName: Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR
+          type: NONE
+          expression:
+            expressionStatement: ${Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR}
+            alias:
+              - name: Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR
+                value: Manage_Variant_of_Posting_Period_for_Company_Code_Ledger__PST_PER_VAR
+        - columnName: G_L_account_authorization_check_in_shopping_cart__XBBSC
+          type: NONE
+          expression:
+            expressionStatement: ${G_L_account_authorization_check_in_shopping_cart__XBBSC}
+            alias:
+              - name: G_L_account_authorization_check_in_shopping_cart__XBBSC
+                value: G_L_account_authorization_check_in_shopping_cart__XBBSC
+        - columnName: Hide_Entry_in_Value_Help__F_OBSOLETE
+          type: NONE
+          expression:
+            expressionStatement: ${Hide_Entry_in_Value_Help__F_OBSOLETE}
+            alias:
+              - name: Hide_Entry_in_Value_Help__F_OBSOLETE
+                value: Hide_Entry_in_Value_Help__F_OBSOLETE
+        - columnName: Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC
+          type: NONE
+          expression:
+            expressionStatement: ${Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC}
+            alias:
+              - name: Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC
+                value: Activate_Account_Assignment_Derivation_in_Funds_Management__FM_DERIVE_ACC
+    fullyType2Sources: false
+    subtype: MODEL_BASED
+    materializedSource: false

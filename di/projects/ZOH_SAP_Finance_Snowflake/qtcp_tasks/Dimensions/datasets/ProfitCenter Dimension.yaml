@@ -1,434 +1,329 @@
 properties:
-  name: ProfitCenter Dimension
   id: profitcenter_dimension-9496
-  type: CUSTOM
+  name: ProfitCenter Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: profit_center_master_data_table__cepc-riy1
+    - datasetId: profit_center_master_data_table__cepc-riy1
       name: Profit_Center_Master_Data_Table__CEPC
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: texts_for_profit_center_master_data__cepct-riy4
+      taskId: sap_finance_snowflake_mirror-bfsq
+    - datasetId: texts_for_profit_center_master_data__cepct-riy4
       name: Texts_for_Profit_Center_Master_Data__CEPCT
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Profit_Center__PRCTR
-        datatype:
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Profit_Center__PRCTR
         primaryKeyOrdinal: 1
-      - name: LEFT_Valid_To_Date__DATBI
-        datatype:
+        id: profit_center__prctr
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: LEFT_Valid_To_Date__DATBI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Controlling_Area__KOKRS
-        datatype:
+        id: left_valid_to_date__datbi
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Controlling_Area__KOKRS
         primaryKeyOrdinal: 1
-      - name: Valid_From_Date__DATAB
-        datatype:
+        id: controlling_area__kokrs
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Valid_From_Date__DATAB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Created_On__ERSDA
-        datatype:
+        id: valid_from_date__datab
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Created_On__ERSDA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: User_Name__USNAM
-        datatype:
+        id: created_on__ersda
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: User_Name__USNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Classification_System_Characteristics__MERKMAL
-        datatype:
+        id: user_name__usnam
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Classification_System_Characteristics__MERKMAL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Department__ABTEI
-        datatype:
+        id: classification_system_characteristics__merkmal
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Department__ABTEI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Person_Responsible__VERAK
-        datatype:
+        id: department__abtei
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Person_Responsible__VERAK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: User_Responsible__VERAK_USER
-        datatype:
+        id: person_responsible__verak
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: User_Responsible__VERAK_USER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_Key__WAERS
-        datatype:
+        id: user_responsible__verak_user
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Currency_Key__WAERS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Successor_profit_center__NPRCTR
-        datatype:
+        id: currency_key__waers
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Successor_profit_center__NPRCTR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Country_Region_Key__LAND1
-        datatype:
+        id: successor_profit_center__nprctr
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Country_Region_Key__LAND1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Title__ANRED
-        datatype:
+        id: country_region_key__land1
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Title__ANRED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__NAME1
-        datatype:
+        id: title__anred
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name__NAME1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_2__NAME2
-        datatype:
+        id: name__name1
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_2__NAME2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_3__NAME3
-        datatype:
+        id: name_2__name2
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_3__NAME3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__NAME4
-        datatype:
+        id: name_3__name3
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name__NAME4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City__ORT01
-        datatype:
+        id: name__name4
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: City__ORT01
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: District__ORT02
-        datatype:
+        id: city__ort01
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: District__ORT02
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Street_and_House_Number__STRAS
-        datatype:
+        id: district__ort02
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Street_and_House_Number__STRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box__PFACH
-        datatype:
+        id: street_and_house_number__stras
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box__PFACH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Postal_Code__PSTLZ
-        datatype:
+        id: po_box__pfach
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Postal_Code__PSTLZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box_Postal_Code__PSTL2
-        datatype:
+        id: postal_code__pstlz
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box_Postal_Code__PSTL2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Language_Key__SPRAS
-        datatype:
+        id: po_box_postal_code__pstl2
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Language_Key__SPRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Telebox_number__TELBX
-        datatype:
+        id: language_key__spras
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Telebox_number__TELBX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: First_telephone_number__TELF1
-        datatype:
+        id: telebox_number__telbx
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: First_telephone_number__TELF1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Second_telephone_number__TELF2
-        datatype:
+        id: first_telephone_number__telf1
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Second_telephone_number__TELF2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fax_Number__TELFX
-        datatype:
+        id: second_telephone_number__telf2
+      - datatype:
           type: WSTRING
           length: 31
-          precision: 0
-          scale: 0
+        name: Fax_Number__TELFX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Teletex_number__TELTX
-        datatype:
+        id: fax_number__telfx
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Teletex_number__TELTX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Telex_number__TELX1
-        datatype:
+        id: teletex_number__teltx
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Telex_number__TELX1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Data_communication_line_no__DATLT
-        datatype:
+        id: telex_number__telx1
+      - datatype:
           type: WSTRING
           length: 14
-          precision: 0
-          scale: 0
+        name: Data_communication_line_no__DATLT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Printer_name_for_profit_center__DRNAM
-        datatype:
+        id: data_communication_line_no__datlt
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Printer_name_for_profit_center__DRNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Standard_Hierarchy_Area__KHINR
-        datatype:
+        id: printer_name_for_profit_center__drnam
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Standard_Hierarchy_Area__KHINR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_Code__BUKRS
-        datatype:
+        id: standard_hierarchy_area__khinr
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Company_Code__BUKRS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Layout__VNAME
-        datatype:
+        id: company_code__bukrs
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Layout__VNAME
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Rules_for_Issuing_an_Invoice__RECID
-        datatype:
+        id: layout__vname
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Rules_for_Issuing_an_Invoice__RECID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Equity_type__ETYPE
-        datatype:
+        id: rules_for_issuing_an_invoice__recid
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Equity_type__ETYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Jurisdiction__TXJCD
-        datatype:
+        id: equity_type__etype
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Tax_Jurisdiction__TXJCD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Region_State_Province_County__REGIO
-        datatype:
+        id: tax_jurisdiction__txjcd
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Region_State_Province_County__REGIO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Usage_of_the_condition_table__KVEWE
-        datatype:
+        id: region_state_province_county__regio
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Usage_of_the_condition_table__KVEWE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Application__KAPPL
-        datatype:
+        id: usage_of_the_condition_table__kvewe
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Application__KAPPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Procedure_Pricing_Output_Control_Acct_Det_Costing__KALSM
-        datatype:
+        id: application__kappl
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Procedure_Pricing_Output_Control_Acct_Det_Costing__KALSM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Logical_System__LOGSYSTEM
-        datatype:
+        id: procedure_pricing_output_control_acct_det_costing__kalsm
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Logical_System__LOGSYSTEM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_indicator__LOCK_IND
-        datatype:
+        id: logical_system__logsystem
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_indicator__LOCK_IND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Template_for_Formula_Planning_in_Profit_Centers__PCA_TEMPLATE
-        datatype:
+        id: lock_indicator__lock_ind
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Template_for_Formula_Planning_in_Profit_Centers__PCA_TEMPLATE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT
-        datatype:
+        id: template_for_formula_planning_in_profit_centers__pca_template
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Application_segment_business_partner_AGenFFI_or_VSD__SEGMENT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Dummy_function_in_length_1__EEW_CEPC_PS_DUMMY
-        datatype:
+        id: application_segment_business_partner_agenffi_or_vsd__segment
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Dummy_function_in_length_1__EEW_CEPC_PS_DUMMY
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: RIGHT_Valid_To_Date__DATBI
-        datatype:
+        id: dummy_function_in_length_1__eew_cepc_ps_dummy
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: RIGHT_Valid_To_Date__DATBI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: General_Name__KTEXT
-        datatype:
+        id: right_valid_to_date__datbi
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: General_Name__KTEXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Long_Text__LTEXT
-        datatype:
+        id: general_name__ktext
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Long_Text__LTEXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description_of_merchant_ID_of_credit_card_company__MCTXT
-        datatype:
+        id: long_text__ltext
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Description_of_merchant_ID_of_credit_card_company__MCTXT
         nullable: true
-        primaryKeyOrdinal: 0
+        id: description_of_merchant_id_of_credit_card_company__mctxt
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -554,7 +449,6 @@ properties:
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$profit_center_master_data_table__cepc-riy1'
         - name: Texts_for_Profit_Center_Master_Data__CEPCT
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$texts_for_profit_center_master_data__cepct-riy4'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

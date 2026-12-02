@@ -1,0 +1,500 @@
+relationships:
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: company_code__bukrs
+    name: AccountsPayables_CompanyCodeDimension
+    id: accountspayables_companycodedimension-1537
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: controllingarea_dimension-2040
+      name: ControllingArea Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: AccountsPayables_ControllingAreaDimension
+    id: accountspayables_controllingareadimension-7499
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: costcenter_dimension-0553
+      name: CostCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+      - sourceColumn: Original_cost_center__UKOSTL
+        targetColumn: Cost_Center__KOSTL
+        sourceColumnId: Original_cost_center__UKOSTL-54a4
+        targetColumnId: cost_center__kostl
+    name: AccountsPayables_CostCenterDimension
+    id: accountspayables_costcenterdimension-9911
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: customer_dimension-6047
+      name: Customer Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Customer_Number__KUNNR
+        targetColumn: Customer_Number__KUNNR
+        sourceColumnId: customer_number__kunnr
+        targetColumnId: customer_number__kunnr
+    name: AccountsPayables_CustomerDimension
+    id: accountspayables_customerdimension-1489
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: profitcenter_dimension-1207
+      name: ProfitCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Profit_Center__PRCTR
+        targetColumn: Profit_Center__PRCTR
+        sourceColumnId: profit_center__prctr
+        targetColumnId: profit_center__prctr
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: AccountsPayables_ProfitCenterDimension
+    id: accountspayables_profitcenterdimension-6599
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: supplier_dimension-5060
+      name: Supplier Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Account_Number_of_Supplier__LIFNR
+        targetColumn: Account_Number_of_Supplier__LIFNR
+        sourceColumnId: account_number_of_supplier__lifnr
+        targetColumnId: account_number_of_supplier__lifnr
+    name: AccountsPayables_SupplierDimension
+    id: accountspayables_supplierdimension-5331
+  - sourceEntity:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: universaljournalheader-2249
+      name: UniversalJournalHeader
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: bukrs
+      - sourceColumn: Document_Number_of_an_Accounting_Document__BELNR
+        targetColumn: Document_Number_of_an_Accounting_Document__BELNR
+        sourceColumnId: document_number_of_an_accounting_document__belnr
+        targetColumnId: belnr
+      - sourceColumn: Fiscal_Year__GJAHR
+        targetColumn: Fiscal_Year__GJAHR
+        sourceColumnId: fiscal_year__gjahr
+        targetColumnId: gjahr
+    name: AccountsPayables_UniversalJournalHeader
+    id: accountspayables_universaljournalheader-7409
+  - sourceEntity:
+      datasetId: accountsreceivables-2101
+      name: AccountsReceivables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: company_code__bukrs
+    name: AccountsReceivables_CompanyCodeDimension
+    id: accountsreceivables_companycodedimension-8113
+  - sourceEntity:
+      datasetId: accountsreceivables-2101
+      name: AccountsReceivables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: costcenter_dimension-0553
+      name: CostCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+      - sourceColumn: Original_cost_center__UKOSTL
+        targetColumn: Cost_Center__KOSTL
+        sourceColumnId: Original_cost_center__UKOSTL-35cd
+        targetColumnId: cost_center__kostl
+    name: AccountsReceivables_CostCenterDimension
+    id: accountsreceivables_costcenterdimension-8590
+  - sourceEntity:
+      datasetId: accountsreceivables-2101
+      name: AccountsReceivables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: customer_dimension-6047
+      name: Customer Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Customer_Number__KUNNR
+        targetColumn: Customer_Number__KUNNR
+        sourceColumnId: customer_number__kunnr
+        targetColumnId: customer_number__kunnr
+    name: AccountsReceivables_CustomerDimension
+    id: accountsreceivables_customerdimension-5467
+  - sourceEntity:
+      datasetId: accountsreceivables-2101
+      name: AccountsReceivables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: profitcenter_dimension-1207
+      name: ProfitCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Profit_Center__PRCTR
+        targetColumn: Profit_Center__PRCTR
+        sourceColumnId: profit_center__prctr
+        targetColumnId: profit_center__prctr
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: AccountsReceivables_ProfitCenterDimension
+    id: accountsreceivables_profitcenterdimension-2289
+  - sourceEntity:
+      datasetId: accountsreceivables-2101
+      name: AccountsReceivables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: supplier_dimension-5060
+      name: Supplier Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Account_Number_of_Supplier__LIFNR
+        targetColumn: Account_Number_of_Supplier__LIFNR
+        sourceColumnId: account_number_of_supplier__lifnr
+        targetColumnId: account_number_of_supplier__lifnr
+    name: AccountsReceivables_SupplierDimension
+    id: accountsreceivables_supplierdimension-0999
+  - sourceEntity:
+      datasetId: accountsreceivables-2101
+      name: AccountsReceivables
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: universaljournalheader-2249
+      name: UniversalJournalHeader
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: bukrs
+      - sourceColumn: Document_Number_of_an_Accounting_Document__BELNR
+        targetColumn: Document_Number_of_an_Accounting_Document__BELNR
+        sourceColumnId: document_number_of_an_accounting_document__belnr
+        targetColumnId: belnr
+      - sourceColumn: Fiscal_Year__GJAHR
+        targetColumn: Fiscal_Year__GJAHR
+        sourceColumnId: fiscal_year__gjahr
+        targetColumnId: gjahr
+    name: AccountsReceivables_UniversalJournalHeader
+    id: accountsreceivables_universaljournalheader-4016
+  - sourceEntity:
+      datasetId: depreciationswriteups-0770
+      name: DepreciationsWriteups
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: asset_dimension-2807
+      name: Asset Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__BUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__bukrs
+        targetColumnId: company_code__bukrs
+      - sourceColumn: Main_Asset_Number__ANLN1
+        targetColumn: Main_Asset_Number__ANLN1
+        sourceColumnId: main_asset_number__anln1
+        targetColumnId: main_asset_number__anln1
+      - sourceColumn: Asset_Subnumber__ANLN2
+        targetColumn: Asset_Subnumber__ANLN2
+        sourceColumnId: asset_subnumber__anln2
+        targetColumnId: asset_subnumber__anln2
+    name: DepreciationsWriteups_AssetDimension
+    id: depreciationswriteups_assetdimension-8289
+  - sourceEntity:
+      datasetId: depreciationswriteups-0770
+      name: DepreciationsWriteups
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__BUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__bukrs
+        targetColumnId: company_code__bukrs
+    name: DepreciationsWriteups_CompanyCodeDimension
+    id: depreciationswriteups_companycodedimension-5942
+  - sourceEntity:
+      datasetId: depreciationswriteups-0770
+      name: DepreciationsWriteups
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: controllingarea_dimension-2040
+      name: ControllingArea Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: Controlling_Area__KOKRS-2507
+        targetColumnId: controlling_area__kokrs
+    name: DepreciationsWriteups_ControllingAreaDimension
+    id: depreciationswriteups_controllingareadimension-2022
+  - sourceEntity:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: chartofaccounts_dimension-2490
+      name: ChartOfAccounts Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Chart_of_Accounts__KTOPL
+        targetColumn: Chart_of_Accounts__KTOPL
+        sourceColumnId: chart_of_accounts__ktopl
+        targetColumnId: chart_of_accounts__ktopl
+      - sourceColumn: Account_Number__RACCT
+        targetColumn: G_L_Account_Number__SAKNR
+        sourceColumnId: account_number__racct
+        targetColumnId: g_l_account_number__saknr
+    name: Profitability_ChartOfAccountsDimension
+    id: profitability_chartofaccountsdimension-4658
+  - sourceEntity:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: company_code__bukrs
+    name: Profitability_CompanyCodeDimension
+    id: profitability_companycodedimension-0070
+  - sourceEntity:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: controllingarea_dimension-2040
+      name: ControllingArea Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: Profitability_ControllingAreaDimension
+    id: profitability_controllingareadimension-7325
+  - sourceEntity:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: customer_dimension-6047
+      name: Customer Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Customer_Number__KUNNR
+        targetColumn: Customer_Number__KUNNR
+        sourceColumnId: customer_number__kunnr
+        targetColumnId: customer_number__kunnr
+    name: Profitability_CustomerDimension
+    id: profitability_customerdimension-3159
+  - sourceEntity:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: profitcenter_dimension-1207
+      name: ProfitCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Profit_Center__PRCTR
+        targetColumn: Profit_Center__PRCTR
+        sourceColumnId: profit_center__prctr
+        targetColumnId: profit_center__prctr
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: Profitability_ProfitCenterDimension
+    id: profitability_profitcenterdimension-2386
+  - sourceEntity:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: supplier_dimension-5060
+      name: Supplier Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Account_Number_of_Supplier__LIFNR
+        targetColumn: Account_Number_of_Supplier__LIFNR
+        sourceColumnId: account_number_of_supplier__lifnr
+        targetColumnId: account_number_of_supplier__lifnr
+    name: Profitability_SupplierDimension
+    id: profitability_supplierdimension-8419
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: companycode_dimension-1353
+      name: CompanyCode Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: company_code__bukrs
+    name: UniversalJournal_CompanyCodeDimension
+    id: universaljournal_companycodedimension-7685
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: controllingarea_dimension-2040
+      name: ControllingArea Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: UniversalJournal_ControllingAreaDimension
+    id: universaljournal_controllingareadimension-1054
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: costcenter_dimension-0553
+      name: CostCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+      - sourceColumn: Original_cost_center__UKOSTL
+        targetColumn: Cost_Center__KOSTL
+        sourceColumnId: original_cost_center__ukostl
+        targetColumnId: cost_center__kostl
+    name: UniversalJournal_CostCenterDimension
+    id: universaljournal_costcenterdimension-3743
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: customer_dimension-6047
+      name: Customer Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Customer_Number__KUNNR
+        targetColumn: Customer_Number__KUNNR
+        sourceColumnId: customer_number__kunnr
+        targetColumnId: customer_number__kunnr
+    name: UniversalJournal_CustomerDimension
+    id: universaljournal_customerdimension-0906
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: profitcenter_dimension-1207
+      name: ProfitCenter Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Profit_Center__PRCTR
+        targetColumn: Profit_Center__PRCTR
+        sourceColumnId: profit_center__prctr
+        targetColumnId: profit_center__prctr
+      - sourceColumn: Controlling_Area__KOKRS
+        targetColumn: Controlling_Area__KOKRS
+        sourceColumnId: controlling_area__kokrs
+        targetColumnId: controlling_area__kokrs
+    name: UniversalJournal_ProfitCenterDimension
+    id: universaljournal_profitcenterdimension-1525
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: supplier_dimension-5060
+      name: Supplier Dimension
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Account_Number_of_Supplier__LIFNR
+        targetColumn: Account_Number_of_Supplier__LIFNR
+        sourceColumnId: account_number_of_supplier__lifnr
+        targetColumnId: account_number_of_supplier__lifnr
+    name: UniversalJournal_SupplierDimension
+    id: universaljournal_supplierdimension-3430
+  - sourceEntity:
+      datasetId: universaljournal-4510
+      name: UniversalJournal
+      taskId: finance_model-0684
+    targetEntity:
+      datasetId: universaljournalheader-2249
+      name: UniversalJournalHeader
+      taskId: finance_model-0684
+    columnRelationships:
+      - sourceColumn: Company_Code__RBUKRS
+        targetColumn: Company_Code__BUKRS
+        sourceColumnId: company_code__rbukrs
+        targetColumnId: bukrs
+      - sourceColumn: Document_Number_of_an_Accounting_Document__BELNR
+        targetColumn: Document_Number_of_an_Accounting_Document__BELNR
+        sourceColumnId: document_number_of_an_accounting_document__belnr
+        targetColumnId: belnr
+      - sourceColumn: Fiscal_Year__GJAHR
+        targetColumn: Fiscal_Year__GJAHR
+        sourceColumnId: fiscal_year__gjahr
+        targetColumnId: gjahr
+    name: UniversalJournal_UniversalJournalHeader
+    id: universaljournal_universaljournalheader-1631

@@ -1,194 +1,149 @@
 properties:
-  name: ChartOfAccounts Dimension
   id: chartofaccounts_dimension-1715
-  type: CUSTOM
+  name: ChartOfAccounts Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: g_l_account_master_chart_of_accounts__ska1-riys
+    - datasetId: g_l_account_master_chart_of_accounts__ska1-riys
       name: G_L_Account_Master_Chart_of_Accounts__SKA1
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: g_l_account_master_record_chart_of_accounts_description__skat-riyu
+      taskId: sap_finance_snowflake_mirror-bfsq
+    - datasetId: g_l_account_master_record_chart_of_accounts_description__skat-riyu
       name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Chart_of_Accounts__KTOPL
-        datatype:
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Chart_of_Accounts__KTOPL
         primaryKeyOrdinal: 1
-      - name: G_L_Account_Number__SAKNR
-        datatype:
+        id: chart_of_accounts__ktopl
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: G_L_Account_Number__SAKNR
         primaryKeyOrdinal: 1
-      - name: Indicator_Account_is_a_balance_sheet_account__XBILK
-        datatype:
+        id: g_l_account_number__saknr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Account_is_a_balance_sheet_account__XBILK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: G_L_Account_Number_Significant_Length__SAKAN
-        datatype:
+        id: indicator_account_is_a_balance_sheet_account__xbilk
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: G_L_Account_Number_Significant_Length__SAKAN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Group_Account_Number__BILKT
-        datatype:
+        id: g_l_account_number_significant_length__sakan
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Group_Account_Number__BILKT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Record_Created_On__ERDAT
-        datatype:
+        id: group_account_number__bilkt
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Record_Created_On__ERDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-        datatype:
+        id: record_created_on__erdat
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PL_statement_account_type__GVTYP
-        datatype:
+        id: name_of_person_responsible_for_creating_the_object__ernam
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: PL_statement_account_type__GVTYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: G_L_Account_Group__KTOKS
-        datatype:
+        id: pl_statement_account_type__gvtyp
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: G_L_Account_Group__KTOKS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Number_of_the_Sample_Account__MUSTR
-        datatype:
+        id: g_l_account_group__ktoks
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Number_of_the_Sample_Account__MUSTR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_ID__VBUND
-        datatype:
+        id: number_of_the_sample_account__mustr
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Company_ID__VBUND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Account_Marked_for_Deletion__XLOEV
-        datatype:
+        id: company_id__vbund
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Account_Marked_for_Deletion__XLOEV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Account_Is_Blocked_for_Creation___XSPEA
-        datatype:
+        id: indicator_account_marked_for_deletion__xloev
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Account_Is_Blocked_for_Creation___XSPEA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
-        datatype:
+        id: indicator_account_is_blocked_for_creation___xspea
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Account_Blocked_for_Planning___XSPEP
-        datatype:
+        id: indicator_is_account_blocked_for_posting__xspeb
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Account_Blocked_for_Planning___XSPEP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Search_Term_for_Using_Matchcode__MCOD1
-        datatype:
+        id: indicator_account_blocked_for_planning___xspep
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Search_Term_for_Using_Matchcode__MCOD1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Functional_Area__FUNC_AREA
-        datatype:
+        id: search_term_for_using_matchcode__mcod1
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Functional_Area__FUNC_AREA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
-        datatype:
+        id: functional_area__func_area
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
-        datatype:
+        id: type_of_a_general_ledger_account__glaccount_type
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 15
-          scale: 0
+        name: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
-        datatype:
+        id: utc_time_stamp_in_short_form_yyyymmddhhmmss__last_changed_ts
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Bank_Reconciliation_Account__MAIN_SAKNR
-        datatype:
+        id: subtype_of_a_gl_account__glaccount_subtype
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Bank_Reconciliation_Account__MAIN_SAKNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: G_L_Account_Long_Text__TXT50
-        datatype:
+        id: bank_reconciliation_account__main_saknr
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: G_L_Account_Long_Text__TXT50
         nullable: true
-        primaryKeyOrdinal: 0
+        id: g_l_account_long_text__txt50
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -254,7 +209,6 @@ properties:
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$g_l_account_master_chart_of_accounts__ska1-riys'
         - name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$g_l_account_master_record_chart_of_accounts_description__skat-riyu'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

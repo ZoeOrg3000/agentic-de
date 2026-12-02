@@ -1,0 +1,1754 @@
+properties:
+  id: asset_dimension-2807
+  name: Asset Dimension
+  inputDatasets:
+    - datasetId: asset_dimension-4294
+      name: Asset Dimension
+      taskId: dimensions-6155
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__BUKRS
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Company_Code__BUKRS}
+          alias:
+            - name: Company_Code__BUKRS
+              value: Company_Code__BUKRS
+        id: company_code__bukrs
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Main_Asset_Number__ANLN1
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Main_Asset_Number__ANLN1}
+          alias:
+            - name: Main_Asset_Number__ANLN1
+              value: Main_Asset_Number__ANLN1
+        id: main_asset_number__anln1
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Asset_Subnumber__ANLN2
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Asset_Subnumber__ANLN2}
+          alias:
+            - name: Asset_Subnumber__ANLN2
+              value: Asset_Subnumber__ANLN2
+        id: asset_subnumber__anln2
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Asset_Class__ANLKL
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Class__ANLKL}
+          alias:
+            - name: Asset_Class__ANLKL
+              value: Asset_Class__ANLKL
+        id: asset_class__anlkl
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Technical_Asset_Number__GEGST
+        nullable: true
+        expression:
+          expressionStatement: ${Technical_Asset_Number__GEGST}
+          alias:
+            - name: Technical_Asset_Number__GEGST
+              value: Technical_Asset_Number__GEGST
+        id: technical_asset_number__gegst
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Asset_types__ANLAR
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_types__ANLAR}
+          alias:
+            - name: Asset_types__ANLAR
+              value: Asset_types__ANLAR
+        id: asset_types__anlar
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_Person_Responsible_for_Creating_the_Object__ERNAM}
+          alias:
+            - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+              value: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        id: name_of_person_responsible_for_creating_the_object__ernam
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Record_Created_On__ERDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Record_Created_On__ERDAT}
+          alias:
+            - name: Record_Created_On__ERDAT
+              value: Record_Created_On__ERDAT
+        id: record_created_on__erdat
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_Person_Who_Changed_Object__AENAM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_Person_Who_Changed_Object__AENAM}
+          alias:
+            - name: Name_of_Person_Who_Changed_Object__AENAM
+              value: Name_of_Person_Who_Changed_Object__AENAM
+        id: name_of_person_who_changed_object__aenam
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Last_Changed_On__AEDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Last_Changed_On__AEDAT}
+          alias:
+            - name: Last_Changed_On__AEDAT
+              value: Last_Changed_On__AEDAT
+        id: last_changed_on__aedat
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Account_Marked_for_Deletion__XLOEV
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Account_Marked_for_Deletion__XLOEV}
+          alias:
+            - name: Indicator_Account_Marked_for_Deletion__XLOEV
+              value: Indicator_Account_Marked_for_Deletion__XLOEV
+        id: indicator_account_marked_for_deletion__xloev
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Is_Account_Blocked_for_Posting__XSPEB}
+          alias:
+            - name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+              value: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+        id: indicator_is_account_blocked_for_posting__xspeb
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Screen_Layout_for_Asset_Accounting__FELEI
+        nullable: true
+        expression:
+          expressionStatement: ${Screen_Layout_for_Asset_Accounting__FELEI}
+          alias:
+            - name: Screen_Layout_for_Asset_Accounting__FELEI
+              value: Screen_Layout_for_Asset_Accounting__FELEI
+        id: screen_layout_for_asset_accounting__felei
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Account_Determination__KTOGR
+        nullable: true
+        expression:
+          expressionStatement: ${Account_Determination__KTOGR}
+          alias:
+            - name: Account_Determination__KTOGR
+              value: Account_Determination__KTOGR
+        id: account_determination__ktogr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Open_Item_Management__XOPVW
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Open_Item_Management__XOPVW}
+          alias:
+            - name: Indicator_Open_Item_Management__XOPVW
+              value: Indicator_Open_Item_Management__XOPVW
+        id: indicator_open_item_management__xopvw
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Asset_Category__ANLTP
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Category__ANLTP}
+          alias:
+            - name: Asset_Category__ANLTP
+              value: Asset_Category__ANLTP
+        id: asset_category__anltp
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year_in_Which_First_Acquisition_Was_Posted__ZUJHR
+        nullable: true
+        expression:
+          expressionStatement: ${Fiscal_Year_in_Which_First_Acquisition_Was_Posted__ZUJHR}
+          alias:
+            - name: Fiscal_Year_in_Which_First_Acquisition_Was_Posted__ZUJHR
+              value: Fiscal_Year_in_Which_First_Acquisition_Was_Posted__ZUJHR
+        id: fiscal_year_in_which_first_acquisition_was_posted__zujhr
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Period_in_Which_First_Acquisition_Was_Posted__ZUPER
+        nullable: true
+        expression:
+          expressionStatement: ${Period_in_Which_First_Acquisition_Was_Posted__ZUPER}
+          alias:
+            - name: Period_in_Which_First_Acquisition_Was_Posted__ZUPER
+              value: Period_in_Which_First_Acquisition_Was_Posted__ZUPER
+        id: period_in_which_first_acquisition_was_posted__zuper
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Asset_Value_Date_of_the_First_Posting__ZUGDT
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Value_Date_of_the_First_Posting__ZUGDT}
+          alias:
+            - name: Asset_Value_Date_of_the_First_Posting__ZUGDT
+              value: Asset_Value_Date_of_the_First_Posting__ZUGDT
+        id: asset_value_date_of_the_first_posting__zugdt
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Total_of_the_Active_Items_Displayed__AKTIV
+        nullable: true
+        expression:
+          expressionStatement: ${Total_of_the_Active_Items_Displayed__AKTIV}
+          alias:
+            - name: Total_of_the_Active_Items_Displayed__AKTIV
+              value: Total_of_the_Active_Items_Displayed__AKTIV
+        id: total_of_the_active_items_displayed__aktiv
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Asset_Value_Date_for_the_Last_Retirement__ABGDT
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Value_Date_for_the_Last_Retirement__ABGDT}
+          alias:
+            - name: Asset_Value_Date_for_the_Last_Retirement__ABGDT
+              value: Asset_Value_Date_for_the_Last_Retirement__ABGDT
+        id: asset_value_date_for_the_last_retirement__abgdt
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Deactivation_Date__DEAKT
+        nullable: true
+        expression:
+          expressionStatement: ${Deactivation_Date__DEAKT}
+          alias:
+            - name: Deactivation_Date__DEAKT
+              value: Deactivation_Date__DEAKT
+        id: deactivation_date__deakt
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Planned_Retirement_Date__GPLAB
+        nullable: true
+        expression:
+          expressionStatement: ${Planned_Retirement_Date__GPLAB}
+          alias:
+            - name: Planned_Retirement_Date__GPLAB
+              value: Planned_Retirement_Date__GPLAB
+        id: planned_retirement_date__gplab
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Asset_Purchase_Order_Date__BSTDT
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Purchase_Order_Date__BSTDT}
+          alias:
+            - name: Asset_Purchase_Order_Date__BSTDT
+              value: Asset_Purchase_Order_Date__BSTDT
+        id: asset_purchase_order_date__bstdt
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Evaluation_group_1__ORD41
+        nullable: true
+        expression:
+          expressionStatement: ${Evaluation_group_1__ORD41}
+          alias:
+            - name: Evaluation_group_1__ORD41
+              value: Evaluation_group_1__ORD41
+        id: evaluation_group_1__ord41
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Evaluation_Group_2__ORD42
+        nullable: true
+        expression:
+          expressionStatement: ${Evaluation_Group_2__ORD42}
+          alias:
+            - name: Evaluation_Group_2__ORD42
+              value: Evaluation_Group_2__ORD42
+        id: evaluation_group_2__ord42
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Evaluation_Group_3__ORD43
+        nullable: true
+        expression:
+          expressionStatement: ${Evaluation_Group_3__ORD43}
+          alias:
+            - name: Evaluation_Group_3__ORD43
+              value: Evaluation_Group_3__ORD43
+        id: evaluation_group_3__ord43
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Evaluation_group_4__ORD44
+        nullable: true
+        expression:
+          expressionStatement: ${Evaluation_group_4__ORD44}
+          alias:
+            - name: Evaluation_group_4__ORD44
+              value: Evaluation_group_4__ORD44
+        id: evaluation_group_4__ord44
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Asset_Super_Number__ANLUE
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Super_Number__ANLUE}
+          alias:
+            - name: Asset_Super_Number__ANLUE
+              value: Asset_Super_Number__ANLUE
+        id: asset_super_number__anlue
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Key_for_sorting_according_to_assignment_numbers__ZUAWA
+        nullable: true
+        expression:
+          expressionStatement: ${Key_for_sorting_according_to_assignment_numbers__ZUAWA}
+          alias:
+            - name: Key_for_sorting_according_to_assignment_numbers__ZUAWA
+              value: Key_for_sorting_according_to_assignment_numbers__ZUAWA
+        id: key_for_sorting_according_to_assignment_numbers__zuawa
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Historical_management__ANEQK
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Historical_management__ANEQK}
+          alias:
+            - name: Indicator_Historical_management__ANEQK
+              value: Indicator_Historical_management__ANEQK
+        id: indicator_historical_management__aneqk
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Completeness_indicator_for_the_asset__ANEQS
+        nullable: true
+        expression:
+          expressionStatement: ${Completeness_indicator_for_the_asset__ANEQS}
+          alias:
+            - name: Completeness_indicator_for_the_asset__ANEQS
+              value: Completeness_indicator_for_the_asset__ANEQS
+        id: completeness_indicator_for_the_asset__aneqs
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number_of_Supplier__LIFNR
+        nullable: true
+        expression:
+          expressionStatement: ${Account_Number_of_Supplier__LIFNR}
+          alias:
+            - name: Account_Number_of_Supplier__LIFNR
+              value: Account_Number_of_Supplier__LIFNR
+        id: account_number_of_supplier__lifnr
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Country_Region_Key__LAND1
+        nullable: true
+        expression:
+          expressionStatement: ${Country_Region_Key__LAND1}
+          alias:
+            - name: Country_Region_Key__LAND1
+              value: Country_Region_Key__LAND1
+        id: country_region_key__land1
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Name_of_asset_supplier__LIEFE
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_asset_supplier__LIEFE}
+          alias:
+            - name: Name_of_asset_supplier__LIEFE
+              value: Name_of_asset_supplier__LIEFE
+        id: name_of_asset_supplier__liefe
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Manufacturer_of_Asset__HERST
+        nullable: true
+        expression:
+          expressionStatement: ${Manufacturer_of_Asset__HERST}
+          alias:
+            - name: Manufacturer_of_Asset__HERST
+              value: Manufacturer_of_Asset__HERST
+        id: manufacturer_of_asset__herst
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Property_Indicator__EIGKZ
+        nullable: true
+        expression:
+          expressionStatement: ${Property_Indicator__EIGKZ}
+          alias:
+            - name: Property_Indicator__EIGKZ
+              value: Property_Indicator__EIGKZ
+        id: property_indicator__eigkz
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Original_Asset_That_Was_Transferred__AIBN1
+        nullable: true
+        expression:
+          expressionStatement: ${Original_Asset_That_Was_Transferred__AIBN1}
+          alias:
+            - name: Original_Asset_That_Was_Transferred__AIBN1
+              value: Original_Asset_That_Was_Transferred__AIBN1
+        id: original_asset_that_was_transferred__aibn1
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Original_Asset_That_Was_Transferred__AIBN2
+        nullable: true
+        expression:
+          expressionStatement: ${Original_Asset_That_Was_Transferred__AIBN2}
+          alias:
+            - name: Original_Asset_That_Was_Transferred__AIBN2
+              value: Original_Asset_That_Was_Transferred__AIBN2
+        id: original_asset_that_was_transferred__aibn2
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Original_Acquisition_Date_of_AuC_Transferred_Asset__AIBDT
+        nullable: true
+        expression:
+          expressionStatement: ${Original_Acquisition_Date_of_AuC_Transferred_Asset__AIBDT}
+          alias:
+            - name: Original_Acquisition_Date_of_AuC_Transferred_Asset__AIBDT
+              value: Original_Acquisition_Date_of_AuC_Transferred_Asset__AIBDT
+        id: original_acquisition_date_of_auc_transferred_asset__aibdt
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year_of_Original_Acquisition__URJHR
+        nullable: true
+        expression:
+          expressionStatement: ${Fiscal_Year_of_Original_Acquisition__URJHR}
+          alias:
+            - name: Fiscal_Year_of_Original_Acquisition__URJHR
+              value: Fiscal_Year_of_Original_Acquisition__URJHR
+        id: fiscal_year_of_original_acquisition__urjhr
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Original_Acquisition_Value__URWRT
+        nullable: true
+        expression:
+          expressionStatement: ${Original_Acquisition_Value__URWRT}
+          alias:
+            - name: Original_Acquisition_Value__URWRT
+              value: Original_Acquisition_Value__URWRT
+        id: original_acquisition_value__urwrt
+      - datatype:
+          type: NUMERIC
+          precision: 5
+          scale: 2
+          originalTypeFull: NUMBER(5,2)
+        name: In_house_production_percentage__ANTEI
+        nullable: true
+        expression:
+          expressionStatement: ${In_house_production_percentage__ANTEI}
+          alias:
+            - name: In_house_production_percentage__ANTEI
+              value: In_house_production_percentage__ANTEI
+        id: in_house_production_percentage__antei
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Old_Project_number_No_longer_used__PS_POSNR__PROJN
+        nullable: true
+        expression:
+          expressionStatement: ${Old_Project_number_No_longer_used__PS_POSNR__PROJN}
+          alias:
+            - name: Old_Project_number_No_longer_used__PS_POSNR__PROJN
+              value: Old_Project_number_No_longer_used__PS_POSNR__PROJN
+        id: old_project_number_no_longer_used__ps_posnr__projn
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Investment_Order__EAUFN
+        nullable: true
+        expression:
+          expressionStatement: ${Investment_Order__EAUFN}
+          alias:
+            - name: Investment_Order__EAUFN
+              value: Investment_Order__EAUFN
+        id: investment_order__eaufn
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Base_Unit_of_Measure__MEINS
+        nullable: true
+        expression:
+          expressionStatement: ${Base_Unit_of_Measure__MEINS}
+          alias:
+            - name: Base_Unit_of_Measure__MEINS
+              value: Base_Unit_of_Measure__MEINS
+        id: base_unit_of_measure__meins
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 3
+          originalTypeFull: NUMBER(13,3)
+        name: Quantity__MENGE
+        nullable: true
+        expression:
+          expressionStatement: ${Quantity__MENGE}
+          alias:
+            - name: Quantity__MENGE
+              value: Quantity__MENGE
+        id: quantity__menge
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Manufacturer_model_number__TYPBZ
+        nullable: true
+        expression:
+          expressionStatement: ${Manufacturer_model_number__TYPBZ}
+          alias:
+            - name: Manufacturer_model_number__TYPBZ
+              value: Manufacturer_model_number__TYPBZ
+        id: manufacturer_model_number__typbz
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Reason_for_Investment__IZWEK
+        nullable: true
+        expression:
+          expressionStatement: ${Reason_for_Investment__IZWEK}
+          alias:
+            - name: Reason_for_Investment__IZWEK
+              value: Reason_for_Investment__IZWEK
+        id: reason_for_investment__izwek
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Inventory_Indicator__INKEN
+        nullable: true
+        expression:
+          expressionStatement: ${Inventory_Indicator__INKEN}
+          alias:
+            - name: Inventory_Indicator__INKEN
+              value: Inventory_Indicator__INKEN
+        id: inventory_indicator__inken
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Last_Inventory_Date__IVDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Last_Inventory_Date__IVDAT}
+          alias:
+            - name: Last_Inventory_Date__IVDAT
+              value: Last_Inventory_Date__IVDAT
+        id: last_inventory_date__ivdat
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Supplementary_Inventory_Specifications__INVZU
+        nullable: true
+        expression:
+          expressionStatement: ${Supplementary_Inventory_Specifications__INVZU}
+          alias:
+            - name: Supplementary_Inventory_Specifications__INVZU
+              value: Supplementary_Inventory_Specifications__INVZU
+        id: supplementary_inventory_specifications__invzu
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Property_classification_key__VMGLI
+        nullable: true
+        expression:
+          expressionStatement: ${Property_classification_key__VMGLI}
+          alias:
+            - name: Property_classification_key__VMGLI
+              value: Property_classification_key__VMGLI
+        id: property_classification_key__vmgli
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Manual_net_worth_tax_value__XVRMW
+        nullable: true
+        expression:
+          expressionStatement: ${Manual_net_worth_tax_value__XVRMW}
+          alias:
+            - name: Manual_net_worth_tax_value__XVRMW
+              value: Manual_net_worth_tax_value__XVRMW
+        id: manual_net_worth_tax_value__xvrmw
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Manual_net_worth_tax_value__WRTMA
+        nullable: true
+        expression:
+          expressionStatement: ${Manual_net_worth_tax_value__WRTMA}
+          alias:
+            - name: Manual_net_worth_tax_value__WRTMA
+              value: Manual_net_worth_tax_value__WRTMA
+        id: manual_net_worth_tax_value__wrtma
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Assessed_Value__EHWRT
+        nullable: true
+        expression:
+          expressionStatement: ${Assessed_Value__EHWRT}
+          alias:
+            - name: Assessed_Value__EHWRT
+              value: Assessed_Value__EHWRT
+        id: assessed_value__ehwrt
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
+        nullable: true
+        expression:
+          expressionStatement: ${Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA}
+          alias:
+            - name: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
+              value: Foreign_Payments_Netherlands_Ordering_Party_Ctry_Reg__AUFLA
+        id: foreign_payments_netherlands_ordering_party_ctry_reg__aufla
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_last_notice_of_assessment__EHWZU
+        nullable: true
+        expression:
+          expressionStatement: ${Date_of_last_notice_of_assessment__EHWZU}
+          alias:
+            - name: Date_of_last_notice_of_assessment__EHWZU
+              value: Date_of_last_notice_of_assessment__EHWZU
+        id: date_of_last_notice_of_assessment__ehwzu
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Tax_Number_of_the_Notice_of_Assessment__EHWNR
+        nullable: true
+        expression:
+          expressionStatement: ${Tax_Number_of_the_Notice_of_Assessment__EHWNR}
+          alias:
+            - name: Tax_Number_of_the_Notice_of_Assessment__EHWNR
+              value: Tax_Number_of_the_Notice_of_Assessment__EHWNR
+        id: tax_number_of_the_notice_of_assessment__ehwnr
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Land_Register_of__GRUVO
+        nullable: true
+        expression:
+          expressionStatement: ${Land_Register_of__GRUVO}
+          alias:
+            - name: Land_Register_of__GRUVO
+              value: Land_Register_of__GRUVO
+        id: land_register_of__gruvo
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Land_Register_Entry_on__GREIN
+        nullable: true
+        expression:
+          expressionStatement: ${Land_Register_Entry_on__GREIN}
+          alias:
+            - name: Land_Register_Entry_on__GREIN
+              value: Land_Register_Entry_on__GREIN
+        id: land_register_entry_on__grein
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Land_Register_Volume__GRBND
+        nullable: true
+        expression:
+          expressionStatement: ${Land_Register_Volume__GRBND}
+          alias:
+            - name: Land_Register_Volume__GRBND
+              value: Land_Register_Volume__GRBND
+        id: land_register_volume__grbnd
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Land_Register_Page__GRBLT
+        nullable: true
+        expression:
+          expressionStatement: ${Land_Register_Page__GRBLT}
+          alias:
+            - name: Land_Register_Page__GRBLT
+              value: Land_Register_Page__GRBLT
+        id: land_register_page__grblt
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Land_Register_Entry_Sequence_Number__GRLFD
+        nullable: true
+        expression:
+          expressionStatement: ${Land_Register_Entry_Sequence_Number__GRLFD}
+          alias:
+            - name: Land_Register_Entry_Sequence_Number__GRLFD
+              value: Land_Register_Entry_Sequence_Number__GRLFD
+        id: land_register_entry_sequence_number__grlfd
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Land_Register_Map_Number__FLURK
+        nullable: true
+        expression:
+          expressionStatement: ${Land_Register_Map_Number__FLURK}
+          alias:
+            - name: Land_Register_Map_Number__FLURK
+              value: Land_Register_Map_Number__FLURK
+        id: land_register_map_number__flurk
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Plot_Number__FLURN
+        nullable: true
+        expression:
+          expressionStatement: ${Plot_Number__FLURN}
+          alias:
+            - name: Plot_Number__FLURN
+              value: Plot_Number__FLURN
+        id: plot_number__flurn
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Local_Tax_Office__FIAMT
+        nullable: true
+        expression:
+          expressionStatement: ${Local_Tax_Office__FIAMT}
+          alias:
+            - name: Local_Tax_Office__FIAMT
+              value: Local_Tax_Office__FIAMT
+        id: local_tax_office__fiamt
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Start_date__STADT
+        nullable: true
+        expression:
+          expressionStatement: ${Start_date__STADT}
+          alias:
+            - name: Start_date__STADT
+              value: Start_date__STADT
+        id: start_date__stadt
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Reason_for_Manual_Valuation_of_Net_Assets__GRUND
+        nullable: true
+        expression:
+          expressionStatement: ${Reason_for_Manual_Valuation_of_Net_Assets__GRUND}
+          alias:
+            - name: Reason_for_Manual_Valuation_of_Net_Assets__GRUND
+              value: Reason_for_Manual_Valuation_of_Net_Assets__GRUND
+        id: reason_for_manual_valuation_of_net_assets__grund
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Area_Unit__FEINS
+        nullable: true
+        expression:
+          expressionStatement: ${Area_Unit__FEINS}
+          alias:
+            - name: Area_Unit__FEINS
+              value: Area_Unit__FEINS
+        id: area_unit__feins
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 3
+          originalTypeFull: NUMBER(13,3)
+        name: Surface_Area__GRUFL
+        nullable: true
+        expression:
+          expressionStatement: ${Surface_Area__GRUFL}
+          alias:
+            - name: Surface_Area__GRUFL
+              value: Surface_Area__GRUFL
+        id: surface_area__grufl
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Inventory_number__INVNR
+        nullable: true
+        expression:
+          expressionStatement: ${Inventory_number__INVNR}
+          alias:
+            - name: Inventory_number__INVNR
+              value: Inventory_number__INVNR
+        id: inventory_number__invnr
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Company_ID__VBUND
+        nullable: true
+        expression:
+          expressionStatement: ${Company_ID__VBUND}
+          alias:
+            - name: Company_ID__VBUND
+              value: Company_ID__VBUND
+        id: company_id__vbund
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Language_Key__SPRAS
+        nullable: true
+        expression:
+          expressionStatement: ${Language_Key__SPRAS}
+          alias:
+            - name: Language_Key__SPRAS
+              value: Language_Key__SPRAS
+        id: language_key__spras
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Name__TXT50
+        nullable: true
+        expression:
+          expressionStatement: ${Name__TXT50}
+          alias:
+            - name: Name__TXT50
+              value: Name__TXT50
+        id: name__txt50
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Additional_Asset_Description__TXA50
+        nullable: true
+        expression:
+          expressionStatement: ${Additional_Asset_Description__TXA50}
+          alias:
+            - name: Additional_Asset_Description__TXA50
+              value: Additional_Asset_Description__TXA50
+        id: additional_asset_description__txa50
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Long_Text_Active__XLTXID
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Long_Text_Active__XLTXID}
+          alias:
+            - name: Indicator_Long_Text_Active__XLTXID
+              value: Indicator_Long_Text_Active__XLTXID
+        id: indicator_long_text_active__xltxid
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Long_text_indicatorProperty_values__XVERID
+        nullable: true
+        expression:
+          expressionStatement: ${Long_text_indicatorProperty_values__XVERID}
+          alias:
+            - name: Long_text_indicatorProperty_values__XVERID
+              value: Long_text_indicatorProperty_values__XVERID
+        id: long_text_indicatorproperty_values__xverid
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Technical_View_Long_Text__XTCHID
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Technical_View_Long_Text__XTCHID}
+          alias:
+            - name: Indicator_Technical_View_Long_Text__XTCHID
+              value: Indicator_Technical_View_Long_Text__XTCHID
+        id: indicator_technical_view_long_text__xtchid
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Long_Text_Active__XKALID
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Long_Text_Active__XKALID}
+          alias:
+            - name: Indicator_Long_Text_Active__XKALID
+              value: Indicator_Long_Text_Active__XKALID
+        id: indicator_long_text_active__xkalid
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Long_text_for_manufacturer_origin__XHERID
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Long_text_for_manufacturer_origin__XHERID}
+          alias:
+            - name: Indicator_Long_text_for_manufacturer_origin__XHERID
+              value: Indicator_Long_text_for_manufacturer_origin__XHERID
+        id: indicator_long_text_for_manufacturer_origin__xherid
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Leasing_Data_Long_Text__XLEAID
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Leasing_Data_Long_Text__XLEAID}
+          alias:
+            - name: Indicator_Leasing_Data_Long_Text__XLEAID
+              value: Indicator_Leasing_Data_Long_Text__XLEAID
+        id: indicator_leasing_data_long_text__xleaid
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Leasing_company__LEAFI
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_company__LEAFI}
+          alias:
+            - name: Leasing_company__LEAFI
+              value: Leasing_company__LEAFI
+        id: leasing_company__leafi
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Leasing_agreement_date__LVDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_agreement_date__LVDAT}
+          alias:
+            - name: Leasing_agreement_date__LVDAT
+              value: Leasing_agreement_date__LVDAT
+        id: leasing_agreement_date__lvdat
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Leasing_agreement_notice_date__LKDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_agreement_notice_date__LKDAT}
+          alias:
+            - name: Leasing_agreement_notice_date__LKDAT
+              value: Leasing_agreement_notice_date__LKDAT
+        id: leasing_agreement_notice_date__lkdat
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Lease_start_date__LEABG
+        nullable: true
+        expression:
+          expressionStatement: ${Lease_start_date__LEABG}
+          alias:
+            - name: Lease_start_date__LEABG
+              value: Lease_start_date__LEABG
+        id: lease_start_date__leabg
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Length_of_Lease_in_Years__LEJAR
+        nullable: true
+        expression:
+          expressionStatement: ${Length_of_Lease_in_Years__LEJAR}
+          alias:
+            - name: Length_of_Lease_in_Years__LEJAR
+              value: Length_of_Lease_in_Years__LEJAR
+        id: length_of_lease_in_years__lejar
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Length_of_lease_in_periods__LEPER
+        nullable: true
+        expression:
+          expressionStatement: ${Length_of_lease_in_periods__LEPER}
+          alias:
+            - name: Length_of_lease_in_periods__LEPER
+              value: Length_of_lease_in_periods__LEPER
+        id: length_of_lease_in_periods__leper
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Lease_payment_cycle__LRYTH
+        nullable: true
+        expression:
+          expressionStatement: ${Lease_payment_cycle__LRYTH}
+          alias:
+            - name: Lease_payment_cycle__LRYTH
+              value: Lease_payment_cycle__LRYTH
+        id: lease_payment_cycle__lryth
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Periodic_lease_payment_paid_to_leasing_company_lessor__LEGEB
+        nullable: true
+        expression:
+          expressionStatement: ${Periodic_lease_payment_paid_to_leasing_company_lessor__LEGEB}
+          alias:
+            - name: Periodic_lease_payment_paid_to_leasing_company_lessor__LEGEB
+              value: Periodic_lease_payment_paid_to_leasing_company_lessor__LEGEB
+        id: periodic_lease_payment_paid_to_leasing_company_lessor__legeb
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Leasing_base_value_as_new__LBASW
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_base_value_as_new__LBASW}
+          alias:
+            - name: Leasing_base_value_as_new__LBASW
+              value: Leasing_base_value_as_new__LBASW
+        id: leasing_base_value_as_new__lbasw
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Leased_asset_purchase_price__LKAUF
+        nullable: true
+        expression:
+          expressionStatement: ${Leased_asset_purchase_price__LKAUF}
+          alias:
+            - name: Leased_asset_purchase_price__LKAUF
+              value: Leased_asset_purchase_price__LKAUF
+        id: leased_asset_purchase_price__lkauf
+      - datatype:
+          type: NUMERIC
+          precision: 7
+          scale: 4
+          originalTypeFull: NUMBER(7,4)
+        name: Leasing_monthly_interest_rate_Capital_Lease__LMZIN
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_monthly_interest_rate_Capital_Lease__LMZIN}
+          alias:
+            - name: Leasing_monthly_interest_rate_Capital_Lease__LMZIN
+              value: Leasing_monthly_interest_rate_Capital_Lease__LMZIN
+        id: leasing_monthly_interest_rate_capital_lease__lmzin
+      - datatype:
+          type: NUMERIC
+          precision: 7
+          scale: 4
+          originalTypeFull: NUMBER(7,4)
+        name: Leasing_Interest_Rate_Capital_Lease__LZINS
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_Interest_Rate_Capital_Lease__LZINS}
+          alias:
+            - name: Leasing_Interest_Rate_Capital_Lease__LZINS
+              value: Leasing_Interest_Rate_Capital_Lease__LZINS
+        id: leasing_interest_rate_capital_lease__lzins
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Posting_date_of_the_last_lease_payment__LTZBW
+        nullable: true
+        expression:
+          expressionStatement: ${Posting_date_of_the_last_lease_payment__LTZBW}
+          alias:
+            - name: Posting_date_of_the_last_lease_payment__LTZBW
+              value: Posting_date_of_the_last_lease_payment__LTZBW
+        id: posting_date_of_the_last_lease_payment__ltzbw
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Total_of_posted_leasing_payments__LKUZA
+        nullable: true
+        expression:
+          expressionStatement: ${Total_of_posted_leasing_payments__LKUZA}
+          alias:
+            - name: Total_of_posted_leasing_payments__LKUZA
+              value: Total_of_posted_leasing_payments__LKUZA
+        id: total_of_posted_leasing_payments__lkuza
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Total_leasing_interest_posted__LKUZI
+        nullable: true
+        expression:
+          expressionStatement: ${Total_leasing_interest_posted__LKUZI}
+          alias:
+            - name: Total_leasing_interest_posted__LKUZI
+              value: Total_leasing_interest_posted__LKUZI
+        id: total_leasing_interest_posted__lkuzi
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Total_of_long_term_leasing_liability__LLAVB
+        nullable: true
+        expression:
+          expressionStatement: ${Total_of_long_term_leasing_liability__LLAVB}
+          alias:
+            - name: Total_of_long_term_leasing_liability__LLAVB
+              value: Total_of_long_term_leasing_liability__LLAVB
+        id: total_of_long_term_leasing_liability__llavb
+      - datatype:
+          type: NUMERIC
+          precision: 5
+          originalTypeFull: NUMBER(5,0)
+        name: Number_of_Lease_Payments__LEANZ
+        nullable: true
+        expression:
+          expressionStatement: ${Number_of_Lease_Payments__LEANZ}
+          alias:
+            - name: Number_of_Lease_Payments__LEANZ
+              value: Number_of_Lease_Payments__LEANZ
+        id: number_of_lease_payments__leanz
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Leasing_agreement_number__LVTNR
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_agreement_number__LVTNR}
+          alias:
+            - name: Leasing_agreement_number__LVTNR
+              value: Leasing_agreement_number__LVTNR
+        id: leasing_agreement_number__lvtnr
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Leasing_data_text__LETXT
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_data_text__LETXT}
+          alias:
+            - name: Leasing_data_text__LETXT
+              value: Leasing_data_text__LETXT
+        id: leasing_data_text__letxt
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Capitalize_Fixed_Asset__XAKTIV
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Capitalize_Fixed_Asset__XAKTIV}
+          alias:
+            - name: Indicator_Capitalize_Fixed_Asset__XAKTIV
+              value: Indicator_Capitalize_Fixed_Asset__XAKTIV
+        id: indicator_capitalize_fixed_asset__xaktiv
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Type_of_change_to_table__ANUPD
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Type_of_change_to_table__ANUPD}
+          alias:
+            - name: Indicator_Type_of_change_to_table__ANUPD
+              value: Indicator_Type_of_change_to_table__ANUPD
+        id: indicator_type_of_change_to_table__anupd
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: No_of_Last_Document_with_Which_Posting_to_Asset_Was_Made__LBLNR
+        nullable: true
+        expression:
+          expressionStatement: ${No_of_Last_Document_with_Which_Posting_to_Asset_Was_Made__LBLNR}
+          alias:
+            - name: No_of_Last_Document_with_Which_Posting_to_Asset_Was_Made__LBLNR
+              value: No_of_Last_Document_with_Which_Posting_to_Asset_Was_Made__LBLNR
+        id: no_of_last_document_with_which_posting_to_asset_was_made__lblnr
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_date_View_0__XV0DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_date_View_0__XV0DT}
+          alias:
+            - name: Change_date_View_0__XV0DT
+              value: Change_date_View_0__XV0DT
+        id: change_date_view_0__xv0dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_person_in_charge_who_changed_View0__XV0NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_person_in_charge_who_changed_View0__XV0NM}
+          alias:
+            - name: Name_of_person_in_charge_who_changed_View0__XV0NM
+              value: Name_of_person_in_charge_who_changed_View0__XV0NM
+        id: name_of_person_in_charge_who_changed_view0__xv0nm
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_date_View_1__XV1DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_date_View_1__XV1DT}
+          alias:
+            - name: Change_date_View_1__XV1DT
+              value: Change_date_View_1__XV1DT
+        id: change_date_view_1__xv1dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_person_in_charge_who_changed_view_1__XV1NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_person_in_charge_who_changed_view_1__XV1NM}
+          alias:
+            - name: Name_of_person_in_charge_who_changed_view_1__XV1NM
+              value: Name_of_person_in_charge_who_changed_view_1__XV1NM
+        id: name_of_person_in_charge_who_changed_view_1__xv1nm
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_date_View_2__XV2DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_date_View_2__XV2DT}
+          alias:
+            - name: Change_date_View_2__XV2DT
+              value: Change_date_View_2__XV2DT
+        id: change_date_view_2__xv2dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_the_person_in_charge_who_changed_view_2__XV2NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_the_person_in_charge_who_changed_view_2__XV2NM}
+          alias:
+            - name: Name_of_the_person_in_charge_who_changed_view_2__XV2NM
+              value: Name_of_the_person_in_charge_who_changed_view_2__XV2NM
+        id: name_of_the_person_in_charge_who_changed_view_2__xv2nm
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_date_View_3__XV3DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_date_View_3__XV3DT}
+          alias:
+            - name: Change_date_View_3__XV3DT
+              value: Change_date_View_3__XV3DT
+        id: change_date_view_3__xv3dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_the_person_in_charge_who_changed_view_3__XV3NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_the_person_in_charge_who_changed_view_3__XV3NM}
+          alias:
+            - name: Name_of_the_person_in_charge_who_changed_view_3__XV3NM
+              value: Name_of_the_person_in_charge_who_changed_view_3__XV3NM
+        id: name_of_the_person_in_charge_who_changed_view_3__xv3nm
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_date_View_4__XV4DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_date_View_4__XV4DT}
+          alias:
+            - name: Change_date_View_4__XV4DT
+              value: Change_date_View_4__XV4DT
+        id: change_date_view_4__xv4dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_the_person_in_charge_who_changed_view_4__XV4NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_the_person_in_charge_who_changed_view_4__XV4NM}
+          alias:
+            - name: Name_of_the_person_in_charge_who_changed_view_4__XV4NM
+              value: Name_of_the_person_in_charge_who_changed_view_4__XV4NM
+        id: name_of_the_person_in_charge_who_changed_view_4__xv4nm
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_dateView_5__XV5DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_dateView_5__XV5DT}
+          alias:
+            - name: Change_dateView_5__XV5DT
+              value: Change_dateView_5__XV5DT
+        id: change_dateview_5__xv5dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_the_person_in_charge_who_changed_view_5__XV5NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_the_person_in_charge_who_changed_view_5__XV5NM}
+          alias:
+            - name: Name_of_the_person_in_charge_who_changed_view_5__XV5NM
+              value: Name_of_the_person_in_charge_who_changed_view_5__XV5NM
+        id: name_of_the_person_in_charge_who_changed_view_5__xv5nm
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Change_dateView_6__XV6DT
+        nullable: true
+        expression:
+          expressionStatement: ${Change_dateView_6__XV6DT}
+          alias:
+            - name: Change_dateView_6__XV6DT
+              value: Change_dateView_6__XV6DT
+        id: change_dateview_6__xv6dt
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_the_person_in_charge_who_changed_view_6__XV6NM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_the_person_in_charge_who_changed_view_6__XV6NM}
+          alias:
+            - name: Name_of_the_person_in_charge_who_changed_view_6__XV6NM
+              value: Name_of_the_person_in_charge_who_changed_view_6__XV6NM
+        id: name_of_the_person_in_charge_who_changed_view_6__xv6nm
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Real_Estate__AIMMO
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Real_Estate__AIMMO}
+          alias:
+            - name: Indicator_Real_Estate__AIMMO
+              value: Indicator_Real_Estate__AIMMO
+        id: indicator_real_estate__aimmo
+      - datatype:
+          type: WSTRING
+          length: 22
+          originalTypeFull: NVARCHAR(22)
+        name: Object_number_forecast__OBJNR
+        nullable: true
+        expression:
+          expressionStatement: ${Object_number_forecast__OBJNR}
+          alias:
+            - name: Object_number_forecast__OBJNR
+              value: Object_number_forecast__OBJNR
+        id: object_number_forecast__objnr
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Leasing_type__LEART
+        nullable: true
+        expression:
+          expressionStatement: ${Leasing_type__LEART}
+          alias:
+            - name: Leasing_type__LEART
+              value: Leasing_type__LEART
+        id: leasing_type__leart
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Advance_payments__LVORS
+        nullable: true
+        expression:
+          expressionStatement: ${Advance_payments__LVORS}
+          alias:
+            - name: Advance_payments__LVORS
+              value: Advance_payments__LVORS
+        id: advance_payments__lvors
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Evaluation_Group_5__GDLGRP
+        nullable: true
+        expression:
+          expressionStatement: ${Evaluation_Group_5__GDLGRP}
+          alias:
+            - name: Evaluation_Group_5__GDLGRP
+              value: Evaluation_Group_5__GDLGRP
+        id: evaluation_group_5__gdlgrp
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Item_number_of_the_SD_document__POSNR
+        nullable: true
+        expression:
+          expressionStatement: ${Item_number_of_the_SD_document__POSNR}
+          alias:
+            - name: Item_number_of_the_SD_document__POSNR
+              value: Item_number_of_the_SD_document__POSNR
+        id: item_number_of_the_sd_document__posnr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Ignore_memo_value__XERWRT
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Ignore_memo_value__XERWRT}
+          alias:
+            - name: Indicator_Ignore_memo_value__XERWRT
+              value: Indicator_Ignore_memo_value__XERWRT
+        id: indicator_ignore_memo_value__xerwrt
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Asset_acquired_used__XAFABCH
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_acquired_used__XAFABCH}
+          alias:
+            - name: Asset_acquired_used__XAFABCH
+              value: Asset_acquired_used__XAFABCH
+        id: asset_acquired_used__xafabch
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_asset_class_managed_as_group_asset__XANLGR
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_asset_class_managed_as_group_asset__XANLGR}
+          alias:
+            - name: Indicator_asset_class_managed_as_group_asset__XANLGR
+              value: Indicator_asset_class_managed_as_group_asset__XANLGR
+        id: indicator_asset_class_managed_as_group_asset__xanlgr
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Search_Term_for_Matchcode_Search__MCOA1
+        nullable: true
+        expression:
+          expressionStatement: ${Search_Term_for_Matchcode_Search__MCOA1}
+          alias:
+            - name: Search_Term_for_Matchcode_Search__MCOA1
+              value: Search_Term_for_Matchcode_Search__MCOA1
+        id: search_term_for_matchcode_search__mcoa1
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Asset_under_Construction_for_Investment_Measures__XINVM
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_under_Construction_for_Investment_Measures__XINVM}
+          alias:
+            - name: Asset_under_Construction_for_Investment_Measures__XINVM
+              value: Asset_under_Construction_for_Investment_Measures__XINVM
+        id: asset_under_construction_for_investment_measures__xinvm
+      - datatype:
+          type: WSTRING
+          length: 18
+          originalTypeFull: NVARCHAR(18)
+        name: BOM_explosion_number__SERNR
+        nullable: true
+        expression:
+          expressionStatement: ${BOM_explosion_number__SERNR}
+          alias:
+            - name: BOM_explosion_number__SERNR
+              value: BOM_explosion_number__SERNR
+        id: bom_explosion_number__sernr
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Reason_for_Environmental_Investment__UMWKZ
+        nullable: true
+        expression:
+          expressionStatement: ${Reason_for_Environmental_Investment__UMWKZ}
+          alias:
+            - name: Reason_for_Environmental_Investment__UMWKZ
+              value: Reason_for_Environmental_Investment__UMWKZ
+        id: reason_for_environmental_investment__umwkz
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_Last_Revaluation__LRVDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Date_of_Last_Revaluation__LRVDAT}
+          alias:
+            - name: Date_of_Last_Revaluation__LRVDAT
+              value: Date_of_Last_Revaluation__LRVDAT
+        id: date_of_last_revaluation__lrvdat
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Change_Asset_Master_Record_from_Equipment_Master__ACT_CHANGE_PM
+        nullable: true
+        expression:
+          expressionStatement: ${Change_Asset_Master_Record_from_Equipment_Master__ACT_CHANGE_PM}
+          alias:
+            - name: Change_Asset_Master_Record_from_Equipment_Master__ACT_CHANGE_PM
+              value: Change_Asset_Master_Record_from_Equipment_Master__ACT_CHANGE_PM
+        id: change_asset_master_record_from_equipment_master__act_change_pm
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Asset_Has_Time_Dependent_Valuation_Parameters_in_ANLBZA__HAS_TDDP
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Has_Time_Dependent_Valuation_Parameters_in_ANLBZA__HAS_TDDP}
+          alias:
+            - name: Asset_Has_Time_Dependent_Valuation_Parameters_in_ANLBZA__HAS_TDDP
+              value: Asset_Has_Time_Dependent_Valuation_Parameters_in_ANLBZA__HAS_TDDP
+        id: asset_has_time_dependent_valuation_parameters_in_anlbza__has_tddp
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_Last_Reorganization__LAST_REORG_DATE
+        nullable: true
+        expression:
+          expressionStatement: ${Date_of_Last_Reorganization__LAST_REORG_DATE}
+          alias:
+            - name: Date_of_Last_Reorganization__LAST_REORG_DATE
+              value: Date_of_Last_Reorganization__LAST_REORG_DATE
+        id: date_of_last_reorganization__last_reorg_date
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Legacy_Data_Transfer_Date__LDT_DATE
+        nullable: true
+        expression:
+          expressionStatement: ${Legacy_Data_Transfer_Date__LDT_DATE}
+          alias:
+            - name: Legacy_Data_Transfer_Date__LDT_DATE
+              value: Legacy_Data_Transfer_Date__LDT_DATE
+        id: legacy_data_transfer_date__ldt_date
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Legacy_Data_Transfer_sequence_number__LDT_SEQNO
+        nullable: true
+        expression:
+          expressionStatement: ${Legacy_Data_Transfer_sequence_number__LDT_SEQNO}
+          alias:
+            - name: Legacy_Data_Transfer_sequence_number__LDT_SEQNO
+              value: Legacy_Data_Transfer_sequence_number__LDT_SEQNO
+        id: legacy_data_transfer_sequence_number__ldt_seqno
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Data_Element_for_Extension_Include_Asset_Worklist__DUMMY_FAA_ASSET_INCL_EEW_PS
+        nullable: true
+        expression:
+          expressionStatement: ${Data_Element_for_Extension_Include_Asset_Worklist__DUMMY_FAA_ASSET_INCL_EEW_PS}
+          alias:
+            - name: Data_Element_for_Extension_Include_Asset_Worklist__DUMMY_FAA_ASSET_INCL_EEW_PS
+              value: Data_Element_for_Extension_Include_Asset_Worklist__DUMMY_FAA_ASSET_INCL_EEW_PS
+        id: data_element_for_extension_include_asset_worklist__dummy_faa_asset_incl_eew_ps
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Internal_code__INTERNAL_CODE
+        nullable: true
+        expression:
+          expressionStatement: ${Internal_code__INTERNAL_CODE}
+          alias:
+            - name: Internal_code__INTERNAL_CODE
+              value: Internal_code__INTERNAL_CODE
+        id: internal_code__internal_code
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Approval_document_number__APPROVAL_NUMBER
+        nullable: true
+        expression:
+          expressionStatement: ${Approval_document_number__APPROVAL_NUMBER}
+          alias:
+            - name: Approval_document_number__APPROVAL_NUMBER
+              value: Approval_document_number__APPROVAL_NUMBER
+        id: approval_document_number__approval_number
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Approval_version__APPROVAL_VERSION
+        nullable: true
+        expression:
+          expressionStatement: ${Approval_version__APPROVAL_VERSION}
+          alias:
+            - name: Approval_version__APPROVAL_VERSION
+              value: Approval_version__APPROVAL_VERSION
+        id: approval_version__approval_version
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: bogus_asset_number__BOGUS_ANLN1
+        nullable: true
+        expression:
+          expressionStatement: ${bogus_asset_number__BOGUS_ANLN1}
+          alias:
+            - name: bogus_asset_number__BOGUS_ANLN1
+              value: bogus_asset_number__BOGUS_ANLN1
+        id: bogus_asset_number__bogus_anln1
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Asset_version__ASSET_VERSION
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_version__ASSET_VERSION}
+          alias:
+            - name: Asset_version__ASSET_VERSION
+              value: Asset_version__ASSET_VERSION
+        id: asset_version__asset_version
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Silent_Data_Migration_Status__SDM_STATUS
+        nullable: true
+        expression:
+          expressionStatement: ${Silent_Data_Migration_Status__SDM_STATUS}
+          alias:
+            - name: Silent_Data_Migration_Status__SDM_STATUS
+              value: Silent_Data_Migration_Status__SDM_STATUS
+        id: silent_data_migration_status__sdm_status
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

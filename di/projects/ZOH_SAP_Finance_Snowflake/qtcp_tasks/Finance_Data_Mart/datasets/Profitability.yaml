@@ -1,0 +1,547 @@
+properties:
+  id: profitability-a9c9
+  name: Profitability
+  inputDatasets:
+    - datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+  datasetAttributes:
+    materialized: ON
+    hasStandardViewsWithHeaders: ON
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Ledger__RLDNR
+        primaryKeyOrdinal: 1
+        id: ledger__rldnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__RBUKRS
+        primaryKeyOrdinal: 1
+        id: company_code__rbukrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year__GJAHR
+        primaryKeyOrdinal: 1
+        id: fiscal_year__gjahr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Document_Number_of_an_Accounting_Document__BELNR
+        primaryKeyOrdinal: 1
+        id: document_number_of_an_accounting_document__belnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Document_line__DOCLN
+        primaryKeyOrdinal: 1
+        id: document_line__docln
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Profit_Center__PRCTR
+        nullable: true
+        id: profit_center__prctr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Sales_Organization__VKORG
+        nullable: true
+        id: sales_organization__vkorg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Distribution_Channel__VTWEG
+        nullable: true
+        id: distribution_channel__vtweg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Division__SPART
+        nullable: true
+        id: division__spart
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number__RACCT
+        nullable: true
+        id: account_number__racct
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Material_Number__MATNR
+        nullable: true
+        id: material_number__matnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Plant__WERKS
+        nullable: true
+        id: plant__werks
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Personnel_Number__PERNR
+        nullable: true
+        id: personnel_number__pernr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Profitability_Segment_Number_CO_PA__PAOBJNR
+        nullable: true
+        id: profitability_segment_number_co_pa__paobjnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Order_Number__AUFNR
+        nullable: true
+        id: order_number__aufnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__RTCUR
+        nullable: true
+        id: currency_key__rtcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_key_of_the_original_transaction_currency__RWCUR
+        nullable: true
+        id: currency_key_of_the_original_transaction_currency__rwcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Company_Code_Currency__RHCUR
+        nullable: true
+        id: company_code_currency__rhcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Global_Currency__RKCUR
+        nullable: true
+        id: global_currency__rkcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        nullable: true
+        id: controlling_area__kokrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Balance_Transaction_Currency__TSL
+        nullable: true
+        id: amount_in_balance_transaction_currency__tsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Transaction_Currency__WSL
+        nullable: true
+        id: amount_in_transaction_currency__wsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Company_Code_Currency__HSL
+        nullable: true
+        id: amount_in_company_code_currency__hsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Debit_Credit_Indicator__DRCRK
+        nullable: true
+        id: debit_credit_indicator__drcrk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Chart_of_Accounts__KTOPL
+        nullable: true
+        id: chart_of_accounts__ktopl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number_of_Supplier__LIFNR
+        nullable: true
+        id: account_number_of_supplier__lifnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Customer_Number__KUNNR
+        nullable: true
+        id: customer_number__kunnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Offsetting_Account_Number__GKONT
+        nullable: true
+        id: offsetting_account_number__gkont
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Functional_Currency__RFCCUR
+        nullable: true
+        id: functional_currency__rfccur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Functional_Currency__FCSL
+        nullable: true
+        id: amount_in_functional_currency__fcsl
+        properties:
+          documentMetadata: false
+  factDatasetSettings:
+    type: TRANSACTIONAL
+    rootDataEntityId:
+      datasetId: profitability-7035
+      name: Profitability
+      taskId: finance_model-0684
+    factDimension:
+      - name: CompanyCode Dimension
+        dimension:
+          type: NONE
+          datasetId: companycode_dimension-nl9i
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: profitability_companycodedimension-0070
+        dimensionRelationshipPathDisplayName: Profitability_CompanyCodeDimension
+        dimensionRelationshipPathShortName: ''
+      - name: ControllingArea Dimension
+        dimension:
+          type: NONE
+          datasetId: controllingarea_dimension-ribh
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: profitability_controllingareadimension-7325
+        dimensionRelationshipPathDisplayName: Profitability_ControllingAreaDimension
+        dimensionRelationshipPathShortName: ''
+      - name: Customer Dimension
+        dimension:
+          type: NONE
+          datasetId: customer_dimension-sbtw
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: profitability_customerdimension-3159
+        dimensionRelationshipPathDisplayName: Profitability_CustomerDimension
+        dimensionRelationshipPathShortName: ''
+      - name: ProfitCenter Dimension
+        dimension:
+          type: NONE
+          datasetId: profitcenter_dimension-sbtf
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: profitability_profitcenterdimension-2386
+        dimensionRelationshipPathDisplayName: Profitability_ProfitCenterDimension
+        dimensionRelationshipPathShortName: ''
+      - name: Supplier Dimension
+        dimension:
+          type: NONE
+          datasetId: supplier_dimension-sbtj
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: profitability_supplierdimension-8419
+        dimensionRelationshipPathDisplayName: Profitability_SupplierDimension
+        dimensionRelationshipPathShortName: ''
+    mapping:
+      columns:
+        - columnName: Ledger__RLDNR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Ledger__RLDNR}
+            alias:
+              - name: Ledger__RLDNR
+                value: Ledger__RLDNR
+        - columnName: Company_Code__RBUKRS
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Company_Code__RBUKRS}
+            alias:
+              - name: Company_Code__RBUKRS
+                value: Company_Code__RBUKRS
+        - columnName: Fiscal_Year__GJAHR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Fiscal_Year__GJAHR}
+            alias:
+              - name: Fiscal_Year__GJAHR
+                value: Fiscal_Year__GJAHR
+        - columnName: Document_Number_of_an_Accounting_Document__BELNR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Document_Number_of_an_Accounting_Document__BELNR}
+            alias:
+              - name: Document_Number_of_an_Accounting_Document__BELNR
+                value: Document_Number_of_an_Accounting_Document__BELNR
+        - columnName: Document_line__DOCLN
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Document_line__DOCLN}
+            alias:
+              - name: Document_line__DOCLN
+                value: Document_line__DOCLN
+        - columnName: Profit_Center__PRCTR
+          type: NONE
+          expression:
+            expressionStatement: ${Profit_Center__PRCTR}
+            alias:
+              - name: Profit_Center__PRCTR
+                value: Profit_Center__PRCTR
+        - columnName: Sales_Organization__VKORG
+          type: NONE
+          expression:
+            expressionStatement: ${Sales_Organization__VKORG}
+            alias:
+              - name: Sales_Organization__VKORG
+                value: Sales_Organization__VKORG
+        - columnName: Distribution_Channel__VTWEG
+          type: NONE
+          expression:
+            expressionStatement: ${Distribution_Channel__VTWEG}
+            alias:
+              - name: Distribution_Channel__VTWEG
+                value: Distribution_Channel__VTWEG
+        - columnName: Division__SPART
+          type: NONE
+          expression:
+            expressionStatement: ${Division__SPART}
+            alias:
+              - name: Division__SPART
+                value: Division__SPART
+        - columnName: Account_Number__RACCT
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Number__RACCT}
+            alias:
+              - name: Account_Number__RACCT
+                value: Account_Number__RACCT
+        - columnName: Material_Number__MATNR
+          type: NONE
+          expression:
+            expressionStatement: ${Material_Number__MATNR}
+            alias:
+              - name: Material_Number__MATNR
+                value: Material_Number__MATNR
+        - columnName: Plant__WERKS
+          type: NONE
+          expression:
+            expressionStatement: ${Plant__WERKS}
+            alias:
+              - name: Plant__WERKS
+                value: Plant__WERKS
+        - columnName: Personnel_Number__PERNR
+          type: NONE
+          expression:
+            expressionStatement: ${Personnel_Number__PERNR}
+            alias:
+              - name: Personnel_Number__PERNR
+                value: Personnel_Number__PERNR
+        - columnName: Profitability_Segment_Number_CO_PA__PAOBJNR
+          type: NONE
+          expression:
+            expressionStatement: ${Profitability_Segment_Number_CO_PA__PAOBJNR}
+            alias:
+              - name: Profitability_Segment_Number_CO_PA__PAOBJNR
+                value: Profitability_Segment_Number_CO_PA__PAOBJNR
+        - columnName: Order_Number__AUFNR
+          type: NONE
+          expression:
+            expressionStatement: ${Order_Number__AUFNR}
+            alias:
+              - name: Order_Number__AUFNR
+                value: Order_Number__AUFNR
+        - columnName: Currency_Key__RTCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key__RTCUR}
+            alias:
+              - name: Currency_Key__RTCUR
+                value: Currency_Key__RTCUR
+        - columnName: Currency_key_of_the_original_transaction_currency__RWCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_key_of_the_original_transaction_currency__RWCUR}
+            alias:
+              - name: Currency_key_of_the_original_transaction_currency__RWCUR
+                value: Currency_key_of_the_original_transaction_currency__RWCUR
+        - columnName: Company_Code_Currency__RHCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Company_Code_Currency__RHCUR}
+            alias:
+              - name: Company_Code_Currency__RHCUR
+                value: Company_Code_Currency__RHCUR
+        - columnName: Global_Currency__RKCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Global_Currency__RKCUR}
+            alias:
+              - name: Global_Currency__RKCUR
+                value: Global_Currency__RKCUR
+        - columnName: Controlling_Area__KOKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Controlling_Area__KOKRS}
+            alias:
+              - name: Controlling_Area__KOKRS
+                value: Controlling_Area__KOKRS
+        - columnName: Amount_in_Balance_Transaction_Currency__TSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Balance_Transaction_Currency__TSL}
+            alias:
+              - name: Amount_in_Balance_Transaction_Currency__TSL
+                value: Amount_in_Balance_Transaction_Currency__TSL
+        - columnName: Amount_in_Transaction_Currency__WSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Transaction_Currency__WSL}
+            alias:
+              - name: Amount_in_Transaction_Currency__WSL
+                value: Amount_in_Transaction_Currency__WSL
+        - columnName: Amount_in_Company_Code_Currency__HSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Company_Code_Currency__HSL}
+            alias:
+              - name: Amount_in_Company_Code_Currency__HSL
+                value: Amount_in_Company_Code_Currency__HSL
+        - columnName: Debit_Credit_Indicator__DRCRK
+          type: NONE
+          expression:
+            expressionStatement: ${Debit_Credit_Indicator__DRCRK}
+            alias:
+              - name: Debit_Credit_Indicator__DRCRK
+                value: Debit_Credit_Indicator__DRCRK
+        - columnName: Chart_of_Accounts__KTOPL
+          type: NONE
+          expression:
+            expressionStatement: ${Chart_of_Accounts__KTOPL}
+            alias:
+              - name: Chart_of_Accounts__KTOPL
+                value: Chart_of_Accounts__KTOPL
+        - columnName: Account_Number_of_Supplier__LIFNR
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Number_of_Supplier__LIFNR}
+            alias:
+              - name: Account_Number_of_Supplier__LIFNR
+                value: Account_Number_of_Supplier__LIFNR
+        - columnName: Customer_Number__KUNNR
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Number__KUNNR}
+            alias:
+              - name: Customer_Number__KUNNR
+                value: Customer_Number__KUNNR
+        - columnName: Offsetting_Account_Number__GKONT
+          type: NONE
+          expression:
+            expressionStatement: ${Offsetting_Account_Number__GKONT}
+            alias:
+              - name: Offsetting_Account_Number__GKONT
+                value: Offsetting_Account_Number__GKONT
+        - columnName: Functional_Currency__RFCCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Functional_Currency__RFCCUR}
+            alias:
+              - name: Functional_Currency__RFCCUR
+                value: Functional_Currency__RFCCUR
+        - columnName: Amount_in_Functional_Currency__FCSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Functional_Currency__FCSL}
+            alias:
+              - name: Amount_in_Functional_Currency__FCSL
+                value: Amount_in_Functional_Currency__FCSL
+    subtype: MODEL_BASED
+    materializedSource: false

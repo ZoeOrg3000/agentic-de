@@ -1,0 +1,12 @@
+properties:
+  name: Finance_Data_Mart
+  id: finance_data_mart-sbtp
+  type: DATAMART
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.finance_data_mart-sbtp.internalSchema}}'
+    taskSchema: '{{task.finance_data_mart-sbtp.taskSchema}}'
+    databaseName: '{{task.finance_data_mart-sbtp.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.finance_data_mart-sbtp.warehouseName}}'

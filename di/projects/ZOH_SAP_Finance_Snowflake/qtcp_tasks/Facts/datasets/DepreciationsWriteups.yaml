@@ -1,738 +1,569 @@
 properties:
-  name: DepreciationsWriteups
   id: depreciationswriteups-2418
-  type: CUSTOM
+  name: DepreciationsWriteups
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: statistical_line_item_in_asset_accounting__faat_doc_it-riy2
+    - datasetId: statistical_line_item_in_asset_accounting__faat_doc_it-riy2
       name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: controlling_area_assignment__tka02-riyh
+      taskId: sap_finance_snowflake_mirror-bfsq
+    - datasetId: controlling_area_assignment__tka02-riyh
       name: Controlling_area_assignment__TKA02
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Main_Asset_Number__ANLN1
-        datatype:
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Main_Asset_Number__ANLN1
         primaryKeyOrdinal: 1
-      - name: Asset_Subnumber__ANLN2
-        datatype:
+        id: main_asset_number__anln1
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Asset_Subnumber__ANLN2
         primaryKeyOrdinal: 1
-      - name: Fiscal_Year__GJAHR
-        datatype:
+        id: asset_subnumber__anln2
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Fiscal_Year__GJAHR
         primaryKeyOrdinal: 1
-      - name: Reference_procedure__AWTYP
-        datatype:
+        id: fiscal_year__gjahr
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Reference_procedure__AWTYP
         primaryKeyOrdinal: 1
-      - name: Reference_document_number__AWREF
-        datatype:
+        id: reference_procedure__awtyp
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Reference_document_number__AWREF
         primaryKeyOrdinal: 1
-      - name: Reference_Organizational_Units__AWORG
-        datatype:
+        id: reference_document_number__awref
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Reference_Organizational_Units__AWORG
         primaryKeyOrdinal: 1
-      - name: Logical_system_of_source_document__AWSYS
-        datatype:
+        id: reference_organizational_units__aworg
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Logical_system_of_source_document__AWSYS
         primaryKeyOrdinal: 1
-      - name: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
-        datatype:
+        id: logical_system_of_source_document__awsys
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
         primaryKeyOrdinal: 1
-      - name: Real_depreciation_area__AFABE
-        datatype:
+        id: partial_document_to_be_balanced_to_zero__subta
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Real_depreciation_area__AFABE
         primaryKeyOrdinal: 1
-      - name: Subledger_Specific_Line_Item_Type__SLALITTYPE
-        datatype:
+        id: real_depreciation_area__afabe
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Subledger_Specific_Line_Item_Type__SLALITTYPE
         primaryKeyOrdinal: 1
-      - name: Debit_Credit_Indicator__DRCRK
-        datatype:
+        id: subledger_specific_line_item_type__slalittype
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Debit_Credit_Indicator__DRCRK
         primaryKeyOrdinal: 1
-      - name: Reference_Document_Line_Item__AWITEM
-        datatype:
+        id: debit_credit_indicator__drcrk
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Reference_Document_Line_Item__AWITEM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: HCM_Localization_Including_MOLGA_00__LDGRP
-        datatype:
+        id: reference_document_line_item__awitem
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: HCM_Localization_Including_MOLGA_00__LDGRP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Transaction_Type_for_General_Ledger__VORGN
-        datatype:
+        id: hcm_localization_including_molga_00__ldgrp
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Transaction_Type_for_General_Ledger__VORGN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Posting_Date_in_the_Document__BUDAT
-        datatype:
+        id: transaction_type_for_general_ledger__vorgn
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Posting_Date_in_the_Document__BUDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Value_Date__BZDAT
-        datatype:
+        id: posting_date_in_the_document__budat
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Asset_Value_Date__BZDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Posting_Period__POPER
-        datatype:
+        id: asset_value_date__bzdat
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Posting_Period__POPER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Transaction_Type__BWASL
-        datatype:
+        id: posting_period__poper
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Asset_Transaction_Type__BWASL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Transaction_Type_Category__MOVCAT
-        datatype:
+        id: asset_transaction_type__bwasl
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Transaction_Type_Category__MOVCAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Company_Code_Currency__HSL
-        datatype:
+        id: transaction_type_category__movcat
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Company_Code_Currency__HSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Global_Currency__KSL
-        datatype:
+        id: amount_in_company_code_currency__hsl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Global_Currency__KSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_1__OSL
-        datatype:
+        id: amount_in_global_currency__ksl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_1__OSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_2__VSL
-        datatype:
+        id: amount_in_freely_defined_currency_1__osl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_2__VSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_3__BSL
-        datatype:
+        id: amount_in_freely_defined_currency_2__vsl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_3__BSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_4__CSL
-        datatype:
+        id: amount_in_freely_defined_currency_3__bsl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_4__CSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_5__DSL
-        datatype:
+        id: amount_in_freely_defined_currency_4__csl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_5__DSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_6__ESL
-        datatype:
+        id: amount_in_freely_defined_currency_5__dsl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_6__ESL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_7__FSL
-        datatype:
+        id: amount_in_freely_defined_currency_6__esl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_7__FSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_in_Freely_Defined_Currency_8__GSL
-        datatype:
+        id: amount_in_freely_defined_currency_7__fsl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_in_Freely_Defined_Currency_8__GSL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_Code_Currency__RHCUR
-        datatype:
+        id: amount_in_freely_defined_currency_8__gsl
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Company_Code_Currency__RHCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Global_Currency__RKCUR
-        datatype:
+        id: company_code_currency__rhcur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Global_Currency__RKCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_1__ROCUR
-        datatype:
+        id: global_currency__rkcur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_1__ROCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_2__RVCUR
-        datatype:
+        id: freely_defined_currency_1__rocur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_2__RVCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_3__RBCUR
-        datatype:
+        id: freely_defined_currency_2__rvcur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_3__RBCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Store_third_currency__RCCUR
-        datatype:
+        id: freely_defined_currency_3__rbcur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Store_third_currency__RCCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_5__RDCUR
-        datatype:
+        id: store_third_currency__rccur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_5__RDCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_6__RECUR
-        datatype:
+        id: freely_defined_currency_5__rdcur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_6__RECUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_7__RFCUR
-        datatype:
+        id: freely_defined_currency_6__recur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_7__RFCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Freely_Defined_Currency_8__RGCUR
-        datatype:
+        id: freely_defined_currency_7__rfcur
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Freely_Defined_Currency_8__RGCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC
-        datatype:
+        id: freely_defined_currency_8__rgcur
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC
-        datatype:
+        id: there_is_an_fi_document_for_the_statistical_entry__has_fi_doc
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Item_is_Reversing_Another_Item__XREVERSING
-        datatype:
+        id: real_depreciation_area_in_fi_document__afabe_fi_doc
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Item_is_Reversing_Another_Item__XREVERSING
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Item_is_Reversed__XREVERSED
-        datatype:
+        id: indicator_item_is_reversing_another_item__xreversing
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Item_is_Reversed__XREVERSED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
-        datatype:
+        id: indicator_item_is_reversed__xreversed
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
-        datatype:
+        id: indicator_item_is_settling_or_transferring_another_item__xsettling
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Preceding_Document_Reference_Transaction__PREC_AWTYP
-        datatype:
+        id: indicator_line_item_is_settled_or_transferred__xsettled
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Preceding_Document_Reference_Transaction__PREC_AWTYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
-        datatype:
+        id: preceding_document_reference_transaction__prec_awtyp
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Preceding_Document_Reference_Document_Number__PREC_AWREF
-        datatype:
+        id: preceding_document_reference_organizational_units__prec_aworg
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Preceding_Document_Reference_Document_Number__PREC_AWREF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
-        datatype:
+        id: preceding_document_reference_document_number__prec_awref
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
-        datatype:
+        id: preceding_partial_document_to_be_balanced_to_zero__prec_subta
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
-        datatype:
+        id: reversal_reference_transaction_of_document_to_be_reversed__awtyp_rev
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
-        datatype:
+        id: reversal_reference_document_no_of_document_to_be_reversed__awref_rev
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
-        datatype:
+        id: reversal_reference_organizations_of_document_to_be_reversed__aworg_rev
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Class__ANLKL
-        datatype:
+        id: reversal_partial_document_to_be_balanced_to_zero__subta_rev
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Asset_Class__ANLKL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Determination__KTOGR
-        datatype:
+        id: asset_class__anlkl
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Account_Determination__KTOGR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Main_Number_Partner_Asset_Transfer__PANL1
-        datatype:
+        id: account_determination__ktogr
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Main_Number_Partner_Asset_Transfer__PANL1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Partner_Asset_Subnumber_Transfer__PANL2
-        datatype:
+        id: main_number_partner_asset_transfer__panl1
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Partner_Asset_Subnumber_Transfer__PANL2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Group_Asset__ANLGR
-        datatype:
+        id: partner_asset_subnumber_transfer__panl2
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Group_Asset__ANLGR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Subnumber_of_Group_Asset__ANLGR2
-        datatype:
+        id: group_asset__anlgr
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Subnumber_of_Group_Asset__ANLGR2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
-        datatype:
+        id: subnumber_of_group_asset__anlgr2
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Rules_for_Issuing_an_Invoice__RECID
-        datatype:
+        id: source_of_a_migrated_journal_entry_item__mig_source
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Rules_for_Issuing_an_Invoice__RECID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Document_Date_in_Document__BLDAT
-        datatype:
+        id: rules_for_issuing_an_invoice__recid
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Document_Date_in_Document__BLDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
-        datatype:
+        id: document_date_in_document__bldat
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Time_of_Entry__CPUTM
-        datatype:
+        id: day_on_which_accounting_document_was_entered__cpudt
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Time_of_Entry__CPUTM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: User_Name__USNAM
-        datatype:
+        id: time_of_entry__cputm
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: User_Name__USNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Transaction_Code__TCODE
-        datatype:
+        id: user_name__usnam
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Transaction_Code__TCODE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Item_Text__SGTXT
-        datatype:
+        id: transaction_code__tcode
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Item_Text__SGTXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reference_Document_Number__XBLNR
-        datatype:
+        id: item_text__sgtxt
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Reference_Document_Number__XBLNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Assignment_number__ZUONR
-        datatype:
+        id: reference_document_number__xblnr
+      - datatype:
           type: WSTRING
           length: 18
-          precision: 0
-          scale: 0
+        name: Assignment_number__ZUONR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Object_type__OBART
-        datatype:
+        id: assignment_number__zuonr
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Object_type__OBART
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_Estimate_Number__OBJID
-        datatype:
+        id: object_type__obart
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Cost_Estimate_Number__OBJID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
-        datatype:
+        id: cost_estimate_number__objid
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
-        datatype:
+        id: transfer_variant_for_intercompany_asset_transfers__trava_pn
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
-        datatype:
+        id: indicator_document_was_entered_ldgrp_specific__ldgrpspec_pn
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Original_Value_Date_of_Transaction__UBZDT_PN
-        datatype:
+        id: indicator_posting_with_area_limitation__afabespec_pn
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Original_Value_Date_of_Transaction__UBZDT_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Post_Complete_Retirement__XVABG_PN
-        datatype:
+        id: original_value_date_of_transaction__ubzdt_pn
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Post_Complete_Retirement__XVABG_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Retirement_Percentage_Rate__PROZS_PN
-        datatype:
+        id: indicator_post_complete_retirement__xvabg_pn
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 5
           scale: 2
+        name: Asset_Retirement_Percentage_Rate__PROZS_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
-        datatype:
+        id: asset_retirement_percentage_rate__prozs_pn
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Silent_Data_Migration_Status__SDM_STATUS
-        datatype:
+        id: indicator_proportional_values_entered_manually__xmanpropval_pn
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Silent_Data_Migration_Status__SDM_STATUS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
-        datatype:
+        id: silent_data_migration_status__sdm_status
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Asset_Transaction_Type__BWASL_PN
-        datatype:
+        id: prima_nota_information_for_asset_subno__anln2_pn
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Asset_Transaction_Type__BWASL_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Prima_Nota_Information_for_BZDAT__BZDAT_PN
-        datatype:
+        id: asset_transaction_type__bwasl_pn
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Prima_Nota_Information_for_BZDAT__BZDAT_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Amount_Posted__ANBTR_PN
-        datatype:
+        id: prima_nota_information_for_bzdat__bzdat_pn
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 23
           scale: 2
+        name: Amount_Posted__ANBTR_PN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC
-        datatype:
+        id: amount_posted__anbtr_pn
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST
-        datatype:
+        id: sdm_currency_conversion_source__sdm_curr_conv_src
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET
-        datatype:
+        id: sdm_currency_adjustment_performed__sdm_curr_adjust
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_Code__BUKRS
-        datatype:
+        id: sdm_indicator_xvabg_pn_was_set__sdm_xvabg_set
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Company_Code__BUKRS
         primaryKeyOrdinal: 1
-      - name: TransactionType
-        datatype:
+        id: company_code__bukrs
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: TransactionType
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Business_Area__GSBER
-        datatype:
+        id: transactiontype
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Business_Area__GSBER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Controlling_Area__KOKRS
-        datatype:
+        id: business_area__gsber
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Controlling_Area__KOKRS
         nullable: true
-        primaryKeyOrdinal: 0
+        id: controlling_area__kokrs
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -933,7 +764,6 @@ properties:
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$statistical_line_item_in_asset_accounting__faat_doc_it-riy2'
         - name: Controlling_area_assignment__TKA02
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$controlling_area_assignment__tka02-riyh'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

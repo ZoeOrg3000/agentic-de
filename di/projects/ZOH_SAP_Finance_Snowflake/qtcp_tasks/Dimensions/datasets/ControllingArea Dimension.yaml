@@ -1,430 +1,325 @@
 properties:
-  name: ControllingArea Dimension
   id: controllingarea_dimension-1218
-  type: CUSTOM
+  name: ControllingArea Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: controlling_areas__tka01-riyi
+    - datasetId: controlling_areas__tka01-riyi
       name: Controlling_Areas__TKA01
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Controlling_Area__KOKRS
-        datatype:
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Controlling_Area__KOKRS
         primaryKeyOrdinal: 1
-      - name: Name_of_the_controlling_area__BEZEI
-        datatype:
+        id: controlling_area__kokrs
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Name_of_the_controlling_area__BEZEI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_Key__WAERS
-        datatype:
+        id: name_of_the_controlling_area__bezei
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Currency_Key__WAERS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Chart_of_Accounts__KTOPL
-        datatype:
+        id: currency_key__waers
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Chart_of_Accounts__KTOPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fiscal_Year_Variant__LMONA
-        datatype:
+        id: chart_of_accounts__ktopl
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Fiscal_Year_Variant__LMONA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Allocation_Indicator__KOKFI
-        datatype:
+        id: fiscal_year_variant__lmona
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Allocation_Indicator__KOKFI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Logical_System__LOGSYSTEM
-        datatype:
+        id: allocation_indicator__kokfi
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Logical_System__LOGSYSTEM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_center_distribution_method_using_ALE__ALEMT
-        datatype:
+        id: logical_system__logsystem
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Cost_center_distribution_method_using_ALE__ALEMT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Logical_system_for_master_data_maintenance__MD_LOGSYSTEM
-        datatype:
+        id: cost_center_distribution_method_using_ale__alemt
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Logical_system_for_master_data_maintenance__MD_LOGSYSTEM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Standard_Hierarchy_Area__KHINR
-        datatype:
+        id: logical_system_for_master_data_maintenance__md_logsystem
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Standard_Hierarchy_Area__KHINR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Revenue_must_be_converted__KOMP1
-        datatype:
+        id: standard_hierarchy_area__khinr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Revenue_must_be_converted__KOMP1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Productive_indicator_for_controlling_area__KOMP0
-        datatype:
+        id: indicator_revenue_must_be_converted__komp1
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Productive_indicator_for_controlling_area__KOMP0
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_reserve_not_used_at_present__KOMP2
-        datatype:
+        id: productive_indicator_for_controlling_area__komp0
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_reserve_not_used_at_present__KOMP2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Operating_concern__ERKRS
-        datatype:
+        id: indicator_reserve_not_used_at_present__komp2
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Operating_concern__ERKRS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Dummy_Profit_Center__DPRCT
-        datatype:
+        id: operating_concern__erkrs
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Dummy_Profit_Center__DPRCT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Profit_center_area__PHINR
-        datatype:
+        id: dummy_profit_center__dprct
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Profit_center_area__PHINR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Profit_center_ledger__PCLDG
-        datatype:
+        id: profit_center_area__phinr
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Profit_center_ledger__PCLDG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL
-        datatype:
+        id: profit_center_ledger__pcldg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK
-        datatype:
+        id: elimination_of_internal_bus_volume_for_profit_center_acctg__pcbel
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Standard_Hierarchy_Area__BPHINR
-        datatype:
+        id: indicator_different_company_code_currency_is_allowed__xwbuk
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Standard_Hierarchy_Area__BPHINR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_ALE_for_active_business_process_process_costs__XBPALE
-        datatype:
+        id: standard_hierarchy_area__bphinr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_ALE_for_active_business_process_process_costs__XBPALE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN
-        datatype:
+        id: indicator_ale_for_active_business_process_process_costs__xbpale
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID
-        datatype:
+        id: cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__kstar_fin
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Local_Currency_for_Profit_Center_Accounting__PCACUR
-        datatype:
+        id: revenue_type_for_debitor_downpayments_without_sales_ord_ref__kstar_fid
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Local_Currency_for_Profit_Center_Accounting__PCACUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_type_of_the_profit_center_report_currency__PCACURTP
-        datatype:
+        id: local_currency_for_profit_center_accounting__pcacur
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Currency_type_of_the_profit_center_report_currency__PCACURTP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Store_transaction_currency_in_EC_PCA__PCATRCUR
-        datatype:
+        id: currency_type_of_the_profit_center_report_currency__pcacurtp
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Store_transaction_currency_in_EC_PCA__PCATRCUR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_Type_for_Controlling_Area__CTYP
-        datatype:
+        id: store_transaction_currency_in_ec_pca__pcatrcur
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Currency_Type_for_Controlling_Area__CTYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reconciliation_Ledger_Active__RCLAC
-        datatype:
+        id: currency_type_for_controlling_area__ctyp
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Reconciliation_Ledger_Active__RCLAC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Document_Type__BLART
-        datatype:
+        id: reconciliation_ledger_active__rclac
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Document_Type__BLART
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Financial_Management_Area__FIKRS
-        datatype:
+        id: document_type__blart
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Financial_Management_Area__FIKRS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC
-        datatype:
+        id: financial_management_area__fikrs
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT
-        datatype:
+        id: reconciliation_ledger_acct_determination_for_primary_celms__rcl_primac
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Valuation_View__PCA_VALU
-        datatype:
+        id: method_for_distributing_profit_centers_using_ale__pca_alemt
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Valuation_View__PCA_VALU
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_and_Valuation_Profile__CVPROF
-        datatype:
+        id: valuation_view__pca_valu
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Currency_and_Valuation_Profile__CVPROF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Ind_Currency_and_Valuation_Profile_Active__CVACT
-        datatype:
+        id: currency_and_valuation_profile__cvprof
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Ind_Currency_and_Valuation_Profile_Active__CVACT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Layout__VNAME
-        datatype:
+        id: ind_currency_and_valuation_profile_active__cvact
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Layout__VNAME
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF
-        datatype:
+        id: layout__vname
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Valuation_View_for_Calculation_Base__TP_VALOHB
-        datatype:
+        id: account_control_when_transferring_valuation_differences__pca_acc_diff
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Valuation_View_for_Calculation_Base__TP_VALOHB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR
-        datatype:
+        id: valuation_view_for_calculation_base__tp_valohb
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Hide_Entry_in_Value_Help__F_OBSOLETE
-        datatype:
+        id: default_profit_center_for_nonassigned_processes__defprctr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Hide_Entry_in_Value_Help__F_OBSOLETE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Leading_Controlling_Financial_Statement_Version__LEADING_FSV
-        datatype:
+        id: hide_entry_in_value_help__f_obsolete
+      - datatype:
           type: WSTRING
           length: 42
-          precision: 0
-          scale: 0
+        name: Leading_Controlling_Financial_Statement_Version__LEADING_FSV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD
-        datatype:
+        id: leading_controlling_financial_statement_version__leading_fsv
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1
-        datatype:
+        id: do_not_use_standard_hierarchy_for_authorizations__auth_use_no_std
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2
-        datatype:
+        id: use_first_alternative_hierarchy_for_authorizations__auth_use_add1
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD
-        datatype:
+        id: use_second_alternative_hierarchy_for_authorizations__auth_use_add2
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1
-        datatype:
+        id: do_not_use_standard_hierarchy_for_authorizations__auth_ke_no_std
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2
-        datatype:
+        id: use_first_alternative_hierarchy_for_authorizations__auth_ke_use_add1
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE
-        datatype:
+        id: use_second_alternative_hierarchy_for_authorizations__auth_ke_use_add2
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Exchange_Rate_Type__OBJCUR_KURST
-        datatype:
+        id: alternative_use_of_object_currency_in_gl__objcur_use
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Exchange_Rate_Type__OBJCUR_KURST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Type_of_translation_date__OBJCUR_CURDT
-        datatype:
+        id: exchange_rate_type__objcur_kurst
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Type_of_translation_date__OBJCUR_CURDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Source_Currency_Type__OBJCUR_SRCCT
-        datatype:
+        id: type_of_translation_date__objcur_curdt
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Source_Currency_Type__OBJCUR_SRCCT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL
-        datatype:
+        id: source_currency_type__objcur_srcct
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL
         nullable: true
-        primaryKeyOrdinal: 0
+        id: alternative_source_currency_equal_currency_preferred__objcur_srcal
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -485,7 +380,6 @@ properties:
       alias:
         - name: Controlling_Areas__TKA01
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$controlling_areas__tka01-riyi'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

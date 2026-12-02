@@ -1,0 +1,276 @@
+properties:
+  id: chartofaccounts_dimension-2490
+  name: ChartOfAccounts Dimension
+  inputDatasets:
+    - datasetId: chartofaccounts_dimension-1715
+      name: ChartOfAccounts Dimension
+      taskId: dimensions-6155
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Chart_of_Accounts__KTOPL
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Chart_of_Accounts__KTOPL}
+          alias:
+            - name: Chart_of_Accounts__KTOPL
+              value: Chart_of_Accounts__KTOPL
+        id: chart_of_accounts__ktopl
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: G_L_Account_Number__SAKNR
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${G_L_Account_Number__SAKNR}
+          alias:
+            - name: G_L_Account_Number__SAKNR
+              value: G_L_Account_Number__SAKNR
+        id: g_l_account_number__saknr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Account_is_a_balance_sheet_account__XBILK
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Account_is_a_balance_sheet_account__XBILK}
+          alias:
+            - name: Indicator_Account_is_a_balance_sheet_account__XBILK
+              value: Indicator_Account_is_a_balance_sheet_account__XBILK
+        id: indicator_account_is_a_balance_sheet_account__xbilk
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: G_L_Account_Number_Significant_Length__SAKAN
+        nullable: true
+        expression:
+          expressionStatement: ${G_L_Account_Number_Significant_Length__SAKAN}
+          alias:
+            - name: G_L_Account_Number_Significant_Length__SAKAN
+              value: G_L_Account_Number_Significant_Length__SAKAN
+        id: g_l_account_number_significant_length__sakan
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Group_Account_Number__BILKT
+        nullable: true
+        expression:
+          expressionStatement: ${Group_Account_Number__BILKT}
+          alias:
+            - name: Group_Account_Number__BILKT
+              value: Group_Account_Number__BILKT
+        id: group_account_number__bilkt
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Record_Created_On__ERDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Record_Created_On__ERDAT}
+          alias:
+            - name: Record_Created_On__ERDAT
+              value: Record_Created_On__ERDAT
+        id: record_created_on__erdat
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_Person_Responsible_for_Creating_the_Object__ERNAM}
+          alias:
+            - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+              value: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        id: name_of_person_responsible_for_creating_the_object__ernam
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: PL_statement_account_type__GVTYP
+        nullable: true
+        expression:
+          expressionStatement: ${PL_statement_account_type__GVTYP}
+          alias:
+            - name: PL_statement_account_type__GVTYP
+              value: PL_statement_account_type__GVTYP
+        id: pl_statement_account_type__gvtyp
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: G_L_Account_Group__KTOKS
+        nullable: true
+        expression:
+          expressionStatement: ${G_L_Account_Group__KTOKS}
+          alias:
+            - name: G_L_Account_Group__KTOKS
+              value: G_L_Account_Group__KTOKS
+        id: g_l_account_group__ktoks
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Number_of_the_Sample_Account__MUSTR
+        nullable: true
+        expression:
+          expressionStatement: ${Number_of_the_Sample_Account__MUSTR}
+          alias:
+            - name: Number_of_the_Sample_Account__MUSTR
+              value: Number_of_the_Sample_Account__MUSTR
+        id: number_of_the_sample_account__mustr
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Company_ID__VBUND
+        nullable: true
+        expression:
+          expressionStatement: ${Company_ID__VBUND}
+          alias:
+            - name: Company_ID__VBUND
+              value: Company_ID__VBUND
+        id: company_id__vbund
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Account_Marked_for_Deletion__XLOEV
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Account_Marked_for_Deletion__XLOEV}
+          alias:
+            - name: Indicator_Account_Marked_for_Deletion__XLOEV
+              value: Indicator_Account_Marked_for_Deletion__XLOEV
+        id: indicator_account_marked_for_deletion__xloev
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Account_Is_Blocked_for_Creation___XSPEA
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Account_Is_Blocked_for_Creation___XSPEA}
+          alias:
+            - name: Indicator_Account_Is_Blocked_for_Creation___XSPEA
+              value: Indicator_Account_Is_Blocked_for_Creation___XSPEA
+        id: indicator_account_is_blocked_for_creation___xspea
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Is_Account_Blocked_for_Posting__XSPEB}
+          alias:
+            - name: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+              value: Indicator_Is_Account_Blocked_for_Posting__XSPEB
+        id: indicator_is_account_blocked_for_posting__xspeb
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Account_Blocked_for_Planning___XSPEP
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Account_Blocked_for_Planning___XSPEP}
+          alias:
+            - name: Indicator_Account_Blocked_for_Planning___XSPEP
+              value: Indicator_Account_Blocked_for_Planning___XSPEP
+        id: indicator_account_blocked_for_planning___xspep
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Search_Term_for_Using_Matchcode__MCOD1
+        nullable: true
+        expression:
+          expressionStatement: ${Search_Term_for_Using_Matchcode__MCOD1}
+          alias:
+            - name: Search_Term_for_Using_Matchcode__MCOD1
+              value: Search_Term_for_Using_Matchcode__MCOD1
+        id: search_term_for_using_matchcode__mcod1
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Functional_Area__FUNC_AREA
+        nullable: true
+        expression:
+          expressionStatement: ${Functional_Area__FUNC_AREA}
+          alias:
+            - name: Functional_Area__FUNC_AREA
+              value: Functional_Area__FUNC_AREA
+        id: functional_area__func_area
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
+        nullable: true
+        expression:
+          expressionStatement: ${Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE}
+          alias:
+            - name: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
+              value: Type_of_a_General_Ledger_Account__GLACCOUNT_TYPE
+        id: type_of_a_general_ledger_account__glaccount_type
+      - datatype:
+          type: NUMERIC
+          precision: 15
+          originalTypeFull: NUMBER(15,0)
+        name: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
+        nullable: true
+        expression:
+          expressionStatement: ${UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS}
+          alias:
+            - name: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
+              value: UTC_Time_Stamp_in_Short_Form_YYYYMMDDhhmmss__LAST_CHANGED_TS
+        id: utc_time_stamp_in_short_form_yyyymmddhhmmss__last_changed_ts
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
+        nullable: true
+        expression:
+          expressionStatement: ${Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE}
+          alias:
+            - name: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
+              value: Subtype_of_a_GL_Account__GLACCOUNT_SUBTYPE
+        id: subtype_of_a_gl_account__glaccount_subtype
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Bank_Reconciliation_Account__MAIN_SAKNR
+        nullable: true
+        expression:
+          expressionStatement: ${Bank_Reconciliation_Account__MAIN_SAKNR}
+          alias:
+            - name: Bank_Reconciliation_Account__MAIN_SAKNR
+              value: Bank_Reconciliation_Account__MAIN_SAKNR
+        id: bank_reconciliation_account__main_saknr
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: G_L_Account_Long_Text__TXT50
+        nullable: true
+        expression:
+          expressionStatement: ${G_L_Account_Long_Text__TXT50}
+          alias:
+            - name: G_L_Account_Long_Text__TXT50
+              value: G_L_Account_Long_Text__TXT50
+        id: g_l_account_long_text__txt50
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

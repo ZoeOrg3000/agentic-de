@@ -1,0 +1,1104 @@
+properties:
+  id: depreciationswriteups-0770
+  name: DepreciationsWriteups
+  inputDatasets:
+    - datasetId: depreciationswriteups-2418
+      name: DepreciationsWriteups
+      taskId: facts-2473
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Main_Asset_Number__ANLN1
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Main_Asset_Number__ANLN1}
+          alias:
+            - name: Main_Asset_Number__ANLN1
+              value: Main_Asset_Number__ANLN1
+        id: main_asset_number__anln1
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Asset_Subnumber__ANLN2
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Asset_Subnumber__ANLN2}
+          alias:
+            - name: Asset_Subnumber__ANLN2
+              value: Asset_Subnumber__ANLN2
+        id: asset_subnumber__anln2
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year__GJAHR
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Fiscal_Year__GJAHR}
+          alias:
+            - name: Fiscal_Year__GJAHR
+              value: Fiscal_Year__GJAHR
+        id: fiscal_year__gjahr
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Reference_procedure__AWTYP
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Reference_procedure__AWTYP}
+          alias:
+            - name: Reference_procedure__AWTYP
+              value: Reference_procedure__AWTYP
+        id: reference_procedure__awtyp
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reference_document_number__AWREF
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Reference_document_number__AWREF}
+          alias:
+            - name: Reference_document_number__AWREF
+              value: Reference_document_number__AWREF
+        id: reference_document_number__awref
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reference_Organizational_Units__AWORG
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Reference_Organizational_Units__AWORG}
+          alias:
+            - name: Reference_Organizational_Units__AWORG
+              value: Reference_Organizational_Units__AWORG
+        id: reference_organizational_units__aworg
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_system_of_source_document__AWSYS
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Logical_system_of_source_document__AWSYS}
+          alias:
+            - name: Logical_system_of_source_document__AWSYS
+              value: Logical_system_of_source_document__AWSYS
+        id: logical_system_of_source_document__awsys
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Partial_Document_to_Be_Balanced_to_Zero__SUBTA}
+          alias:
+            - name: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
+              value: Partial_Document_to_Be_Balanced_to_Zero__SUBTA
+        id: partial_document_to_be_balanced_to_zero__subta
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Real_depreciation_area__AFABE
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Real_depreciation_area__AFABE}
+          alias:
+            - name: Real_depreciation_area__AFABE
+              value: Real_depreciation_area__AFABE
+        id: real_depreciation_area__afabe
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Subledger_Specific_Line_Item_Type__SLALITTYPE
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Subledger_Specific_Line_Item_Type__SLALITTYPE}
+          alias:
+            - name: Subledger_Specific_Line_Item_Type__SLALITTYPE
+              value: Subledger_Specific_Line_Item_Type__SLALITTYPE
+        id: subledger_specific_line_item_type__slalittype
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Debit_Credit_Indicator__DRCRK
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Debit_Credit_Indicator__DRCRK}
+          alias:
+            - name: Debit_Credit_Indicator__DRCRK
+              value: Debit_Credit_Indicator__DRCRK
+        id: debit_credit_indicator__drcrk
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Reference_Document_Line_Item__AWITEM
+        nullable: true
+        expression:
+          expressionStatement: ${Reference_Document_Line_Item__AWITEM}
+          alias:
+            - name: Reference_Document_Line_Item__AWITEM
+              value: Reference_Document_Line_Item__AWITEM
+        id: reference_document_line_item__awitem
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: HCM_Localization_Including_MOLGA_00__LDGRP
+        nullable: true
+        expression:
+          expressionStatement: ${HCM_Localization_Including_MOLGA_00__LDGRP}
+          alias:
+            - name: HCM_Localization_Including_MOLGA_00__LDGRP
+              value: HCM_Localization_Including_MOLGA_00__LDGRP
+        id: hcm_localization_including_molga_00__ldgrp
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Transaction_Type_for_General_Ledger__VORGN
+        nullable: true
+        expression:
+          expressionStatement: ${Transaction_Type_for_General_Ledger__VORGN}
+          alias:
+            - name: Transaction_Type_for_General_Ledger__VORGN
+              value: Transaction_Type_for_General_Ledger__VORGN
+        id: transaction_type_for_general_ledger__vorgn
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Posting_Date_in_the_Document__BUDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Posting_Date_in_the_Document__BUDAT}
+          alias:
+            - name: Posting_Date_in_the_Document__BUDAT
+              value: Posting_Date_in_the_Document__BUDAT
+        id: posting_date_in_the_document__budat
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Asset_Value_Date__BZDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Value_Date__BZDAT}
+          alias:
+            - name: Asset_Value_Date__BZDAT
+              value: Asset_Value_Date__BZDAT
+        id: asset_value_date__bzdat
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Posting_Period__POPER
+        nullable: true
+        expression:
+          expressionStatement: ${Posting_Period__POPER}
+          alias:
+            - name: Posting_Period__POPER
+              value: Posting_Period__POPER
+        id: posting_period__poper
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Asset_Transaction_Type__BWASL
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Transaction_Type__BWASL}
+          alias:
+            - name: Asset_Transaction_Type__BWASL
+              value: Asset_Transaction_Type__BWASL
+        id: asset_transaction_type__bwasl
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Transaction_Type_Category__MOVCAT
+        nullable: true
+        expression:
+          expressionStatement: ${Transaction_Type_Category__MOVCAT}
+          alias:
+            - name: Transaction_Type_Category__MOVCAT
+              value: Transaction_Type_Category__MOVCAT
+        id: transaction_type_category__movcat
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Company_Code_Currency__HSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Company_Code_Currency__HSL}
+          alias:
+            - name: Amount_in_Company_Code_Currency__HSL
+              value: Amount_in_Company_Code_Currency__HSL
+        id: amount_in_company_code_currency__hsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Global_Currency__KSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Global_Currency__KSL}
+          alias:
+            - name: Amount_in_Global_Currency__KSL
+              value: Amount_in_Global_Currency__KSL
+        id: amount_in_global_currency__ksl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_1__OSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_1__OSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_1__OSL
+              value: Amount_in_Freely_Defined_Currency_1__OSL
+        id: amount_in_freely_defined_currency_1__osl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_2__VSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_2__VSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_2__VSL
+              value: Amount_in_Freely_Defined_Currency_2__VSL
+        id: amount_in_freely_defined_currency_2__vsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_3__BSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_3__BSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_3__BSL
+              value: Amount_in_Freely_Defined_Currency_3__BSL
+        id: amount_in_freely_defined_currency_3__bsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_4__CSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_4__CSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_4__CSL
+              value: Amount_in_Freely_Defined_Currency_4__CSL
+        id: amount_in_freely_defined_currency_4__csl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_5__DSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_5__DSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_5__DSL
+              value: Amount_in_Freely_Defined_Currency_5__DSL
+        id: amount_in_freely_defined_currency_5__dsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_6__ESL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_6__ESL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_6__ESL
+              value: Amount_in_Freely_Defined_Currency_6__ESL
+        id: amount_in_freely_defined_currency_6__esl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_7__FSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_7__FSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_7__FSL
+              value: Amount_in_Freely_Defined_Currency_7__FSL
+        id: amount_in_freely_defined_currency_7__fsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Freely_Defined_Currency_8__GSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Freely_Defined_Currency_8__GSL}
+          alias:
+            - name: Amount_in_Freely_Defined_Currency_8__GSL
+              value: Amount_in_Freely_Defined_Currency_8__GSL
+        id: amount_in_freely_defined_currency_8__gsl
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Company_Code_Currency__RHCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Company_Code_Currency__RHCUR}
+          alias:
+            - name: Company_Code_Currency__RHCUR
+              value: Company_Code_Currency__RHCUR
+        id: company_code_currency__rhcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Global_Currency__RKCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Global_Currency__RKCUR}
+          alias:
+            - name: Global_Currency__RKCUR
+              value: Global_Currency__RKCUR
+        id: global_currency__rkcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_1__ROCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_1__ROCUR}
+          alias:
+            - name: Freely_Defined_Currency_1__ROCUR
+              value: Freely_Defined_Currency_1__ROCUR
+        id: freely_defined_currency_1__rocur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_2__RVCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_2__RVCUR}
+          alias:
+            - name: Freely_Defined_Currency_2__RVCUR
+              value: Freely_Defined_Currency_2__RVCUR
+        id: freely_defined_currency_2__rvcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_3__RBCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_3__RBCUR}
+          alias:
+            - name: Freely_Defined_Currency_3__RBCUR
+              value: Freely_Defined_Currency_3__RBCUR
+        id: freely_defined_currency_3__rbcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Store_third_currency__RCCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Store_third_currency__RCCUR}
+          alias:
+            - name: Store_third_currency__RCCUR
+              value: Store_third_currency__RCCUR
+        id: store_third_currency__rccur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_5__RDCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_5__RDCUR}
+          alias:
+            - name: Freely_Defined_Currency_5__RDCUR
+              value: Freely_Defined_Currency_5__RDCUR
+        id: freely_defined_currency_5__rdcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_6__RECUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_6__RECUR}
+          alias:
+            - name: Freely_Defined_Currency_6__RECUR
+              value: Freely_Defined_Currency_6__RECUR
+        id: freely_defined_currency_6__recur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_7__RFCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_7__RFCUR}
+          alias:
+            - name: Freely_Defined_Currency_7__RFCUR
+              value: Freely_Defined_Currency_7__RFCUR
+        id: freely_defined_currency_7__rfcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Freely_Defined_Currency_8__RGCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Freely_Defined_Currency_8__RGCUR}
+          alias:
+            - name: Freely_Defined_Currency_8__RGCUR
+              value: Freely_Defined_Currency_8__RGCUR
+        id: freely_defined_currency_8__rgcur
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC
+        nullable: true
+        expression:
+          expressionStatement: ${There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC}
+          alias:
+            - name: There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC
+              value: There_Is_an_FI_Document_for_the_Statistical_Entry__HAS_FI_DOC
+        id: there_is_an_fi_document_for_the_statistical_entry__has_fi_doc
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC
+        nullable: true
+        expression:
+          expressionStatement: ${Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC}
+          alias:
+            - name: Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC
+              value: Real_Depreciation_Area_in_FI_Document__AFABE_FI_DOC
+        id: real_depreciation_area_in_fi_document__afabe_fi_doc
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Item_is_Reversing_Another_Item__XREVERSING
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Item_is_Reversing_Another_Item__XREVERSING}
+          alias:
+            - name: Indicator_Item_is_Reversing_Another_Item__XREVERSING
+              value: Indicator_Item_is_Reversing_Another_Item__XREVERSING
+        id: indicator_item_is_reversing_another_item__xreversing
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Item_is_Reversed__XREVERSED
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Item_is_Reversed__XREVERSED}
+          alias:
+            - name: Indicator_Item_is_Reversed__XREVERSED
+              value: Indicator_Item_is_Reversed__XREVERSED
+        id: indicator_item_is_reversed__xreversed
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING}
+          alias:
+            - name: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
+              value: Indicator_Item_is_Settling_or_Transferring_Another_Item__XSETTLING
+        id: indicator_item_is_settling_or_transferring_another_item__xsettling
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED}
+          alias:
+            - name: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
+              value: Indicator_Line_Item_is_Settled_or_Transferred__XSETTLED
+        id: indicator_line_item_is_settled_or_transferred__xsettled
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Preceding_Document_Reference_Transaction__PREC_AWTYP
+        nullable: true
+        expression:
+          expressionStatement: ${Preceding_Document_Reference_Transaction__PREC_AWTYP}
+          alias:
+            - name: Preceding_Document_Reference_Transaction__PREC_AWTYP
+              value: Preceding_Document_Reference_Transaction__PREC_AWTYP
+        id: preceding_document_reference_transaction__prec_awtyp
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
+        nullable: true
+        expression:
+          expressionStatement: ${Preceding_Document_Reference_Organizational_Units__PREC_AWORG}
+          alias:
+            - name: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
+              value: Preceding_Document_Reference_Organizational_Units__PREC_AWORG
+        id: preceding_document_reference_organizational_units__prec_aworg
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Preceding_Document_Reference_Document_Number__PREC_AWREF
+        nullable: true
+        expression:
+          expressionStatement: ${Preceding_Document_Reference_Document_Number__PREC_AWREF}
+          alias:
+            - name: Preceding_Document_Reference_Document_Number__PREC_AWREF
+              value: Preceding_Document_Reference_Document_Number__PREC_AWREF
+        id: preceding_document_reference_document_number__prec_awref
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
+        nullable: true
+        expression:
+          expressionStatement: ${Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA}
+          alias:
+            - name: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
+              value: Preceding_Partial_Document_to_be_balanced_to_zero__PREC_SUBTA
+        id: preceding_partial_document_to_be_balanced_to_zero__prec_subta
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
+        nullable: true
+        expression:
+          expressionStatement: ${Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV}
+          alias:
+            - name: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
+              value: Reversal_Reference_Transaction_of_Document_to_Be_Reversed__AWTYP_REV
+        id: reversal_reference_transaction_of_document_to_be_reversed__awtyp_rev
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        nullable: true
+        expression:
+          expressionStatement: ${Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV}
+          alias:
+            - name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+              value: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        id: reversal_reference_document_no_of_document_to_be_reversed__awref_rev
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        nullable: true
+        expression:
+          expressionStatement: ${Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV}
+          alias:
+            - name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+              value: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        id: reversal_reference_organizations_of_document_to_be_reversed__aworg_rev
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
+        nullable: true
+        expression:
+          expressionStatement: ${Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV}
+          alias:
+            - name: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
+              value: Reversal_Partial_Document_to_be_balanced_to_zero__SUBTA_REV
+        id: reversal_partial_document_to_be_balanced_to_zero__subta_rev
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Asset_Class__ANLKL
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Class__ANLKL}
+          alias:
+            - name: Asset_Class__ANLKL
+              value: Asset_Class__ANLKL
+        id: asset_class__anlkl
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Account_Determination__KTOGR
+        nullable: true
+        expression:
+          expressionStatement: ${Account_Determination__KTOGR}
+          alias:
+            - name: Account_Determination__KTOGR
+              value: Account_Determination__KTOGR
+        id: account_determination__ktogr
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Main_Number_Partner_Asset_Transfer__PANL1
+        nullable: true
+        expression:
+          expressionStatement: ${Main_Number_Partner_Asset_Transfer__PANL1}
+          alias:
+            - name: Main_Number_Partner_Asset_Transfer__PANL1
+              value: Main_Number_Partner_Asset_Transfer__PANL1
+        id: main_number_partner_asset_transfer__panl1
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Partner_Asset_Subnumber_Transfer__PANL2
+        nullable: true
+        expression:
+          expressionStatement: ${Partner_Asset_Subnumber_Transfer__PANL2}
+          alias:
+            - name: Partner_Asset_Subnumber_Transfer__PANL2
+              value: Partner_Asset_Subnumber_Transfer__PANL2
+        id: partner_asset_subnumber_transfer__panl2
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Group_Asset__ANLGR
+        nullable: true
+        expression:
+          expressionStatement: ${Group_Asset__ANLGR}
+          alias:
+            - name: Group_Asset__ANLGR
+              value: Group_Asset__ANLGR
+        id: group_asset__anlgr
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Subnumber_of_Group_Asset__ANLGR2
+        nullable: true
+        expression:
+          expressionStatement: ${Subnumber_of_Group_Asset__ANLGR2}
+          alias:
+            - name: Subnumber_of_Group_Asset__ANLGR2
+              value: Subnumber_of_Group_Asset__ANLGR2
+        id: subnumber_of_group_asset__anlgr2
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
+        nullable: true
+        expression:
+          expressionStatement: ${Source_of_a_migrated_journal_entry_item__MIG_SOURCE}
+          alias:
+            - name: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
+              value: Source_of_a_migrated_journal_entry_item__MIG_SOURCE
+        id: source_of_a_migrated_journal_entry_item__mig_source
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Rules_for_Issuing_an_Invoice__RECID
+        nullable: true
+        expression:
+          expressionStatement: ${Rules_for_Issuing_an_Invoice__RECID}
+          alias:
+            - name: Rules_for_Issuing_an_Invoice__RECID
+              value: Rules_for_Issuing_an_Invoice__RECID
+        id: rules_for_issuing_an_invoice__recid
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Document_Date_in_Document__BLDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Document_Date_in_Document__BLDAT}
+          alias:
+            - name: Document_Date_in_Document__BLDAT
+              value: Document_Date_in_Document__BLDAT
+        id: document_date_in_document__bldat
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        nullable: true
+        expression:
+          expressionStatement: ${Day_On_Which_Accounting_Document_Was_Entered__CPUDT}
+          alias:
+            - name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+              value: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        id: day_on_which_accounting_document_was_entered__cpudt
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Time_of_Entry__CPUTM
+        nullable: true
+        expression:
+          expressionStatement: ${Time_of_Entry__CPUTM}
+          alias:
+            - name: Time_of_Entry__CPUTM
+              value: Time_of_Entry__CPUTM
+        id: time_of_entry__cputm
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Name__USNAM
+        nullable: true
+        expression:
+          expressionStatement: ${User_Name__USNAM}
+          alias:
+            - name: User_Name__USNAM
+              value: User_Name__USNAM
+        id: user_name__usnam
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Transaction_Code__TCODE
+        nullable: true
+        expression:
+          expressionStatement: ${Transaction_Code__TCODE}
+          alias:
+            - name: Transaction_Code__TCODE
+              value: Transaction_Code__TCODE
+        id: transaction_code__tcode
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Item_Text__SGTXT
+        nullable: true
+        expression:
+          expressionStatement: ${Item_Text__SGTXT}
+          alias:
+            - name: Item_Text__SGTXT
+              value: Item_Text__SGTXT
+        id: item_text__sgtxt
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Reference_Document_Number__XBLNR
+        nullable: true
+        expression:
+          expressionStatement: ${Reference_Document_Number__XBLNR}
+          alias:
+            - name: Reference_Document_Number__XBLNR
+              value: Reference_Document_Number__XBLNR
+        id: reference_document_number__xblnr
+      - datatype:
+          type: WSTRING
+          length: 18
+          originalTypeFull: NVARCHAR(18)
+        name: Assignment_number__ZUONR
+        nullable: true
+        expression:
+          expressionStatement: ${Assignment_number__ZUONR}
+          alias:
+            - name: Assignment_number__ZUONR
+              value: Assignment_number__ZUONR
+        id: assignment_number__zuonr
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Object_type__OBART
+        nullable: true
+        expression:
+          expressionStatement: ${Object_type__OBART}
+          alias:
+            - name: Object_type__OBART
+              value: Object_type__OBART
+        id: object_type__obart
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Cost_Estimate_Number__OBJID
+        nullable: true
+        expression:
+          expressionStatement: ${Cost_Estimate_Number__OBJID}
+          alias:
+            - name: Cost_Estimate_Number__OBJID
+              value: Cost_Estimate_Number__OBJID
+        id: cost_estimate_number__objid
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN}
+          alias:
+            - name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+              value: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        id: transfer_variant_for_intercompany_asset_transfers__trava_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN}
+          alias:
+            - name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+              value: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        id: indicator_document_was_entered_ldgrp_specific__ldgrpspec_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Posting_with_Area_Limitation__AFABESPEC_PN}
+          alias:
+            - name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+              value: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        id: indicator_posting_with_area_limitation__afabespec_pn
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Original_Value_Date_of_Transaction__UBZDT_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Original_Value_Date_of_Transaction__UBZDT_PN}
+          alias:
+            - name: Original_Value_Date_of_Transaction__UBZDT_PN
+              value: Original_Value_Date_of_Transaction__UBZDT_PN
+        id: original_value_date_of_transaction__ubzdt_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Post_Complete_Retirement__XVABG_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Post_Complete_Retirement__XVABG_PN}
+          alias:
+            - name: Indicator_Post_Complete_Retirement__XVABG_PN
+              value: Indicator_Post_Complete_Retirement__XVABG_PN
+        id: indicator_post_complete_retirement__xvabg_pn
+      - datatype:
+          type: NUMERIC
+          precision: 5
+          scale: 2
+          originalTypeFull: NUMBER(5,2)
+        name: Asset_Retirement_Percentage_Rate__PROZS_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Retirement_Percentage_Rate__PROZS_PN}
+          alias:
+            - name: Asset_Retirement_Percentage_Rate__PROZS_PN
+              value: Asset_Retirement_Percentage_Rate__PROZS_PN
+        id: asset_retirement_percentage_rate__prozs_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN}
+          alias:
+            - name: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
+              value: Indicator_Proportional_Values_Entered_Manually__XMANPROPVAL_PN
+        id: indicator_proportional_values_entered_manually__xmanpropval_pn
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Silent_Data_Migration_Status__SDM_STATUS
+        nullable: true
+        expression:
+          expressionStatement: ${Silent_Data_Migration_Status__SDM_STATUS}
+          alias:
+            - name: Silent_Data_Migration_Status__SDM_STATUS
+              value: Silent_Data_Migration_Status__SDM_STATUS
+        id: silent_data_migration_status__sdm_status
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN}
+          alias:
+            - name: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
+              value: Prima_Nota_Information_for_ASSET_SUBNO__ANLN2_PN
+        id: prima_nota_information_for_asset_subno__anln2_pn
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Asset_Transaction_Type__BWASL_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Asset_Transaction_Type__BWASL_PN}
+          alias:
+            - name: Asset_Transaction_Type__BWASL_PN
+              value: Asset_Transaction_Type__BWASL_PN
+        id: asset_transaction_type__bwasl_pn
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Prima_Nota_Information_for_BZDAT__BZDAT_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Prima_Nota_Information_for_BZDAT__BZDAT_PN}
+          alias:
+            - name: Prima_Nota_Information_for_BZDAT__BZDAT_PN
+              value: Prima_Nota_Information_for_BZDAT__BZDAT_PN
+        id: prima_nota_information_for_bzdat__bzdat_pn
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_Posted__ANBTR_PN
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_Posted__ANBTR_PN}
+          alias:
+            - name: Amount_Posted__ANBTR_PN
+              value: Amount_Posted__ANBTR_PN
+        id: amount_posted__anbtr_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC
+        nullable: true
+        expression:
+          expressionStatement: ${SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC}
+          alias:
+            - name: SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC
+              value: SDM_Currency_Conversion_Source__SDM_CURR_CONV_SRC
+        id: sdm_currency_conversion_source__sdm_curr_conv_src
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST
+        nullable: true
+        expression:
+          expressionStatement: ${SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST}
+          alias:
+            - name: SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST
+              value: SDM_Currency_Adjustment_performed__SDM_CURR_ADJUST
+        id: sdm_currency_adjustment_performed__sdm_curr_adjust
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET
+        nullable: true
+        expression:
+          expressionStatement: ${SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET}
+          alias:
+            - name: SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET
+              value: SDM_Indicator_XVABG_PN_Was_Set__SDM_XVABG_SET
+        id: sdm_indicator_xvabg_pn_was_set__sdm_xvabg_set
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__BUKRS
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Company_Code__BUKRS}
+          alias:
+            - name: Company_Code__BUKRS
+              value: Company_Code__BUKRS
+        id: company_code__bukrs
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: TransactionType
+        nullable: true
+        expression:
+          expressionStatement: ${TransactionType}
+          alias:
+            - name: TransactionType
+              value: TransactionType
+        id: transactiontype
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Business_Area__GSBER
+        nullable: true
+        expression:
+          expressionStatement: ${Business_Area__GSBER}
+          alias:
+            - name: Business_Area__GSBER
+              value: Business_Area__GSBER
+        id: business_area__gsber
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        nullable: true
+        expression:
+          expressionStatement: ${Controlling_Area__KOKRS}
+          alias:
+            - name: Controlling_Area__KOKRS
+              value: Controlling_Area__KOKRS
+        id: controlling_area__kokrs
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

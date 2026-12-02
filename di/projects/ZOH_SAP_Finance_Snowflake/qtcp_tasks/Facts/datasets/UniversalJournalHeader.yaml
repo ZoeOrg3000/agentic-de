@@ -1,13 +1,1789 @@
 properties:
-  name: UniversalJournalHeader
   id: universaljournalheader-4773
+  name: UniversalJournalHeader
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: accounting_document_header__bkpf-riyw
+    - datasetId: accounting_document_header__bkpf-riyw
       name: Accounting_Document_Header__BKPF
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
-    columns: []
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 3
+        name: Client__MANDT
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Client__MANDT}
+          alias:
+            - name: Client__MANDT
+              value: Client__MANDT
+        id: mandt
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Company_Code__BUKRS
+        primaryKeyOrdinal: 2
+        expression:
+          expressionStatement: ${Company_Code__BUKRS}
+          alias:
+            - name: Company_Code__BUKRS
+              value: Company_Code__BUKRS
+        id: bukrs
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Document_Number_of_an_Accounting_Document__BELNR
+        primaryKeyOrdinal: 3
+        expression:
+          expressionStatement: ${Document_Number_of_an_Accounting_Document__BELNR}
+          alias:
+            - name: Document_Number_of_an_Accounting_Document__BELNR
+              value: Document_Number_of_an_Accounting_Document__BELNR
+        id: belnr
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Fiscal_Year__GJAHR
+        primaryKeyOrdinal: 4
+        expression:
+          expressionStatement: ${Fiscal_Year__GJAHR}
+          alias:
+            - name: Fiscal_Year__GJAHR
+              value: Fiscal_Year__GJAHR
+        id: gjahr
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Document_Type__BLART
+        expression:
+          expressionStatement: ${Document_Type__BLART}
+          alias:
+            - name: Document_Type__BLART
+              value: Document_Type__BLART
+        id: blart
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Document_Date_in_Document__BLDAT
+        expression:
+          expressionStatement: ${Document_Date_in_Document__BLDAT}
+          alias:
+            - name: Document_Date_in_Document__BLDAT
+              value: Document_Date_in_Document__BLDAT
+        id: bldat
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Posting_Date_in_the_Document__BUDAT
+        expression:
+          expressionStatement: ${Posting_Date_in_the_Document__BUDAT}
+          alias:
+            - name: Posting_Date_in_the_Document__BUDAT
+              value: Posting_Date_in_the_Document__BUDAT
+        id: budat
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Fiscal_period__MONAT
+        expression:
+          expressionStatement: ${Fiscal_period__MONAT}
+          alias:
+            - name: Fiscal_period__MONAT
+              value: Fiscal_period__MONAT
+        id: monat
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        expression:
+          expressionStatement: ${Day_On_Which_Accounting_Document_Was_Entered__CPUDT}
+          alias:
+            - name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+              value: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        id: cpudt
+      - datatype:
+          type: WSTRING
+          length: 6
+        name: Time_of_Entry__CPUTM
+        expression:
+          expressionStatement: ${Time_of_Entry__CPUTM}
+          alias:
+            - name: Time_of_Entry__CPUTM
+              value: Time_of_Entry__CPUTM
+        id: cputm
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Last_Changed_On__AEDAT
+        expression:
+          expressionStatement: ${Last_Changed_On__AEDAT}
+          alias:
+            - name: Last_Changed_On__AEDAT
+              value: Last_Changed_On__AEDAT
+        id: aedat
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Date_of_the_Last_Document_Update__UPDDT
+        expression:
+          expressionStatement: ${Date_of_the_Last_Document_Update__UPDDT}
+          alias:
+            - name: Date_of_the_Last_Document_Update__UPDDT
+              value: Date_of_the_Last_Document_Update__UPDDT
+        id: upddt
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Translation_Date__WWERT
+        expression:
+          expressionStatement: ${Translation_Date__WWERT}
+          alias:
+            - name: Translation_Date__WWERT
+              value: Translation_Date__WWERT
+        id: wwert
+      - datatype:
+          type: WSTRING
+          length: 12
+        name: User_Name__USNAM
+        expression:
+          expressionStatement: ${User_Name__USNAM}
+          alias:
+            - name: User_Name__USNAM
+              value: User_Name__USNAM
+        id: usnam
+      - datatype:
+          type: WSTRING
+          length: 20
+        name: Transaction_Code__TCODE
+        expression:
+          expressionStatement: ${Transaction_Code__TCODE}
+          alias:
+            - name: Transaction_Code__TCODE
+              value: Transaction_Code__TCODE
+        id: tcode
+      - datatype:
+          type: WSTRING
+          length: 16
+        name: Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+        expression:
+          expressionStatement: ${Number_of_Cross_Company_Code_Posting_Transaction__BVORG}
+          alias:
+            - name: Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+              value: Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+        id: bvorg
+      - datatype:
+          type: WSTRING
+          length: 16
+        name: Reference_Document_Number__XBLNR
+        expression:
+          expressionStatement: ${Reference_Document_Number__XBLNR}
+          alias:
+            - name: Reference_Document_Number__XBLNR
+              value: Reference_Document_Number__XBLNR
+        id: xblnr
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Recurring_Entry_Document_Number__DBBLG
+        expression:
+          expressionStatement: ${Recurring_Entry_Document_Number__DBBLG}
+          alias:
+            - name: Recurring_Entry_Document_Number__DBBLG
+              value: Recurring_Entry_Document_Number__DBBLG
+        id: dbblg
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+        expression:
+          expressionStatement: ${Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR}
+          alias:
+            - name: Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+              value: Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+        id: dbblg_gjahr
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+        expression:
+          expressionStatement: ${Recurring_Entry_Document_Company_Code__DBBLG_BUKRS}
+          alias:
+            - name: Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+              value: Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+        id: dbblg_bukrs
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Reverse_Document_Number__STBLG
+        expression:
+          expressionStatement: ${Reverse_Document_Number__STBLG}
+          alias:
+            - name: Reverse_Document_Number__STBLG
+              value: Reverse_Document_Number__STBLG
+        id: stblg
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Fiscal_Year_of_Reversal_Document__STJAH
+        expression:
+          expressionStatement: ${Fiscal_Year_of_Reversal_Document__STJAH}
+          alias:
+            - name: Fiscal_Year_of_Reversal_Document__STJAH
+              value: Fiscal_Year_of_Reversal_Document__STJAH
+        id: stjah
+      - datatype:
+          type: WSTRING
+          length: 25
+        name: Document_Header_Text__BKTXT
+        expression:
+          expressionStatement: ${Document_Header_Text__BKTXT}
+          alias:
+            - name: Document_Header_Text__BKTXT
+              value: Document_Header_Text__BKTXT
+        id: bktxt
+      - datatype:
+          type: WSTRING
+          length: 5
+        name: Currency_Key__WAERS
+        expression:
+          expressionStatement: ${Currency_Key__WAERS}
+          alias:
+            - name: Currency_Key__WAERS
+              value: Currency_Key__WAERS
+        id: waers
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+        name: Exchange_rate__KURSF
+        expression:
+          expressionStatement: ${Exchange_rate__KURSF}
+          alias:
+            - name: Exchange_rate__KURSF
+              value: Exchange_rate__KURSF
+        id: kursf
+      - datatype:
+          type: WSTRING
+          length: 5
+        name: Currency_Key_for_the_Group_Currency__KZWRS
+        expression:
+          expressionStatement: ${Currency_Key_for_the_Group_Currency__KZWRS}
+          alias:
+            - name: Currency_Key_for_the_Group_Currency__KZWRS
+              value: Currency_Key_for_the_Group_Currency__KZWRS
+        id: kzwrs
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+        name: Group_Currency_Exchange_Rate__KZKRS
+        expression:
+          expressionStatement: ${Group_Currency_Exchange_Rate__KZKRS}
+          alias:
+            - name: Group_Currency_Exchange_Rate__KZKRS
+              value: Group_Currency_Exchange_Rate__KZKRS
+        id: kzkrs
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Document_Status__BSTAT
+        expression:
+          expressionStatement: ${Document_Status__BSTAT}
+          alias:
+            - name: Document_Status__BSTAT
+              value: Document_Status__BSTAT
+        id: bstat
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Document_posted_net___XNETB
+        expression:
+          expressionStatement: ${Indicator_Document_posted_net___XNETB}
+          alias:
+            - name: Indicator_Document_posted_net___XNETB
+              value: Indicator_Document_posted_net___XNETB
+        id: xnetb
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 2
+        name: Unplanned_delivery_costs__FRATH
+        expression:
+          expressionStatement: ${Unplanned_delivery_costs__FRATH}
+          alias:
+            - name: Unplanned_delivery_costs__FRATH
+              value: Unplanned_delivery_costs__FRATH
+        id: frath
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+        expression:
+          expressionStatement: ${Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB}
+          alias:
+            - name: Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+              value: Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+        id: xrueb
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Business_Transaction__GLVOR
+        expression:
+          expressionStatement: ${Business_Transaction__GLVOR}
+          alias:
+            - name: Business_Transaction__GLVOR
+              value: Business_Transaction__GLVOR
+        id: glvor
+      - datatype:
+          type: WSTRING
+          length: 12
+        name: Group_Name__GRPID
+        expression:
+          expressionStatement: ${Group_Name__GRPID}
+          alias:
+            - name: Group_Name__GRPID
+              value: Group_Name__GRPID
+        id: grpid
+      - datatype:
+          type: WSTRING
+          length: 40
+        name: Document_Name_in_the_Archive_System__DOKID
+        expression:
+          expressionStatement: ${Document_Name_in_the_Archive_System__DOKID}
+          alias:
+            - name: Document_Name_in_the_Archive_System__DOKID
+              value: Document_Name_in_the_Archive_System__DOKID
+        id: dokid
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Identification_of_an_arc_in_a_DRP_network__ARCID
+        expression:
+          expressionStatement: ${Identification_of_an_arc_in_a_DRP_network__ARCID}
+          alias:
+            - name: Identification_of_an_arc_in_a_DRP_network__ARCID
+              value: Identification_of_an_arc_in_a_DRP_network__ARCID
+        id: arcid
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Internal_Document_Type_for_Document_Control__IBLAR
+        expression:
+          expressionStatement: ${Internal_Document_Type_for_Document_Control__IBLAR}
+          alias:
+            - name: Internal_Document_Type_for_Document_Control__IBLAR
+              value: Internal_Document_Type_for_Document_Control__IBLAR
+        id: iblar
+      - datatype:
+          type: WSTRING
+          length: 5
+        name: Reference_procedure__AWTYP
+        expression:
+          expressionStatement: ${Reference_procedure__AWTYP}
+          alias:
+            - name: Reference_procedure__AWTYP
+              value: Reference_procedure__AWTYP
+        id: awtyp
+      - datatype:
+          type: WSTRING
+          length: 20
+        name: Reference_Key__AWKEY
+        expression:
+          expressionStatement: ${Reference_Key__AWKEY}
+          alias:
+            - name: Reference_Key__AWKEY
+              value: Reference_Key__AWKEY
+        id: awkey
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Financial_Management_Area__FIKRS
+        expression:
+          expressionStatement: ${Financial_Management_Area__FIKRS}
+          alias:
+            - name: Financial_Management_Area__FIKRS
+              value: Financial_Management_Area__FIKRS
+        id: fikrs
+      - datatype:
+          type: WSTRING
+          length: 5
+        name: Local_Currency__HWAER
+        expression:
+          expressionStatement: ${Local_Currency__HWAER}
+          alias:
+            - name: Local_Currency__HWAER
+              value: Local_Currency__HWAER
+        id: hwaer
+      - datatype:
+          type: WSTRING
+          length: 5
+        name: Currency_Key_of_Second_Local_Currency__HWAE2
+        expression:
+          expressionStatement: ${Currency_Key_of_Second_Local_Currency__HWAE2}
+          alias:
+            - name: Currency_Key_of_Second_Local_Currency__HWAE2
+              value: Currency_Key_of_Second_Local_Currency__HWAE2
+        id: hwae2
+      - datatype:
+          type: WSTRING
+          length: 5
+        name: Currency_Key_of_Third_Local_Currency__HWAE3
+        expression:
+          expressionStatement: ${Currency_Key_of_Third_Local_Currency__HWAE3}
+          alias:
+            - name: Currency_Key_of_Third_Local_Currency__HWAE3
+              value: Currency_Key_of_Third_Local_Currency__HWAE3
+        id: hwae3
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+        name: Exchange_Rate_for_the_Second_Local_Currency__KURS2
+        expression:
+          expressionStatement: ${Exchange_Rate_for_the_Second_Local_Currency__KURS2}
+          alias:
+            - name: Exchange_Rate_for_the_Second_Local_Currency__KURS2
+              value: Exchange_Rate_for_the_Second_Local_Currency__KURS2
+        id: kurs2
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+        name: Exchange_Rate_for_the_Third_Local_Currency__KURS3
+        expression:
+          expressionStatement: ${Exchange_Rate_for_the_Third_Local_Currency__KURS3}
+          alias:
+            - name: Exchange_Rate_for_the_Third_Local_Currency__KURS3
+              value: Exchange_Rate_for_the_Third_Local_Currency__KURS3
+        id: kurs3
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Source_Currency_for_Currency_Translation__BASW2
+        expression:
+          expressionStatement: ${Source_Currency_for_Currency_Translation__BASW2}
+          alias:
+            - name: Source_Currency_for_Currency_Translation__BASW2
+              value: Source_Currency_for_Currency_Translation__BASW2
+        id: basw2
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Source_Currency_for_Currency_Translation__BASW3
+        expression:
+          expressionStatement: ${Source_Currency_for_Currency_Translation__BASW3}
+          alias:
+            - name: Source_Currency_for_Currency_Translation__BASW3
+              value: Source_Currency_for_Currency_Translation__BASW3
+        id: basw3
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Translation_Date_Type_for_Second_Local_Currency__UMRD2
+        expression:
+          expressionStatement: ${Translation_Date_Type_for_Second_Local_Currency__UMRD2}
+          alias:
+            - name: Translation_Date_Type_for_Second_Local_Currency__UMRD2
+              value: Translation_Date_Type_for_Second_Local_Currency__UMRD2
+        id: umrd2
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Translation_Date_Type_for_Third_Local_Currency__UMRD3
+        expression:
+          expressionStatement: ${Translation_Date_Type_for_Third_Local_Currency__UMRD3}
+          alias:
+            - name: Translation_Date_Type_for_Third_Local_Currency__UMRD3
+              value: Translation_Date_Type_for_Third_Local_Currency__UMRD3
+        id: umrd3
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+        expression:
+          expressionStatement: ${Indicator_Document_Is_Flagged_for_Reversal__XSTOV}
+          alias:
+            - name: Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+              value: Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+        id: xstov
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Planned_Date_for_the_Reverse_Posting__STODT
+        expression:
+          expressionStatement: ${Planned_Date_for_the_Reverse_Posting__STODT}
+          alias:
+            - name: Planned_Date_for_the_Reverse_Posting__STODT
+              value: Planned_Date_for_the_Reverse_Posting__STODT
+        id: stodt
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Calculate_Tax_Automatically__XMWST
+        expression:
+          expressionStatement: ${Calculate_Tax_Automatically__XMWST}
+          alias:
+            - name: Calculate_Tax_Automatically__XMWST
+              value: Calculate_Tax_Automatically__XMWST
+        id: xmwst
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Currency_Type_of_Second_Local_Currency__CURT2
+        expression:
+          expressionStatement: ${Currency_Type_of_Second_Local_Currency__CURT2}
+          alias:
+            - name: Currency_Type_of_Second_Local_Currency__CURT2
+              value: Currency_Type_of_Second_Local_Currency__CURT2
+        id: curt2
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Currency_Type_of_Third_Local_Currency__CURT3
+        expression:
+          expressionStatement: ${Currency_Type_of_Third_Local_Currency__CURT3}
+          alias:
+            - name: Currency_Type_of_Third_Local_Currency__CURT3
+              value: Currency_Type_of_Third_Local_Currency__CURT3
+        id: curt3
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Exchange_Rate_Type__KUTY2
+        expression:
+          expressionStatement: ${Exchange_Rate_Type__KUTY2}
+          alias:
+            - name: Exchange_Rate_Type__KUTY2
+              value: Exchange_Rate_Type__KUTY2
+        id: kuty2
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Exchange_Rate_Type__KUTY3
+        expression:
+          expressionStatement: ${Exchange_Rate_Type__KUTY3}
+          alias:
+            - name: Exchange_Rate_Type__KUTY3
+              value: Exchange_Rate_Type__KUTY3
+        id: kuty3
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+        expression:
+          expressionStatement: ${G_L_Account_Amounts_Entered_Exclude_Tax__XSNET}
+          alias:
+            - name: G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+              value: G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+        id: xsnet
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Source_Company_Code__AUSBK
+        expression:
+          expressionStatement: ${Source_Company_Code__AUSBK}
+          alias:
+            - name: Source_Company_Code__AUSBK
+              value: Source_Company_Code__AUSBK
+        id: ausbk
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+        expression:
+          expressionStatement: ${TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR}
+          alias:
+            - name: TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+              value: TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+        id: xusvr
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+        expression:
+          expressionStatement: ${DUEVO_Decision_Field_for_Annual_Notification__DUEFL}
+          alias:
+            - name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+              value: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+        id: duefl
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Logical_system_of_source_document__AWSYS
+        expression:
+          expressionStatement: ${Logical_system_of_source_document__AWSYS}
+          alias:
+            - name: Logical_system_of_source_document__AWSYS
+              value: Logical_system_of_source_document__AWSYS
+        id: awsys
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+        name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        expression:
+          expressionStatement: ${Foreign_Currency_Translation_for_Tax_Items__TXKRS}
+          alias:
+            - name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+              value: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        id: txkrs
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+        name: Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+        expression:
+          expressionStatement: ${Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS}
+          alias:
+            - name: Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+              value: Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+        id: ctxkrs
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Lot_Number_for_Documents__LOTKZ
+        expression:
+          expressionStatement: ${Lot_Number_for_Documents__LOTKZ}
+          alias:
+            - name: Lot_Number_for_Documents__LOTKZ
+              value: Lot_Number_for_Documents__LOTKZ
+        id: lotkz
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+        expression:
+          expressionStatement: ${Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF}
+          alias:
+            - name: Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+              value: Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+        id: xwvof
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Reason_for_Reversal_or_Inverse_Posting__STGRD
+        expression:
+          expressionStatement: ${Reason_for_Reversal_or_Inverse_Posting__STGRD}
+          alias:
+            - name: Reason_for_Reversal_or_Inverse_Posting__STGRD
+              value: Reason_for_Reversal_or_Inverse_Posting__STGRD
+        id: stgrd
+      - datatype:
+          type: WSTRING
+          length: 12
+        name: Name_of_User_Who_Parked_This_Document__PPNAM
+        expression:
+          expressionStatement: ${Name_of_User_Who_Parked_This_Document__PPNAM}
+          alias:
+            - name: Name_of_User_Who_Parked_This_Document__PPNAM
+              value: Name_of_User_Who_Parked_This_Document__PPNAM
+        id: ppnam
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+        expression:
+          expressionStatement: ${PP_Planning_calendar_start_date_for_period_calculation__PPDAT}
+          alias:
+            - name: PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+              value: PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+        id: ppdat
+      - datatype:
+          type: WSTRING
+          length: 6
+        name: Time_of_Parking__PPTME
+        expression:
+          expressionStatement: ${Time_of_Parking__PPTME}
+          alias:
+            - name: Time_of_Parking__PPTME
+              value: Time_of_Parking__PPTME
+        id: pptme
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Bank_Branch__BRNCH
+        expression:
+          expressionStatement: ${Bank_Branch__BRNCH}
+          alias:
+            - name: Bank_Branch__BRNCH
+              value: Bank_Branch__BRNCH
+        id: brnch
+      - datatype:
+          type: WSTRING
+          length: 3
+        name: Number_of_pages_of_invoice__NUMPG
+        expression:
+          expressionStatement: ${Number_of_pages_of_invoice__NUMPG}
+          alias:
+            - name: Number_of_pages_of_invoice__NUMPG
+              value: Number_of_pages_of_invoice__NUMPG
+        id: numpg
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_entry_represents_a_discount_document__ADISC
+        expression:
+          expressionStatement: ${Indicator_entry_represents_a_discount_document__ADISC}
+          alias:
+            - name: Indicator_entry_represents_a_discount_document__ADISC
+              value: Indicator_entry_represents_a_discount_document__ADISC
+        id: adisc
+      - datatype:
+          type: WSTRING
+          length: 20
+        name: Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+        expression:
+          expressionStatement: ${Reference_Key_1_Internal_for_Document_Header__XREF1_HD}
+          alias:
+            - name: Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+              value: Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+        id: xref1_hd
+      - datatype:
+          type: WSTRING
+          length: 20
+        name: Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+        expression:
+          expressionStatement: ${Reference_Key_2_Internal_for_Document_Header__XREF2_HD}
+          alias:
+            - name: Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+              value: Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+        id: xref2_hd
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+        expression:
+          expressionStatement: ${Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL}
+          alias:
+            - name: Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+              value: Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+        id: xreversal
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Invoice_Receipt_Date__REINDAT
+        expression:
+          expressionStatement: ${Invoice_Receipt_Date__REINDAT}
+          alias:
+            - name: Invoice_Receipt_Date__REINDAT
+              value: Invoice_Receipt_Date__REINDAT
+        id: reindat
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Ledger__RLDNR
+        expression:
+          expressionStatement: ${Ledger__RLDNR}
+          alias:
+            - name: Ledger__RLDNR
+              value: Ledger__RLDNR
+        id: rldnr
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: HCM_Localization_Including_MOLGA_00__LDGRP
+        expression:
+          expressionStatement: ${HCM_Localization_Including_MOLGA_00__LDGRP}
+          alias:
+            - name: HCM_Localization_Including_MOLGA_00__LDGRP
+              value: HCM_Localization_Including_MOLGA_00__LDGRP
+        id: ldgrp
+      - datatype:
+          type: WSTRING
+          length: 13
+        name: Real_Estate_Management_Mandate__PROPMANO
+        expression:
+          expressionStatement: ${Real_Estate_Management_Mandate__PROPMANO}
+          alias:
+            - name: Real_Estate_Management_Mandate__PROPMANO
+              value: Real_Estate_Management_Mandate__PROPMANO
+        id: propmano
+      - datatype:
+          type: WSTRING
+          length: 26
+        name: Alternative_Reference_Number__XBLNR_ALT
+        expression:
+          expressionStatement: ${Alternative_Reference_Number__XBLNR_ALT}
+          alias:
+            - name: Alternative_Reference_Number__XBLNR_ALT
+              value: Alternative_Reference_Number__XBLNR_ALT
+        id: xblnr_alt
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Tax_Reporting_Date__VATDATE
+        expression:
+          expressionStatement: ${Tax_Reporting_Date__VATDATE}
+          alias:
+            - name: Tax_Reporting_Date__VATDATE
+              value: Tax_Reporting_Date__VATDATE
+        id: vatdate
+      - datatype:
+          type: WSTRING
+          length: 6
+        name: Classification_of_an_FI_Document__DOCCAT
+        expression:
+          expressionStatement: ${Classification_of_an_FI_Document__DOCCAT}
+          alias:
+            - name: Classification_of_an_FI_Document__DOCCAT
+              value: Classification_of_an_FI_Document__DOCCAT
+        id: doccat
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Terms_of_Payment_Must_Be_Split__XSPLIT
+        expression:
+          expressionStatement: ${Terms_of_Payment_Must_Be_Split__XSPLIT}
+          alias:
+            - name: Terms_of_Payment_Must_Be_Split__XSPLIT
+              value: Terms_of_Payment_Must_Be_Split__XSPLIT
+        id: xsplit
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Cash_Relevant_Document__CASH_ALLOC
+        expression:
+          expressionStatement: ${Cash_Relevant_Document__CASH_ALLOC}
+          alias:
+            - name: Cash_Relevant_Document__CASH_ALLOC
+              value: Cash_Relevant_Document__CASH_ALLOC
+        id: cash_alloc
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Follow_on_document_indicator__FOLLOW_ON
+        expression:
+          expressionStatement: ${Follow_on_document_indicator__FOLLOW_ON}
+          alias:
+            - name: Follow_on_document_indicator__FOLLOW_ON
+              value: Follow_on_document_indicator__FOLLOW_ON
+        id: follow_on
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+        expression:
+          expressionStatement: ${Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG}
+          alias:
+            - name: Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+              value: Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+        id: xreorg
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+        expression:
+          expressionStatement: ${Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET}
+          alias:
+            - name: Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+              value: Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+        id: subset
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Exchange_Rate_Type__KURST
+        expression:
+          expressionStatement: ${Exchange_Rate_Type__KURST}
+          alias:
+            - name: Exchange_Rate_Type__KURST
+              value: Exchange_Rate_Type__KURST
+        id: kurst
+      - datatype:
+          type: NUMERIC
+          precision: 28
+          scale: 14
+        name: Market_Data_Exchange_Rate__KURSX
+        expression:
+          expressionStatement: ${Market_Data_Exchange_Rate__KURSX}
+          alias:
+            - name: Market_Data_Exchange_Rate__KURSX
+              value: Market_Data_Exchange_Rate__KURSX
+        id: kursx
+      - datatype:
+          type: NUMERIC
+          precision: 28
+          scale: 14
+        name: Market_Data_Exchange_Rate_2__KUR2X
+        expression:
+          expressionStatement: ${Market_Data_Exchange_Rate_2__KUR2X}
+          alias:
+            - name: Market_Data_Exchange_Rate_2__KUR2X
+              value: Market_Data_Exchange_Rate_2__KUR2X
+        id: kur2x
+      - datatype:
+          type: NUMERIC
+          precision: 28
+          scale: 14
+        name: Market_Data_Exchange_Rate_3__KUR3X
+        expression:
+          expressionStatement: ${Market_Data_Exchange_Rate_3__KUR3X}
+          alias:
+            - name: Market_Data_Exchange_Rate_3__KUR3X
+              value: Market_Data_Exchange_Rate_3__KUR3X
+        id: kur3x
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Document_Originates_from_Multi_Currency_Accounting__XMCA
+        expression:
+          expressionStatement: ${Document_Originates_from_Multi_Currency_Accounting__XMCA}
+          alias:
+            - name: Document_Originates_from_Multi_Currency_Accounting__XMCA
+              value: Document_Originates_from_Multi_Currency_Accounting__XMCA
+        id: xmca
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Date_of_Resubmission__RESUBMISSION
+        expression:
+          expressionStatement: ${Date_of_Resubmission__RESUBMISSION}
+          alias:
+            - name: Date_of_Resubmission__RESUBMISSION
+              value: Date_of_Resubmission__RESUBMISSION
+        id: resubmission
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+        expression:
+          expressionStatement: ${Logical_System_of_the_Sender__LOGSYSTEM_SENDER}
+          alias:
+            - name: Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+              value: Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+        id: logsystem_sender
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Company_Code_in_Sender_System__BUKRS_SENDER
+        expression:
+          expressionStatement: ${Company_Code_in_Sender_System__BUKRS_SENDER}
+          alias:
+            - name: Company_Code_in_Sender_System__BUKRS_SENDER
+              value: Company_Code_in_Sender_System__BUKRS_SENDER
+        id: bukrs_sender
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+        expression:
+          expressionStatement: ${Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER}
+          alias:
+            - name: Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+              value: Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+        id: belnr_sender
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+        expression:
+          expressionStatement: ${Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER}
+          alias:
+            - name: Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+              value: Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+        id: gjahr_sender
+      - datatype:
+          type: WSTRING
+          length: 6
+        name: Internally_Assigned_SubID_for_AWKEY__INTSUBID
+        expression:
+          expressionStatement: ${Internally_Assigned_SubID_for_AWKEY__INTSUBID}
+          alias:
+            - name: Internally_Assigned_SubID_for_AWKEY__INTSUBID
+              value: Internally_Assigned_SubID_for_AWKEY__INTSUBID
+        id: intsubid
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        expression:
+          expressionStatement: ${Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV}
+          alias:
+            - name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+              value: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        id: aworg_rev
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        expression:
+          expressionStatement: ${Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV}
+          alias:
+            - name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+              value: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        id: awref_rev
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Identifier_for_reversal_document__XREVERSING
+        expression:
+          expressionStatement: ${Identifier_for_reversal_document__XREVERSING}
+          alias:
+            - name: Identifier_for_reversal_document__XREVERSING
+              value: Identifier_for_reversal_document__XREVERSING
+        id: xreversing
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Document_was_reversed__XREVERSED
+        expression:
+          expressionStatement: ${Indicator_Document_was_reversed__XREVERSED}
+          alias:
+            - name: Indicator_Document_was_reversed__XREVERSED
+              value: Indicator_Document_was_reversed__XREVERSED
+        id: xreversed
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: General_Ledger_Business_Transaction_Group__GLBTGRP
+        expression:
+          expressionStatement: ${General_Ledger_Business_Transaction_Group__GLBTGRP}
+          alias:
+            - name: General_Ledger_Business_Transaction_Group__GLBTGRP
+              value: General_Ledger_Business_Transaction_Group__GLBTGRP
+        id: glbtgrp
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: CO_Business_Transaction__CO_VRGNG
+        expression:
+          expressionStatement: ${CO_Business_Transaction__CO_VRGNG}
+          alias:
+            - name: CO_Business_Transaction__CO_VRGNG
+              value: CO_Business_Transaction__CO_VRGNG
+        id: co_vrgng
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Document_Type_of_Reference_Document__CO_REFBT
+        expression:
+          expressionStatement: ${Document_Type_of_Reference_Document__CO_REFBT}
+          alias:
+            - name: Document_Type_of_Reference_Document__CO_REFBT
+              value: Document_Type_of_Reference_Document__CO_REFBT
+        id: co_refbt
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+        expression:
+          expressionStatement: ${For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN}
+          alias:
+            - name: For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+              value: For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+        id: co_alebn
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+        expression:
+          expressionStatement: ${Special_Valuation_Date_for_Cost_Accounting__CO_VALDT}
+          alias:
+            - name: Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+              value: Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+        id: co_valdt
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+        expression:
+          expressionStatement: ${CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER}
+          alias:
+            - name: CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+              value: CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+        id: co_belnr_sender
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Controlling_Area_in_Sender_System__KOKRS_SENDER
+        expression:
+          expressionStatement: ${Controlling_Area_in_Sender_System__KOKRS_SENDER}
+          alias:
+            - name: Controlling_Area_in_Sender_System__KOKRS_SENDER
+              value: Controlling_Area_in_Sender_System__KOKRS_SENDER
+        id: kokrs_sender
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Accounting_Principle__ACC_PRINCIPLE
+        expression:
+          expressionStatement: ${Accounting_Principle__ACC_PRINCIPLE}
+          alias:
+            - name: Accounting_Principle__ACC_PRINCIPLE
+              value: Accounting_Principle__ACC_PRINCIPLE
+        id: acc_principle
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Data_Filter_Value_for_Data_Aging___DATAAGING
+        expression:
+          expressionStatement: ${Data_Filter_Value_for_Data_Aging___DATAAGING}
+          alias:
+            - name: Data_Filter_Value_for_Data_Aging___DATAAGING
+              value: Data_Filter_Value_for_Data_Aging___DATAAGING
+        id: _dataaging
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        expression:
+          expressionStatement: ${Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN}
+          alias:
+            - name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+              value: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        id: trava_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        expression:
+          expressionStatement: ${Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN}
+          alias:
+            - name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+              value: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        id: ldgrpspec_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        expression:
+          expressionStatement: ${Indicator_Posting_with_Area_Limitation__AFABESPEC_PN}
+          alias:
+            - name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+              value: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        id: afabespec_pn
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Secondary_journal_entry__XSECONDARY
+        expression:
+          expressionStatement: ${Secondary_journal_entry__XSECONDARY}
+          alias:
+            - name: Secondary_journal_entry__XSECONDARY
+              value: Secondary_journal_entry__XSECONDARY
+        id: xsecondary
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Reprocessing_status_code__REPROCESSING_STATUS_CODE
+        expression:
+          expressionStatement: ${Reprocessing_status_code__REPROCESSING_STATUS_CODE}
+          alias:
+            - name: Reprocessing_status_code__REPROCESSING_STATUS_CODE
+              value: Reprocessing_status_code__REPROCESSING_STATUS_CODE
+        id: reprocessing_status_code
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Partial_Processing_Indicator__TRR_PARTIAL_IND
+        expression:
+          expressionStatement: ${Partial_Processing_Indicator__TRR_PARTIAL_IND}
+          alias:
+            - name: Partial_Processing_Indicator__TRR_PARTIAL_IND
+              value: Partial_Processing_Indicator__TRR_PARTIAL_IND
+        id: trr_partial_ind
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Invoice_Type__ANXTYPE
+        expression:
+          expressionStatement: ${Invoice_Type__ANXTYPE}
+          alias:
+            - name: Invoice_Type__ANXTYPE
+              value: Invoice_Type__ANXTYPE
+        id: anxtype
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 2
+        name: Annexation_Amount__ANXAMNT
+        expression:
+          expressionStatement: ${Annexation_Amount__ANXAMNT}
+          alias:
+            - name: Annexation_Amount__ANXAMNT
+              value: Annexation_Amount__ANXAMNT
+        id: anxamnt
+      - datatype:
+          type: NUMERIC
+          precision: 6
+          scale: 3
+        name: Annexation_Percentage__ANXPERC
+        expression:
+          expressionStatement: ${Annexation_Percentage__ANXPERC}
+          alias:
+            - name: Annexation_Percentage__ANXPERC
+              value: Annexation_Percentage__ANXPERC
+        id: anxperc
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+        expression:
+          expressionStatement: ${VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC}
+          alias:
+            - name: VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+              value: VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+        id: zvat_indc
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Document_Status__SAPF15_STATUS
+        expression:
+          expressionStatement: ${Document_Status__SAPF15_STATUS}
+          alias:
+            - name: Document_Status__SAPF15_STATUS
+              value: Document_Status__SAPF15_STATUS
+        id: /sapf15/status
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Document_category_payment_requests__PSOTY
+        expression:
+          expressionStatement: ${Document_category_payment_requests__PSOTY}
+          alias:
+            - name: Document_category_payment_requests__PSOTY
+              value: Document_category_payment_requests__PSOTY
+        id: psoty
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Reason__PSOAK
+        expression:
+          expressionStatement: ${Reason__PSOAK}
+          alias:
+            - name: Reason__PSOAK
+              value: Reason__PSOAK
+        id: psoak
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Region__PSOKS
+        expression:
+          expressionStatement: ${Region__PSOKS}
+          alias:
+            - name: Region__PSOKS
+              value: Region__PSOKS
+        id: psoks
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Reason_for_reversal_IS_PS_requests__PSOSG
+        expression:
+          expressionStatement: ${Reason_for_reversal_IS_PS_requests__PSOSG}
+          alias:
+            - name: Reason_for_reversal_IS_PS_requests__PSOSG
+              value: Reason_for_reversal_IS_PS_requests__PSOSG
+        id: psosg
+      - datatype:
+          type: WSTRING
+          length: 30
+        name: IS_PS_File_number__PSOFN
+        expression:
+          expressionStatement: ${IS_PS_File_number__PSOFN}
+          alias:
+            - name: IS_PS_File_number__PSOFN
+              value: IS_PS_File_number__PSOFN
+        id: psofn
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Interest_Formula__INTFORM
+        expression:
+          expressionStatement: ${Interest_Formula__INTFORM}
+          alias:
+            - name: Interest_Formula__INTFORM
+              value: Interest_Formula__INTFORM
+        id: intform
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Interest_Calc_Date__INTDATE
+        expression:
+          expressionStatement: ${Interest_Calc_Date__INTDATE}
+          alias:
+            - name: Interest_Calc_Date__INTDATE
+              value: Interest_Calc_Date__INTDATE
+        id: intdate
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Posting_Day__PSOBT
+        expression:
+          expressionStatement: ${Posting_Day__PSOBT}
+          alias:
+            - name: Posting_Day__PSOBT
+              value: Posting_Day__PSOBT
+        id: psobt
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Actual_posting__PSOZL
+        expression:
+          expressionStatement: ${Actual_posting__PSOZL}
+          alias:
+            - name: Actual_posting__PSOZL
+              value: Actual_posting__PSOZL
+        id: psozl
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: '1_Due_date__PSODT'
+        expression:
+          expressionStatement: ${1_Due_date__PSODT}
+          alias:
+            - name: '1_Due_date__PSODT'
+              value: '1_Due_date__PSODT'
+        id: psodt
+      - datatype:
+          type: WSTRING
+          length: 6
+        name: Last_changed_at__PSOTM
+        expression:
+          expressionStatement: ${Last_changed_at__PSOTM}
+          alias:
+            - name: Last_changed_at__PSOTM
+              value: Last_changed_at__PSOTM
+        id: psotm
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Type_of_Payment_Transfer__FM_UMART
+        expression:
+          expressionStatement: ${Type_of_Payment_Transfer__FM_UMART}
+          alias:
+            - name: Type_of_Payment_Transfer__FM_UMART
+              value: Type_of_Payment_Transfer__FM_UMART
+        id: fm_umart
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Payment_cards_Card_type__CCINS
+        expression:
+          expressionStatement: ${Payment_cards_Card_type__CCINS}
+          alias:
+            - name: Payment_cards_Card_type__CCINS
+              value: Payment_cards_Card_type__CCINS
+        id: ccins
+      - datatype:
+          type: WSTRING
+          length: 25
+        name: Payment_cards_Card_number__CCNUM
+        expression:
+          expressionStatement: ${Payment_cards_Card_number__CCNUM}
+          alias:
+            - name: Payment_cards_Card_number__CCNUM
+              value: Payment_cards_Card_number__CCNUM
+        id: ccnum
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Payment_Statistical_Sampling_Block__SSBLK
+        expression:
+          expressionStatement: ${Payment_Statistical_Sampling_Block__SSBLK}
+          alias:
+            - name: Payment_Statistical_Sampling_Block__SSBLK
+              value: Payment_Statistical_Sampling_Block__SSBLK
+        id: ssblk
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Lot_Number_for_Documents__BATCH
+        expression:
+          expressionStatement: ${Lot_Number_for_Documents__BATCH}
+          alias:
+            - name: Lot_Number_for_Documents__BATCH
+              value: Lot_Number_for_Documents__BATCH
+        id: batch
+      - datatype:
+          type: WSTRING
+          length: 12
+        name: Server_Name__SNAME
+        expression:
+          expressionStatement: ${Server_Name__SNAME}
+          alias:
+            - name: Server_Name__SNAME
+              value: Server_Name__SNAME
+        id: sname
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Sampled_Invoice_by_Payment_Certification__SAMPLED
+        expression:
+          expressionStatement: ${Sampled_Invoice_by_Payment_Certification__SAMPLED}
+          alias:
+            - name: Sampled_Invoice_by_Payment_Certification__SAMPLED
+              value: Sampled_Invoice_by_Payment_Certification__SAMPLED
+        id: sampled
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Include_Exclude_Flag__EXCLUDE_FLAG
+        expression:
+          expressionStatement: ${Include_Exclude_Flag__EXCLUDE_FLAG}
+          alias:
+            - name: Include_Exclude_Flag__EXCLUDE_FLAG
+              value: Include_Exclude_Flag__EXCLUDE_FLAG
+        id: exclude_flag
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+        expression:
+          expressionStatement: ${Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND}
+          alias:
+            - name: Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+              value: Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+        id: blind
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Treasury_Offset_Status__OFFSET_STATUS
+        expression:
+          expressionStatement: ${Treasury_Offset_Status__OFFSET_STATUS}
+          alias:
+            - name: Treasury_Offset_Status__OFFSET_STATUS
+              value: Treasury_Offset_Status__OFFSET_STATUS
+        id: offset_status
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+        expression:
+          expressionStatement: ${Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT}
+          alias:
+            - name: Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+              value: Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+        id: offset_refer_dat
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Reason_for_Late_Payment__PENRC
+        expression:
+          expressionStatement: ${Reason_for_Late_Payment__PENRC}
+          alias:
+            - name: Reason_for_Late_Payment__PENRC
+              value: Reason_for_Late_Payment__PENRC
+        id: penrc
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Number_of_the_Document_Condition__KNUMV
+        expression:
+          expressionStatement: ${Number_of_the_Document_Condition__KNUMV}
+          alias:
+            - name: Number_of_the_Document_Condition__KNUMV
+              value: Number_of_the_Document_Condition__KNUMV
+        id: knumv
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Document_block__BLO
+        expression:
+          expressionStatement: ${Document_block__BLO}
+          alias:
+            - name: Document_block__BLO
+              value: Document_block__BLO
+        id: blo
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Counter_value__CNT
+        expression:
+          expressionStatement: ${Counter_value__CNT}
+          alias:
+            - name: Counter_value__CNT
+              value: Counter_value__CNT
+        id: cnt
+      - datatype:
+          type: WSTRING
+          length: 2
+        name: Type_of_Payment_Basis_Document__PYBASTYP
+        expression:
+          expressionStatement: ${Type_of_Payment_Basis_Document__PYBASTYP}
+          alias:
+            - name: Type_of_Payment_Basis_Document__PYBASTYP
+              value: Type_of_Payment_Basis_Document__PYBASTYP
+        id: pybastyp
+      - datatype:
+          type: WSTRING
+          length: 16
+        name: Payment_Basis_Document_Number__PYBASNO
+        expression:
+          expressionStatement: ${Payment_Basis_Document_Number__PYBASNO}
+          alias:
+            - name: Payment_Basis_Document_Number__PYBASNO
+              value: Payment_Basis_Document_Number__PYBASNO
+        id: pybasno
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Payment_Basis_Document_Date__PYBASDAT
+        expression:
+          expressionStatement: ${Payment_Basis_Document_Date__PYBASDAT}
+          alias:
+            - name: Payment_Basis_Document_Date__PYBASDAT
+              value: Payment_Basis_Document_Date__PYBASDAT
+        id: pybasdat
+      - datatype:
+          type: WSTRING
+          length: 34
+        name: IBAN_International_Bank_Account_Number__PYIBAN
+        expression:
+          expressionStatement: ${IBAN_International_Bank_Account_Number__PYIBAN}
+          alias:
+            - name: IBAN_International_Bank_Account_Number__PYIBAN
+              value: IBAN_International_Bank_Account_Number__PYIBAN
+        id: pyiban
+      - datatype:
+          type: WSTRING
+          length: 30
+        name: Incoming_Document_Number__INWARDNO_HD
+        expression:
+          expressionStatement: ${Incoming_Document_Number__INWARDNO_HD}
+          alias:
+            - name: Incoming_Document_Number__INWARDNO_HD
+              value: Incoming_Document_Number__INWARDNO_HD
+        id: inwardno_hd
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Incoming_Document_Date__INWARDDT_HD
+        expression:
+          expressionStatement: ${Incoming_Document_Date__INWARDDT_HD}
+          alias:
+            - name: Incoming_Document_Date__INWARDDT_HD
+              value: Incoming_Document_Date__INWARDDT_HD
+        id: inwarddt_hd
+      - datatype:
+          type: WSTRING
+          length: 20
+        name: Parking_Transaction__PPTCOD
+        expression:
+          expressionStatement: ${Parking_Transaction__PPTCOD}
+          alias:
+            - name: Parking_Transaction__PPTCOD
+              value: Parking_Transaction__PPTCOD
+        id: pptcod
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+        expression:
+          expressionStatement: ${Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS}
+          alias:
+            - name: Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+              value: Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+        id: item_removal_status
+      - datatype:
+          type: WSTRING
+          length: 80
+        name: Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD}
+          alias:
+            - name: Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+              value: Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+        id: glo_ref1_hd
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD}
+          alias:
+            - name: Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+              value: Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+        id: glo_dat1_hd
+      - datatype:
+          type: WSTRING
+          length: 25
+        name: Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD}
+          alias:
+            - name: Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+              value: Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+        id: glo_ref2_hd
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD}
+          alias:
+            - name: Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+              value: Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+        id: glo_dat2_hd
+      - datatype:
+          type: WSTRING
+          length: 25
+        name: Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD}
+          alias:
+            - name: Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+              value: Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+        id: glo_ref3_hd
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD}
+          alias:
+            - name: Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+              value: Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+        id: glo_dat3_hd
+      - datatype:
+          type: WSTRING
+          length: 50
+        name: Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD}
+          alias:
+            - name: Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+              value: Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+        id: glo_ref4_hd
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD}
+          alias:
+            - name: Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+              value: Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+        id: glo_dat4_hd
+      - datatype:
+          type: WSTRING
+          length: 50
+        name: Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD}
+          alias:
+            - name: Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+              value: Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+        id: glo_ref5_hd
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD}
+          alias:
+            - name: Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+              value: Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+        id: glo_dat5_hd
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+        expression:
+          expressionStatement: ${Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD}
+          alias:
+            - name: Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+              value: Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+        id: glo_bp1_hd
+      - datatype:
+          type: WSTRING
+          length: 10
+        name: Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+        expression:
+          expressionStatement: ${Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD}
+          alias:
+            - name: Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+              value: Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+        id: glo_bp2_hd
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+        expression:
+          expressionStatement: ${Control_Posting_of_Entry_View__EV_POSTNG_CTRL}
+          alias:
+            - name: Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+              value: Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+        id: ev_postng_ctrl
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Tax_Fulfillment_Date__FULFILLDATE
+        expression:
+          expressionStatement: ${Tax_Fulfillment_Date__FULFILLDATE}
+          alias:
+            - name: Tax_Fulfillment_Date__FULFILLDATE
+              value: Tax_Fulfillment_Date__FULFILLDATE
+        id: fulfilldate
+      - datatype:
+          type: WSTRING
+          length: 8
+        name: Withholding_Tax_Reporting_Date__WHTDATE
+        expression:
+          expressionStatement: ${Withholding_Tax_Reporting_Date__WHTDATE}
+          alias:
+            - name: Withholding_Tax_Reporting_Date__WHTDATE
+              value: Withholding_Tax_Reporting_Date__WHTDATE
+        id: whtdate
+      - datatype:
+          type: WSTRING
+          length: 4
+        name: Business_Transaction_Type__CBTTYPE
+        expression:
+          expressionStatement: ${Business_Transaction_Type__CBTTYPE}
+          alias:
+            - name: Business_Transaction_Type__CBTTYPE
+              value: Business_Transaction_Type__CBTTYPE
+        id: cbttype
+      - datatype:
+          type: WSTRING
+          length: 3
+        name: Closing_step__CLOSINGSTEP
+        expression:
+          expressionStatement: ${Closing_step__CLOSINGSTEP}
+          alias:
+            - name: Closing_step__CLOSINGSTEP
+              value: Closing_step__CLOSINGSTEP
+        id: closingstep
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+        expression:
+          expressionStatement: ${Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES}
+          alias:
+            - name: Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+              value: Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+        id: xdiffledgervalues
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+        expression:
+          expressionStatement: ${Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING}
+          alias:
+            - name: Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+              value: Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+        id: xledgermissing
+      - datatype:
+          type: WSTRING
+          length: 1
+        name: Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+        expression:
+          expressionStatement: ${Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS}
+          alias:
+            - name: Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+              value: Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+        id: xuniquecvtyps
+      - datatype:
+          type: WSTRING
+          length: 3
+        name: Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+        expression:
+          expressionStatement: ${Tax_Reporting_Country_Region__TAX_COUNTRY_HD}
+          alias:
+            - name: Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+              value: Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+        id: tax_country_hd
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

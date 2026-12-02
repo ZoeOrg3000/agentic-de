@@ -1,550 +1,415 @@
 properties:
-  name: Plants Dimension
   id: plants_dimension-3308
-  type: CUSTOM
+  name: Plants Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: plants_branches__t001w-riy0
+    - datasetId: plants_branches__t001w-riy0
       name: Plants_Branches__T001W
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Plant__WERKS
-        datatype:
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Plant__WERKS
         primaryKeyOrdinal: 1
-      - name: Name__NAME1
-        datatype:
+        id: plant__werks
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Name__NAME1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Valuation_area__BWKEY
-        datatype:
+        id: name__name1
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Valuation_area__BWKEY
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_Number__KUNNR
-        datatype:
+        id: valuation_area__bwkey
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Customer_Number__KUNNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Number_of_Supplier__LIFNR
-        datatype:
+        id: customer_number__kunnr
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Account_Number_of_Supplier__LIFNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Factory_calendar_key__FABKL
-        datatype:
+        id: account_number_of_supplier__lifnr
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Factory_calendar_key__FABKL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_2__NAME2
-        datatype:
+        id: factory_calendar_key__fabkl
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Name_2__NAME2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Street_and_House_Number__STRAS
-        datatype:
+        id: name_2__name2
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Street_and_House_Number__STRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box__PFACH
-        datatype:
+        id: street_and_house_number__stras
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box__PFACH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Postal_Code__PSTLZ
-        datatype:
+        id: po_box__pfach
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Postal_Code__PSTLZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City__ORT01
-        datatype:
+        id: postal_code__pstlz
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: City__ORT01
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Purchasing_Organization__EKORG
-        datatype:
+        id: city__ort01
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Purchasing_Organization__EKORG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Sales_Organization__VKORG
-        datatype:
+        id: purchasing_organization__ekorg
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Sales_Organization__VKORG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_batch_status_management_active__CHAZV
-        datatype:
+        id: sales_organization__vkorg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_batch_status_management_active__CHAZV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Conditions_at_plant_level__KKOWK
-        datatype:
+        id: indicator_batch_status_management_active__chazv
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Conditions_at_plant_level__KKOWK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Source_list_requirement__KORDB
-        datatype:
+        id: indicator_conditions_at_plant_level__kkowk
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Source_list_requirement__KORDB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Activating_requirements_planning__BEDPL
-        datatype:
+        id: indicator_source_list_requirement__kordb
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Activating_requirements_planning__BEDPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Country_Region_Key__LAND1
-        datatype:
+        id: activating_requirements_planning__bedpl
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Country_Region_Key__LAND1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Region_State_Province_County__REGIO
-        datatype:
+        id: country_region_key__land1
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Region_State_Province_County__REGIO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: County_Code__COUNC
-        datatype:
+        id: region_state_province_county__regio
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: County_Code__COUNC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City_Code__CITYC
-        datatype:
+        id: county_code__counc
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: City_Code__CITYC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Address__ADRNR
-        datatype:
+        id: city_code__cityc
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Address__ADRNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Maintenance_Planning_Plant__IWERK
-        datatype:
+        id: address__adrnr
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Maintenance_Planning_Plant__IWERK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Jurisdiction__TXJCD
-        datatype:
+        id: maintenance_planning_plant__iwerk
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Tax_Jurisdiction__TXJCD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Distribution_Channel__VTWEG
-        datatype:
+        id: tax_jurisdiction__txjcd
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Distribution_Channel__VTWEG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Division__SPART
-        datatype:
+        id: distribution_channel__vtweg
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Division__SPART
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Language_Key__SPRAS
-        datatype:
+        id: division__spart
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Language_Key__SPRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: SOP_plant__WKSOP
-        datatype:
+        id: language_key__spras
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: SOP_plant__WKSOP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Variance_Key__AWSLS
-        datatype:
+        id: sop_plant__wksop
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Variance_Key__AWSLS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_batch_status_management_active__CHAZV_OLD
-        datatype:
+        id: variance_key__awsls
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_batch_status_management_active__CHAZV_OLD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Plant_category__VLFKZ
-        datatype:
+        id: indicator_batch_status_management_active__chazv_old
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Plant_category__VLFKZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Sales_District__BZIRK
-        datatype:
+        id: plant_category__vlfkz
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Sales_District__BZIRK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Supply_region_region_supplied__ZONE1
-        datatype:
+        id: sales_district__bzirk
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Supply_region_region_supplied__ZONE1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Indicator_Plant_Purchasing__TAXIW
-        datatype:
+        id: supply_region_region_supplied__zone1
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Tax_Indicator_Plant_Purchasing__TAXIW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Take_Regular_Supplier_into_Account__BZQHL
-        datatype:
+        id: tax_indicator_plant_purchasing__taxiw
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Take_Regular_Supplier_into_Account__BZQHL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tolerance_days_Dunning_level_1__LET01
-        datatype:
+        id: take_regular_supplier_into_account__bzqhl
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 3
-          scale: 0
+        name: Tolerance_days_Dunning_level_1__LET01
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tolerance_days_Dunning_level_2__LET02
-        datatype:
+        id: tolerance_days_dunning_level_1__let01
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 3
-          scale: 0
+        name: Tolerance_days_Dunning_level_2__LET02
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tolerance_days_Dunning_level_3__LET03
-        datatype:
+        id: tolerance_days_dunning_level_2__let02
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 3
-          scale: 0
+        name: Tolerance_days_Dunning_level_3__LET03
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Text_name_of_1st_dunning_of_vendor_declarations__TXNAM_MA1
-        datatype:
+        id: tolerance_days_dunning_level_3__let03
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Text_name_of_1st_dunning_of_vendor_declarations__TXNAM_MA1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Text_name_of_the_2nd_dunning_of_vendor_declarations__TXNAM_MA2
-        datatype:
+        id: text_name_of_1st_dunning_of_vendor_declarations__txnam_ma1
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Text_name_of_the_2nd_dunning_of_vendor_declarations__TXNAM_MA2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Text_name_of_3rd_dunning_of_vendor_declarations__TXNAM_MA3
-        datatype:
+        id: text_name_of_the_2nd_dunning_of_vendor_declarations__txnam_ma2
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Text_name_of_3rd_dunning_of_vendor_declarations__TXNAM_MA3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Number_of_days_for_PO_tolerance_Compress_info_records_SU__BETOL
-        datatype:
+        id: text_name_of_3rd_dunning_of_vendor_declarations__txnam_ma3
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Number_of_days_for_PO_tolerance_Compress_info_records_SU__BETOL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Business_Place__J_1BBRANCH
-        datatype:
+        id: number_of_days_for_po_tolerance_compress_info_records_su__betol
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Business_Place__J_1BBRANCH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Rule_for_determining_the_sales_area_for_stock_transfers__VTBFI
-        datatype:
+        id: business_place__j_1bbranch
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Rule_for_determining_the_sales_area_for_stock_transfers__VTBFI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Distribution_profile_at_plant_level__FPRFW
-        datatype:
+        id: rule_for_determining_the_sales_area_for_stock_transfers__vtbfi
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Distribution_profile_at_plant_level__FPRFW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Central_archiving_marker_for_master_record__ACHVM
-        datatype:
+        id: distribution_profile_at_plant_level__fprfw
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Central_archiving_marker_for_master_record__ACHVM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Batch_Record_Type_of_DMS_Used__DVSART
-        datatype:
+        id: central_archiving_marker_for_master_record__achvm
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Batch_Record_Type_of_DMS_Used__DVSART
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Node_type_supply_chain_network__NODETYPE
-        datatype:
+        id: batch_record_type_of_dms_used__dvsart
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Node_type_supply_chain_network__NODETYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Structure_for_Name_Formation__NSCHEMA
-        datatype:
+        id: node_type_supply_chain_network__nodetype
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Structure_for_Name_Formation__NSCHEMA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_Object_Controlling_Linking_Active__PKOSA
-        datatype:
+        id: structure_for_name_formation__nschema
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Cost_Object_Controlling_Linking_Active__PKOSA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Updating_Is_Active_for_Mixed_Costing__MISCH
-        datatype:
+        id: cost_object_controlling_linking_active__pkosa
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Updating_Is_Active_for_Mixed_Costing__MISCH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Updating_Is_Active_in_Actual_Costing__MGVUPD
-        datatype:
+        id: updating_is_active_for_mixed_costing__misch
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Updating_Is_Active_in_Actual_Costing__MGVUPD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Shipping_Point_Receiving_Point__VSTEL
-        datatype:
+        id: updating_is_active_in_actual_costing__mgvupd
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Shipping_Point_Receiving_Point__VSTEL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Update_of_Activity_Consumption_in_the_Quantity_Structure__MGVLAUPD
-        datatype:
+        id: shipping_point_receiving_point__vstel
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Update_of_Activity_Consumption_in_the_Quantity_Structure__MGVLAUPD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Control_of_Credit_of_Cost_Centers__MGVLAREVAL
-        datatype:
+        id: update_of_activity_consumption_in_the_quantity_structure__mgvlaupd
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Control_of_Credit_of_Cost_Centers__MGVLAREVAL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Invoke_Added_Function_Source_Determination_via_ATP__SOURCING
-        datatype:
+        id: control_of_credit_of_cost_centers__mgvlareval
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Invoke_Added_Function_Source_Determination_via_ATP__SOURCING
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Supply_Assignment_ARun__FSH_MG_ARUN_REQ
-        datatype:
+        id: invoke_added_function_source_determination_via_atp__sourcing
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Supply_Assignment_ARun__FSH_MG_ARUN_REQ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Season_Active_in_Inventory_Management__FSH_SEAIM
-        datatype:
+        id: supply_assignment_arun__fsh_mg_arun_req
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Season_Active_in_Inventory_Management__FSH_SEAIM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Control_data_for_Fashion_BOM_Maintenance__FSH_BOM_MAINTENANCE
-        datatype:
+        id: indicator_season_active_in_inventory_management__fsh_seaim
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Control_data_for_Fashion_BOM_Maintenance__FSH_BOM_MAINTENANCE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Activate_Variant_Grouping__FSH_GROUP_PR
-        datatype:
+        id: control_data_for_fashion_bom_maintenance__fsh_bom_maintenance
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Activate_Variant_Grouping__FSH_GROUP_PR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Exchange_valuation_indicator__OILIVAL
-        datatype:
+        id: activate_variant_grouping__fsh_group_pr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Exchange_valuation_indicator__OILIVAL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Vendor_type_refinery_mill_other_Brazil__OIHVTYPE
-        datatype:
+        id: exchange_valuation_indicator__oilival
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Vendor_type_refinery_mill_other_Brazil__OIHVTYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: IPI_credit_allowed__OIHCREDIPI
-        datatype:
+        id: vendor_type_refinery_mill_other_brazil__oihvtype
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: IPI_credit_allowed__OIHCREDIPI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Store_Category_to_Differentiate_Store_Dep_Store_Shop__STORETYPE
-        datatype:
+        id: ipi_credit_allowed__oihcredipi
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Store_Category_to_Differentiate_Store_Dep_Store_Shop__STORETYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Superior_Department_Store__DEP_STORE
-        datatype:
+        id: store_category_to_differentiate_store_dep_store_shop__storetype
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Superior_Department_Store__DEP_STORE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Assign_Batches_in_Supply_Assignment_ARun__ARUN_FIX_BATCH
-        datatype:
+        id: superior_department_store__dep_store
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Assign_Batches_in_Supply_Assignment_ARun__ARUN_FIX_BATCH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Batch_Management_Not_Active_by_Default__NO_DEFAULT_BATCH_MANAGEMENT
-        datatype:
+        id: assign_batches_in_supply_assignment_arun__arun_fix_batch
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Batch_Management_Not_Active_by_Default__NO_DEFAULT_BATCH_MANAGEMENT
         nullable: true
-        primaryKeyOrdinal: 0
+        id: batch_management_not_active_by_default__no_default_batch_management
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -620,7 +485,6 @@ properties:
       alias:
         - name: Plants_Branches__T001W
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$plants_branches__t001w-riy0'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

@@ -1,0 +1,15 @@
+properties:
+  name: Finance_Model
+  id: finance_model-0684
+  type: TRANSFORM
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.finance_model-0684.internalSchema}}'
+    taskSchema: '{{task.finance_model-0684.taskSchema}}'
+    databaseName: '{{task.finance_model-0684.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.finance_model-0684.warehouseName}}'
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

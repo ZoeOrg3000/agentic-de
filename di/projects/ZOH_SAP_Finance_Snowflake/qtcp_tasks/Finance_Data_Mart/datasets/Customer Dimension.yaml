@@ -1,0 +1,4062 @@
+properties:
+  id: customer_dimension-sbtw
+  name: Customer Dimension
+  inputDatasets:
+    - datasetId: customer_dimension-6047
+      name: Customer Dimension
+      taskId: finance_model-0684
+  datasetAttributes:
+    materialized: ON
+    hasStandardViewsWithHeaders: ON
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Customer_Number__KUNNR
+        nullable: true
+        primaryKeyOrdinal: 1
+        id: customer_number__kunnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Country_Region_Key__LAND1
+        nullable: true
+        id: country_region_key__land1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name__NAME1
+        nullable: true
+        id: name__name1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_2__NAME2
+        nullable: true
+        id: name_2__name2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: City__ORT01
+        nullable: true
+        id: city__ort01
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Postal_Code__PSTLZ
+        nullable: true
+        id: postal_code__pstlz
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Region_State_Province_County__REGIO
+        nullable: true
+        id: region_state_province_county__regio
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Sort_field__SORTL
+        nullable: true
+        id: sort_field__sortl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Street_and_House_Number__STRAS
+        nullable: true
+        id: street_and_house_number__stras
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: First_telephone_number__TELF1
+        nullable: true
+        id: first_telephone_number__telf1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 31
+          originalTypeFull: NVARCHAR(31)
+        name: Fax_Number__TELFX
+        nullable: true
+        id: fax_number__telfx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Is_the_account_a_one_time_account__XCPDK
+        nullable: true
+        id: indicator_is_the_account_a_one_time_account__xcpdk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Address__ADRNR
+        nullable: true
+        id: address__adrnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Search_term_for_matchcode_search__MCOD1
+        nullable: true
+        id: search_term_for_matchcode_search__mcod1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Search_Term_for_Matchcode_Search__MCOD2
+        nullable: true
+        id: search_term_for_matchcode_search__mcod2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Search_term_for_matchcode_search__MCOD3
+        nullable: true
+        id: search_term_for_matchcode_search__mcod3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Title__ANRED
+        nullable: true
+        id: title__anred
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_Blocked_for_Orders__AUFSD
+        nullable: true
+        id: customer_blocked_for_orders__aufsd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Express_train_station__BAHNE
+        nullable: true
+        id: express_train_station__bahne
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Train_station__BAHNS
+        nullable: true
+        id: train_station__bahns
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 7
+          originalTypeFull: NVARCHAR(7)
+        name: International_location_number_part_1__BBBNR
+        nullable: true
+        id: international_location_number_part_1__bbbnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: International_location_number_Part_2__BBSNR
+        nullable: true
+        id: international_location_number_part_2__bbsnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Authorization_Group__BEGRU
+        nullable: true
+        id: authorization_group__begru
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Industry_key__BRSCH
+        nullable: true
+        id: industry_key__brsch
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Check_digit_for_the_international_location_number__BUBKZ
+        nullable: true
+        id: check_digit_for_the_international_location_number__bubkz
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 14
+          originalTypeFull: NVARCHAR(14)
+        name: Data_communication_line_no__DATLT
+        nullable: true
+        id: data_communication_line_no__datlt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Record_Created_On__ERDAT
+        nullable: true
+        id: record_created_on__erdat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        nullable: true
+        id: name_of_person_responsible_for_creating_the_object__ernam
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Unloading_points_exist__EXABL
+        nullable: true
+        id: indicator_unloading_points_exist__exabl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Central_billing_block_for_customer__FAKSD
+        nullable: true
+        id: central_billing_block_for_customer__faksd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_number_of_the_master_record_with_the_fiscal_address__FISKN
+        nullable: true
+        id: account_number_of_the_master_record_with_the_fiscal_address__fiskn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Working_Time_Calendar__KNAZK
+        nullable: true
+        id: working_time_calendar__knazk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number_of_an_Alternative_Payer__KNRZA
+        nullable: true
+        id: account_number_of_an_alternative_payer__knrza
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Group_key__KONZS
+        nullable: true
+        id: group_key__konzs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Customer_Account_Group__KTOKD
+        nullable: true
+        id: customer_account_group__ktokd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_Classification__KUKLA
+        nullable: true
+        id: customer_classification__kukla
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number_of_Supplier__LIFNR
+        nullable: true
+        id: account_number_of_supplier__lifnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Central_delivery_block_for_the_customer__LIFSD
+        nullable: true
+        id: central_delivery_block_for_the_customer__lifsd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: City_Coordinates__LOCCO
+        nullable: true
+        id: city_coordinates__locco
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Deletion_Indicator__LOEVM
+        nullable: true
+        id: deletion_indicator__loevm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_3__NAME3
+        nullable: true
+        id: name_3__name3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name__NAME4
+        nullable: true
+        id: name__name4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Nielsen_ID__NIELS
+        nullable: true
+        id: nielsen_id__niels
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: District__ORT02
+        nullable: true
+        id: district__ort02
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: PO_Box__PFACH
+        nullable: true
+        id: po_box__pfach
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: PO_Box_Postal_Code__PSTL2
+        nullable: true
+        id: po_box_postal_code__pstl2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: County_Code__COUNC
+        nullable: true
+        id: county_code__counc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: City_Code__CITYC
+        nullable: true
+        id: city_code__cityc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Regional_market__RPMKR
+        nullable: true
+        id: regional_market__rpmkr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Physical_Inventory_Blocking_Indicator__SPERR
+        nullable: true
+        id: physical_inventory_blocking_indicator__sperr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Language_Key__SPRAS
+        nullable: true
+        id: language_key__spras
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Tax_Number_1__STCD1
+        nullable: true
+        id: tax_number_1__stcd1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 11
+          originalTypeFull: NVARCHAR(11)
+        name: Tax_Number_2__STCD2
+        nullable: true
+        id: tax_number_2__stcd2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA
+        nullable: true
+        id: indicator_business_partner_subject_to_equalization_tax__stkza
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Liable_for_VAT__STKZU
+        nullable: true
+        id: liable_for_vat__stkzu
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Telebox_number__TELBX
+        nullable: true
+        id: telebox_number__telbx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Second_telephone_number__TELF2
+        nullable: true
+        id: second_telephone_number__telf2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Teletex_number__TELTX
+        nullable: true
+        id: teletex_number__teltx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Telex_number__TELX1
+        nullable: true
+        id: telex_number__telx1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE
+        nullable: true
+        id: transportation_zone_to_or_from_which_the_goods_are_delivered__lzone
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Alternative_Payee_in_Document_Allowed__XZEMP
+        nullable: true
+        id: indicator_alternative_payee_in_document_allowed__xzemp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Company_ID__VBUND
+        nullable: true
+        id: company_id__vbund
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: VAT_Registration_Number__STCEG
+        nullable: true
+        id: vat_registration_number__stceg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Competitor__DEAR1
+        nullable: true
+        id: indicator_competitor__dear1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Sales_partner__DEAR2
+        nullable: true
+        id: indicator_sales_partner__dear2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Sales_prospect__DEAR3
+        nullable: true
+        id: indicator_sales_prospect__dear3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_customer_type_4__DEAR4
+        nullable: true
+        id: indicator_for_customer_type_4__dear4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: ID_for_default_sold_to_party__DEAR5
+        nullable: true
+        id: id_for_default_sold_to_party__dear5
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Legal_status__GFORM
+        nullable: true
+        id: legal_status__gform
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Industry_code_1__BRAN1
+        nullable: true
+        id: industry_code_1__bran1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Industry_code_2__BRAN2
+        nullable: true
+        id: industry_code_2__bran2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Industry_code_3__BRAN3
+        nullable: true
+        id: industry_code_3__bran3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Industry_code_4__BRAN4
+        nullable: true
+        id: industry_code_4__bran4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Industry_code_5__BRAN5
+        nullable: true
+        id: industry_code_5__bran5
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Initial_contact__EKONT
+        nullable: true
+        id: initial_contact__ekont
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 8
+          scale: 2
+          originalTypeFull: NUMBER(8,2)
+        name: Annual_sales__UMSAT
+        nullable: true
+        id: annual_sales__umsat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Year_For_Which_Sales_are_Given__UMJAH
+        nullable: true
+        id: year_for_which_sales_are_given__umjah
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_of_sales_figure__UWAER
+        nullable: true
+        id: currency_of_sales_figure__uwaer
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Yearly_number_of_employees__JMZAH
+        nullable: true
+        id: yearly_number_of_employees__jmzah
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Year_for_which_the_number_of_employees_is_given__JMJAH
+        nullable: true
+        id: year_for_which_the_number_of_employees_is_given__jmjah
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Attribute_1__KATR1
+        nullable: true
+        id: attribute_1__katr1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Attribute_2__KATR2
+        nullable: true
+        id: attribute_2__katr2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Attribute_3__KATR3
+        nullable: true
+        id: attribute_3__katr3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Attribute_4__KATR4
+        nullable: true
+        id: attribute_4__katr4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Attribute_5__KATR5
+        nullable: true
+        id: attribute_5__katr5
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Attribute_6__KATR6
+        nullable: true
+        id: attribute_6__katr6
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Attribute_7__KATR7
+        nullable: true
+        id: attribute_7__katr7
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Attribute_8__KATR8
+        nullable: true
+        id: attribute_8__katr8
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Attribute_9__KATR9
+        nullable: true
+        id: attribute_9__katr9
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Attribute_10__KATR10
+        nullable: true
+        id: attribute_10__katr10
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Natural_Person__STKZN
+        nullable: true
+        id: natural_person__stkzn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 15
+          scale: 2
+          originalTypeFull: NUMBER(15,2)
+        name: Annual_sales__UMSA1
+        nullable: true
+        id: annual_sales__umsa1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Tax_Jurisdiction__TXJCD
+        nullable: true
+        id: tax_jurisdiction__txjcd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Fiscal_Year_Variant__PERIV
+        nullable: true
+        id: fiscal_year_variant__periv
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Usage_Indicator__ABRVW
+        nullable: true
+        id: usage_indicator__abrvw
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI
+        nullable: true
+        id: inspection_carried_out_by_customer_no_inspection_lot__inspbydebi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI
+        nullable: true
+        id: inspection_for_a_delivery_note_after_outbound_delivery__inspatdebi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Reference_Account_Group_for_One_Time_Account_Customer__KTOCD
+        nullable: true
+        id: reference_account_group_for_one_time_account_customer__ktocd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: PO_Box_city__PFORT
+        nullable: true
+        id: po_box_city__pfort
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Plant__WERKS
+        nullable: true
+        id: plant__werks
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Recipient_Code_for_Data_Medium_Exchange__DTAMS
+        nullable: true
+        id: recipient_code_for_data_medium_exchange__dtams
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Instruction_Key_for_Data_Medium_Exchange__DTAWS
+        nullable: true
+        id: instruction_key_for_data_medium_exchange__dtaws
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+        nullable: true
+        id: duevo_decision_field_for_annual_notification__duefl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Assignment_to_Hierarchy__HZUOR
+        nullable: true
+        id: assignment_to_hierarchy__hzuor
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Payment_Block__SPERZ
+        nullable: true
+        id: payment_block__sperz
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: IS_R_Labeling_customer_plant_group__ETIKG
+        nullable: true
+        id: is_r_labeling_customer_plant_group__etikg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: ID_for_mainly_non_military_use__CIVVE
+        nullable: true
+        id: id_for_mainly_non_military_use__civve
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: ID_for_mainly_military_use__MILVE
+        nullable: true
+        id: id_for_mainly_military_use__milve
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_condition_group_1__KDKG1
+        nullable: true
+        id: customer_condition_group_1__kdkg1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_condition_group_2__KDKG2
+        nullable: true
+        id: customer_condition_group_2__kdkg2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_condition_group_3__KDKG3
+        nullable: true
+        id: customer_condition_group_3__kdkg3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_condition_group_4__KDKG4
+        nullable: true
+        id: customer_condition_group_4__kdkg4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customer_condition_group_5__KDKG5
+        nullable: true
+        id: customer_condition_group_5__kdkg5
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Alternative_payer_using_account_number__XKNZA
+        nullable: true
+        id: indicator_alternative_payer_using_account_number__xknza
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: LIS_internal_use_of_update_groups__FITYP
+        nullable: true
+        id: lis_internal_use_of_update_groups__fityp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Tax_Number_Type__STCDT
+        nullable: true
+        id: tax_number_type__stcdt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 18
+          originalTypeFull: NVARCHAR(18)
+        name: Tax_Number_3__STCD3
+        nullable: true
+        id: tax_number_3__stcd3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 18
+          originalTypeFull: NVARCHAR(18)
+        name: Tax_Number_4__STCD4
+        nullable: true
+        id: tax_number_4__stcd4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 60
+          originalTypeFull: NVARCHAR(60)
+        name: Tax_Number_5__STCD5
+        nullable: true
+        id: tax_number_5__stcd5
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Customer_is_ICMS_exempt__XICMS
+        nullable: true
+        id: customer_is_icms_exempt__xicms
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Customer_is_IPI_exempt__XXIPI
+        nullable: true
+        id: customer_is_ipi_exempt__xxipi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Customers_CFOP_category__CFOPC
+        nullable: true
+        id: customers_cfop_category__cfopc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Tax_law_ICMS__TXLW1
+        nullable: true
+        id: tax_law_icms__txlw1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Tax_law_IPI__TXLW2
+        nullable: true
+        id: tax_law_ipi__txlw2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_biochemical_warfare_for_legal_control__CCC01
+        nullable: true
+        id: indicator_for_biochemical_warfare_for_legal_control__ccc01
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02
+        nullable: true
+        id: indicator_for_nuclear_nonproliferation_for_legal_control__ccc02
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_national_security_for_legal_control__CCC03
+        nullable: true
+        id: indicator_for_national_security_for_legal_control__ccc03
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_missile_technology_for_legal_control__CCC04
+        nullable: true
+        id: indicator_for_missile_technology_for_legal_control__ccc04
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Central_sales_block_for_customer__CASSD
+        nullable: true
+        id: central_sales_block_for_customer__cassd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 132
+          originalTypeFull: NVARCHAR(132)
+        name: Uniform_resource_locator__KNURL
+        nullable: true
+        id: uniform_resource_locator__knurl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Name_of_Representative__J_1KFREPRE
+        nullable: true
+        id: name_of_representative__j_1kfrepre
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Type_of_Business__J_1KFTBUS
+        nullable: true
+        id: type_of_business__j_1kftbus
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Type_of_Industry__J_1KFTIND
+        nullable: true
+        id: type_of_industry__j_1kftind
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Status_of_Change_Authorization_Central__CONFS
+        nullable: true
+        id: status_of_change_authorization_central__confs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_on_which_object_was_last_changed__UPDAT
+        nullable: true
+        id: date_on_which_object_was_last_changed__updat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Last_changed_at__UPTIM
+        nullable: true
+        id: last_changed_at__uptim
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Component_from_configuration_can_no_longer_be_deleted__NODEL
+        nullable: true
+        id: component_from_configuration_can_no_longer_be_deleted__nodel
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Consumer__DEAR6
+        nullable: true
+        id: indicator_consumer__dear6
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Business_Purpose_Completed_Flag__CVP_XBLCK
+        nullable: true
+        id: business_purpose_completed_flag__cvp_xblck
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 9
+          originalTypeFull: NVARCHAR(9)
+        name: Suframa_Code__SUFRAMA
+        nullable: true
+        id: suframa_code__suframa
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 11
+          originalTypeFull: NVARCHAR(11)
+        name: RG_Number__RG
+        nullable: true
+        id: rg_number__rg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Issued_by__EXP
+        nullable: true
+        id: issued_by__exp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: State__UF
+        nullable: true
+        id: state__uf
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: RG_Issuing_Date__RGDATE
+        nullable: true
+        id: rg_issuing_date__rgdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 11
+          originalTypeFull: NVARCHAR(11)
+        name: RIC_Number__RIC
+        nullable: true
+        id: ric_number__ric
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Foreign_National_Registration__RNE
+        nullable: true
+        id: foreign_national_registration__rne
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: RNE_Issuing_Date__RNEDATE
+        nullable: true
+        id: rne_issuing_date__rnedate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 7
+          originalTypeFull: NVARCHAR(7)
+        name: CNAE__CNAE
+        nullable: true
+        id: cnae__cnae
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Legal_Nature__LEGALNAT
+        nullable: true
+        id: legal_nature__legalnat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: CRT_Number__CRTN
+        nullable: true
+        id: crt_number__crtn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: ICMS_Taxpayer__ICMSTAXPAY
+        nullable: true
+        id: icms_taxpayer__icmstaxpay
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Type_of_Industry__INDTYP
+        nullable: true
+        id: type_of_industry__indtyp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Tax_Declaration_Type__TDT
+        nullable: true
+        id: tax_declaration_type__tdt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Company_Size__COMSIZE
+        nullable: true
+        id: company_size__comsize
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Declaration_Regimen_for_PIS_COFINS__DECREGPC
+        nullable: true
+        id: declaration_regimen_for_pis_cofins__decregpc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: data_element_for_customer__KNA1_EEW_CUST
+        nullable: true
+        id: data_element_for_customer__kna1_eew_cust
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 3
+          originalTypeFull: NUMBER(13,3)
+        name: Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT
+        nullable: true
+        id: maximum_stacking_height_of_the_packaging_material_vso__vso_r_palhgt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL
+        nullable: true
+        id: unit_of_length_for_packaging_material_vso__vso_r_pal_ul
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT
+        nullable: true
+        id: customer_related_packing_for_each_packaging_material_vso__vso_r_pk_mat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL
+        nullable: true
+        id: packaging_material_of_the_customer_in_vso__vso_r_matpal
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR
+        nullable: true
+        id: number_layers_under_an_inter_pallet_vso__vso_r_i_no_lyr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT
+        nullable: true
+        id: packing_material_specific_for_each_packaging_material__vso_r_one_mat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT
+        nullable: true
+        id: pack_only_one_package_type_for_each_pkm_vso__vso_r_one_sort
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE
+        nullable: true
+        id: side_preference_of_loading_unloading_vso__vso_r_uld_side
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF
+        nullable: true
+        id: front_back_preference_of_loading_unloading_vso__vso_r_load_pref
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Collective_Unloading_Point_for_VSO__VSO_R_DPOINT
+        nullable: true
+        id: collective_unloading_point_for_vso__vso_r_dpoint
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Agency_Location_Code__ALC
+        nullable: true
+        id: agency_location_code__alc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Payment_Office__PMT_OFFICE
+        nullable: true
+        id: payment_office__pmt_office
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fee_schedule__FEE_SCHEDULE
+        nullable: true
+        id: fee_schedule__fee_schedule
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 9
+          originalTypeFull: NVARCHAR(9)
+        name: DUNS_Number__DUNS
+        nullable: true
+        id: duns_number__duns
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: DUNS4__DUNS4
+        nullable: true
+        id: duns4__duns4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Processor_group__PSOFG
+        nullable: true
+        id: processor_group__psofg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Subledger_acct_preprocessing_procedure__PSOIS
+        nullable: true
+        id: subledger_acct_preprocessing_procedure__psois
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_1__PSON1
+        nullable: true
+        id: name_1__pson1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_2__PSON2
+        nullable: true
+        id: name_2__pson2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_3__PSON3
+        nullable: true
+        id: name_3__pson3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: First_Name__PSOVN
+        nullable: true
+        id: first_name__psovn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Title__PSOTL
+        nullable: true
+        id: title__psotl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: House_number_is_no_longer_used_from_Release_46B__PSOHS
+        nullable: true
+        id: house_number_is_no_longer_used_from_release_46b__psohs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 28
+          originalTypeFull: NVARCHAR(28)
+        name: Street_No_longer_used_from_Release_46B__PSOST
+        nullable: true
+        id: street_no_longer_used_from_release_46b__psost
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Description__PSOO1
+        nullable: true
+        id: description__psoo1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Description__PSOO2
+        nullable: true
+        id: description__psoo2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Description__PSOO3
+        nullable: true
+        id: description__psoo3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Description__PSOO4
+        nullable: true
+        id: description__psoo4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Description__PSOO5
+        nullable: true
+        id: description__psoo5
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: ECC_Number__J_1IEXCD
+        nullable: true
+        id: ecc_number__j_1iexcd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Excise_Registration_Number__J_1IEXRN
+        nullable: true
+        id: excise_registration_number__j_1iexrn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 60
+          originalTypeFull: NVARCHAR(60)
+        name: Excise_Range__J_1IEXRG
+        nullable: true
+        id: excise_range__j_1iexrg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 60
+          originalTypeFull: NVARCHAR(60)
+        name: Excise_Division__J_1IEXDI
+        nullable: true
+        id: excise_division__j_1iexdi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 60
+          originalTypeFull: NVARCHAR(60)
+        name: Excise_Commissionerate__J_1IEXCO
+        nullable: true
+        id: excise_commissionerate__j_1iexco
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Central_Sales_Tax_Number__J_1ICSTNO
+        nullable: true
+        id: central_sales_tax_number__j_1icstno
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Local_Sales_Tax_Number__J_1ILSTNO
+        nullable: true
+        id: local_sales_tax_number__j_1ilstno
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Permanent_Account_Number__J_1IPANNO
+        nullable: true
+        id: permanent_account_number__j_1ipanno
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Excise_tax_indicator_for_customer__J_1IEXCICU
+        nullable: true
+        id: excise_tax_indicator_for_customer__j_1iexcicu
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Last_Changed_On__AEDAT
+        nullable: true
+        id: last_changed_on__aedat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Name__USNAM
+        nullable: true
+        id: user_name__usnam
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Service_Tax_Registration_Number__J_1ISERN
+        nullable: true
+        id: service_tax_registration_number__j_1isern
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: PAN_Reference_Number__J_1IPANREF
+        nullable: true
+        id: pan_reference_number__j_1ipanref
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Recipient_Type__J_3GETYP
+        nullable: true
+        id: recipient_type__j_3getyp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Reference_Type_for_Recipient__J_3GREFTYP
+        nullable: true
+        id: reference_type_for_recipient__j_3greftyp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: WBS_Element__PSPNR
+        nullable: true
+        id: wbs_element__pspnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Order_Number_QM_Order__COAUFNR
+        nullable: true
+        id: order_number_qm_order__coaufnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: External_Sold_to_Party__J_3GAGEXT
+        nullable: true
+        id: external_sold_to_party__j_3gagext
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Customer_Internal_Settlement__J_3GAGINT
+        nullable: true
+        id: customer_internal_settlement__j_3gagint
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Dummy_Recipient__J_3GAGDUMI
+        nullable: true
+        id: dummy_recipient__j_3gagdumi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Standard_Recipient__J_3GAGSTDI
+        nullable: true
+        id: standard_recipient__j_3gagstdi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Storage_Location__LGORT
+        nullable: true
+        id: storage_location__lgort
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        nullable: true
+        id: controlling_area__kokrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Cost_Center__KOSTL
+        nullable: true
+        id: cost_center__kostl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG
+        nullable: true
+        id: retirement_date_counts_for_performance_based_equipment__j_3gabglg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG
+        nullable: true
+        id: retirement_date_counts_for_time_based_equipment__j_3gabgvg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Settlement_Type__J_3GABRART
+        nullable: true
+        id: settlement_type__j_3gabrart
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 5
+          scale: 2
+          originalTypeFull: NUMBER(5,2)
+        name: Hours_per_Month__J_3GSTDMON
+        nullable: true
+        id: hours_per_month__j_3gstdmon
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 5
+          scale: 2
+          originalTypeFull: NUMBER(5,2)
+        name: Hours_per_Day__J_3GSTDTAG
+        nullable: true
+        id: hours_per_day__j_3gstdtag
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 5
+          scale: 2
+          originalTypeFull: NUMBER(5,2)
+        name: Number_of_Days_Month__J_3GTAGMON
+        nullable: true
+        id: number_of_days_month__j_3gtagmon
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG
+        nullable: true
+        id: function_for_settlement_on_acquisition_date_pbe__j_3gzugtag
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Fill_PBE_Documents_Indicator__J_3GMASCHB
+        nullable: true
+        id: fill_pbe_documents_indicator__j_3gmaschb
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA
+        nullable: true
+        id: indicator_take_multiple_usage_periods_into_account__j_3gmeinsa
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA
+        nullable: true
+        id: indicator_relevant_to_short_operation_periods__j_3gkeinsa
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Blocking_Indicator_for_Document_Entry__J_3GBLSPER
+        nullable: true
+        id: blocking_indicator_for_document_entry__j_3gblsper
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO
+        nullable: true
+        id: indicator_calculate_pbe_as_tbe__j_3gkleivo
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Calendar_ID__J_3GCALID
+        nullable: true
+        id: calendar_id__j_3gcalid
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Complete_Month__J_3GVMONAT
+        nullable: true
+        id: indicator_for_complete_month__j_3gvmonat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Settlement_Indicator__J_3GABRKEN
+        nullable: true
+        id: settlement_indicator__j_3gabrken
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_Last_Settlement__J_3GLABRECH
+        nullable: true
+        id: date_of_last_settlement__j_3glabrech
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_Current_Settlement__J_3GAABRECH
+        nullable: true
+        id: date_of_current_settlement__j_3gaabrech
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG
+        nullable: true
+        id: ind_acquisition_date_counts_as_daily_settlement_for_pbe__j_3gzutvhlg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN
+        nullable: true
+        id: negative_quantities_allowed_even_for_chronolog_inv_mgmt__j_3gnegmen
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Deadline_Logic__J_3GFRISTLO
+        nullable: true
+        id: indicator_deadline_logic__j_3gfristlo
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE
+        nullable: true
+        id: minimum_usage_period_for_restricted_usage_days__j_3geminbe
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE
+        nullable: true
+        id: release_notification_allowance_for_unrestricted_usage_days__j_3gfmgue
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE
+        nullable: true
+        id: surcharge_for_unrestricted_usage_days__j_3gzuschue
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Shift_Price__J_3GSCHPRS
+        nullable: true
+        id: indicator_shift_price__j_3gschprs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Status_of_Construction_Site_Inventory__J_3GINVSTA
+        nullable: true
+        id: status_of_construction_site_inventory__j_3ginvsta
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Planning_Area__SAPCEM_DBER
+        nullable: true
+        id: planning_area__sapcem_dber
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ
+        nullable: true
+        id: indicator_settlement_qty_relevant_to_equipment__sapcem_kvmeq
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM
+        nullable: true
+        id: tw_bonded_area_confirm_in_business_partner_extension__bonded_area_confirm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK
+        nullable: true
+        id: tw_donate_mark_in_business_partner_extension__donate_mark
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION
+        nullable: true
+        id: account_excluded_from_rule_based_assignment__rule_exclusion
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE
+        nullable: true
+        id: consolidated_invoicing_for_taiwan__consolidate_invoice
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE
+        nullable: true
+        id: tw_allowance_type_in_business_partner_extension__allowance_type
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE
+        nullable: true
+        id: taiwan_china_mode_in_business_partner_extension__einvoice_mode
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Delivery_Date_Rule__DELIVERY_DATE_RULE
+        nullable: true
+        id: delivery_date_rule__delivery_date_rule
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 140
+          originalTypeFull: NVARCHAR(140)
+        name: PH_Business_Style_Text__PH_BIZ_STYLE
+        nullable: true
+        id: ph_business_style_text__ph_biz_style
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 18
+          originalTypeFull: NVARCHAR(18)
+        name: GST_TDS_Registration__GST_TDS
+        nullable: true
+        id: gst_tds_registration__gst_tds
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Tax_Number_6__STCD6
+        nullable: true
+        id: tax_number_6__stcd6
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID
+        nullable: true
+        id: system_for_award_management_unique_entity_identifier__sam_ue_id
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND
+        nullable: true
+        id: system_for_award_management_electronic_funds_transfer_ind__sam_eft_ind
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Payment_Reason__PAYTRSN
+        nullable: true
+        id: payment_reason__paytrsn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST
+        nullable: true
+        id: customer_general_addr_dep_extensibility__kna1_addr_eew_cust
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT
+        nullable: true
+        id: customer_group_for_substitutiao_tributaria_calculation__xsubt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Client__MANDT
+        nullable: true
+        id: client__mandt
+        properties:
+          documentMetadata: false
+  dimensionDatasetSettings:
+    type: TYPE1
+    rootDataEntityId:
+      datasetId: customer_dimension-6047
+      name: Customer Dimension
+      taskId: finance_model-0684
+    mapping:
+      columns:
+        - columnName: Customer_Number__KUNNR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Customer_Number__KUNNR}
+            alias:
+              - name: Customer_Number__KUNNR
+                value: Customer_Number__KUNNR
+        - columnName: Country_Region_Key__LAND1
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Key__LAND1}
+            alias:
+              - name: Country_Region_Key__LAND1
+                value: Country_Region_Key__LAND1
+        - columnName: Name__NAME1
+          type: NONE
+          expression:
+            expressionStatement: ${Name__NAME1}
+            alias:
+              - name: Name__NAME1
+                value: Name__NAME1
+        - columnName: Name_2__NAME2
+          type: NONE
+          expression:
+            expressionStatement: ${Name_2__NAME2}
+            alias:
+              - name: Name_2__NAME2
+                value: Name_2__NAME2
+        - columnName: City__ORT01
+          type: NONE
+          expression:
+            expressionStatement: ${City__ORT01}
+            alias:
+              - name: City__ORT01
+                value: City__ORT01
+        - columnName: Postal_Code__PSTLZ
+          type: NONE
+          expression:
+            expressionStatement: ${Postal_Code__PSTLZ}
+            alias:
+              - name: Postal_Code__PSTLZ
+                value: Postal_Code__PSTLZ
+        - columnName: Region_State_Province_County__REGIO
+          type: NONE
+          expression:
+            expressionStatement: ${Region_State_Province_County__REGIO}
+            alias:
+              - name: Region_State_Province_County__REGIO
+                value: Region_State_Province_County__REGIO
+        - columnName: Sort_field__SORTL
+          type: NONE
+          expression:
+            expressionStatement: ${Sort_field__SORTL}
+            alias:
+              - name: Sort_field__SORTL
+                value: Sort_field__SORTL
+        - columnName: Street_and_House_Number__STRAS
+          type: NONE
+          expression:
+            expressionStatement: ${Street_and_House_Number__STRAS}
+            alias:
+              - name: Street_and_House_Number__STRAS
+                value: Street_and_House_Number__STRAS
+        - columnName: First_telephone_number__TELF1
+          type: NONE
+          expression:
+            expressionStatement: ${First_telephone_number__TELF1}
+            alias:
+              - name: First_telephone_number__TELF1
+                value: First_telephone_number__TELF1
+        - columnName: Fax_Number__TELFX
+          type: NONE
+          expression:
+            expressionStatement: ${Fax_Number__TELFX}
+            alias:
+              - name: Fax_Number__TELFX
+                value: Fax_Number__TELFX
+        - columnName: Indicator_Is_the_account_a_one_time_account__XCPDK
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Is_the_account_a_one_time_account__XCPDK}
+            alias:
+              - name: Indicator_Is_the_account_a_one_time_account__XCPDK
+                value: Indicator_Is_the_account_a_one_time_account__XCPDK
+        - columnName: Address__ADRNR
+          type: NONE
+          expression:
+            expressionStatement: ${Address__ADRNR}
+            alias:
+              - name: Address__ADRNR
+                value: Address__ADRNR
+        - columnName: Search_term_for_matchcode_search__MCOD1
+          type: NONE
+          expression:
+            expressionStatement: ${Search_term_for_matchcode_search__MCOD1}
+            alias:
+              - name: Search_term_for_matchcode_search__MCOD1
+                value: Search_term_for_matchcode_search__MCOD1
+        - columnName: Search_Term_for_Matchcode_Search__MCOD2
+          type: NONE
+          expression:
+            expressionStatement: ${Search_Term_for_Matchcode_Search__MCOD2}
+            alias:
+              - name: Search_Term_for_Matchcode_Search__MCOD2
+                value: Search_Term_for_Matchcode_Search__MCOD2
+        - columnName: Search_term_for_matchcode_search__MCOD3
+          type: NONE
+          expression:
+            expressionStatement: ${Search_term_for_matchcode_search__MCOD3}
+            alias:
+              - name: Search_term_for_matchcode_search__MCOD3
+                value: Search_term_for_matchcode_search__MCOD3
+        - columnName: Title__ANRED
+          type: NONE
+          expression:
+            expressionStatement: ${Title__ANRED}
+            alias:
+              - name: Title__ANRED
+                value: Title__ANRED
+        - columnName: Customer_Blocked_for_Orders__AUFSD
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Blocked_for_Orders__AUFSD}
+            alias:
+              - name: Customer_Blocked_for_Orders__AUFSD
+                value: Customer_Blocked_for_Orders__AUFSD
+        - columnName: Express_train_station__BAHNE
+          type: NONE
+          expression:
+            expressionStatement: ${Express_train_station__BAHNE}
+            alias:
+              - name: Express_train_station__BAHNE
+                value: Express_train_station__BAHNE
+        - columnName: Train_station__BAHNS
+          type: NONE
+          expression:
+            expressionStatement: ${Train_station__BAHNS}
+            alias:
+              - name: Train_station__BAHNS
+                value: Train_station__BAHNS
+        - columnName: International_location_number_part_1__BBBNR
+          type: NONE
+          expression:
+            expressionStatement: ${International_location_number_part_1__BBBNR}
+            alias:
+              - name: International_location_number_part_1__BBBNR
+                value: International_location_number_part_1__BBBNR
+        - columnName: International_location_number_Part_2__BBSNR
+          type: NONE
+          expression:
+            expressionStatement: ${International_location_number_Part_2__BBSNR}
+            alias:
+              - name: International_location_number_Part_2__BBSNR
+                value: International_location_number_Part_2__BBSNR
+        - columnName: Authorization_Group__BEGRU
+          type: NONE
+          expression:
+            expressionStatement: ${Authorization_Group__BEGRU}
+            alias:
+              - name: Authorization_Group__BEGRU
+                value: Authorization_Group__BEGRU
+        - columnName: Industry_key__BRSCH
+          type: NONE
+          expression:
+            expressionStatement: ${Industry_key__BRSCH}
+            alias:
+              - name: Industry_key__BRSCH
+                value: Industry_key__BRSCH
+        - columnName: Check_digit_for_the_international_location_number__BUBKZ
+          type: NONE
+          expression:
+            expressionStatement: ${Check_digit_for_the_international_location_number__BUBKZ}
+            alias:
+              - name: Check_digit_for_the_international_location_number__BUBKZ
+                value: Check_digit_for_the_international_location_number__BUBKZ
+        - columnName: Data_communication_line_no__DATLT
+          type: NONE
+          expression:
+            expressionStatement: ${Data_communication_line_no__DATLT}
+            alias:
+              - name: Data_communication_line_no__DATLT
+                value: Data_communication_line_no__DATLT
+        - columnName: Record_Created_On__ERDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Record_Created_On__ERDAT}
+            alias:
+              - name: Record_Created_On__ERDAT
+                value: Record_Created_On__ERDAT
+        - columnName: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+          type: NONE
+          expression:
+            expressionStatement: ${Name_of_Person_Responsible_for_Creating_the_Object__ERNAM}
+            alias:
+              - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+                value: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
+        - columnName: Indicator_Unloading_points_exist__EXABL
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Unloading_points_exist__EXABL}
+            alias:
+              - name: Indicator_Unloading_points_exist__EXABL
+                value: Indicator_Unloading_points_exist__EXABL
+        - columnName: Central_billing_block_for_customer__FAKSD
+          type: NONE
+          expression:
+            expressionStatement: ${Central_billing_block_for_customer__FAKSD}
+            alias:
+              - name: Central_billing_block_for_customer__FAKSD
+                value: Central_billing_block_for_customer__FAKSD
+        - columnName: Account_number_of_the_master_record_with_the_fiscal_address__FISKN
+          type: NONE
+          expression:
+            expressionStatement: ${Account_number_of_the_master_record_with_the_fiscal_address__FISKN}
+            alias:
+              - name: Account_number_of_the_master_record_with_the_fiscal_address__FISKN
+                value: Account_number_of_the_master_record_with_the_fiscal_address__FISKN
+        - columnName: Working_Time_Calendar__KNAZK
+          type: NONE
+          expression:
+            expressionStatement: ${Working_Time_Calendar__KNAZK}
+            alias:
+              - name: Working_Time_Calendar__KNAZK
+                value: Working_Time_Calendar__KNAZK
+        - columnName: Account_Number_of_an_Alternative_Payer__KNRZA
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Number_of_an_Alternative_Payer__KNRZA}
+            alias:
+              - name: Account_Number_of_an_Alternative_Payer__KNRZA
+                value: Account_Number_of_an_Alternative_Payer__KNRZA
+        - columnName: Group_key__KONZS
+          type: NONE
+          expression:
+            expressionStatement: ${Group_key__KONZS}
+            alias:
+              - name: Group_key__KONZS
+                value: Group_key__KONZS
+        - columnName: Customer_Account_Group__KTOKD
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Account_Group__KTOKD}
+            alias:
+              - name: Customer_Account_Group__KTOKD
+                value: Customer_Account_Group__KTOKD
+        - columnName: Customer_Classification__KUKLA
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Classification__KUKLA}
+            alias:
+              - name: Customer_Classification__KUKLA
+                value: Customer_Classification__KUKLA
+        - columnName: Account_Number_of_Supplier__LIFNR
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Number_of_Supplier__LIFNR}
+            alias:
+              - name: Account_Number_of_Supplier__LIFNR
+                value: Account_Number_of_Supplier__LIFNR
+        - columnName: Central_delivery_block_for_the_customer__LIFSD
+          type: NONE
+          expression:
+            expressionStatement: ${Central_delivery_block_for_the_customer__LIFSD}
+            alias:
+              - name: Central_delivery_block_for_the_customer__LIFSD
+                value: Central_delivery_block_for_the_customer__LIFSD
+        - columnName: City_Coordinates__LOCCO
+          type: NONE
+          expression:
+            expressionStatement: ${City_Coordinates__LOCCO}
+            alias:
+              - name: City_Coordinates__LOCCO
+                value: City_Coordinates__LOCCO
+        - columnName: Deletion_Indicator__LOEVM
+          type: NONE
+          expression:
+            expressionStatement: ${Deletion_Indicator__LOEVM}
+            alias:
+              - name: Deletion_Indicator__LOEVM
+                value: Deletion_Indicator__LOEVM
+        - columnName: Name_3__NAME3
+          type: NONE
+          expression:
+            expressionStatement: ${Name_3__NAME3}
+            alias:
+              - name: Name_3__NAME3
+                value: Name_3__NAME3
+        - columnName: Name__NAME4
+          type: NONE
+          expression:
+            expressionStatement: ${Name__NAME4}
+            alias:
+              - name: Name__NAME4
+                value: Name__NAME4
+        - columnName: Nielsen_ID__NIELS
+          type: NONE
+          expression:
+            expressionStatement: ${Nielsen_ID__NIELS}
+            alias:
+              - name: Nielsen_ID__NIELS
+                value: Nielsen_ID__NIELS
+        - columnName: District__ORT02
+          type: NONE
+          expression:
+            expressionStatement: ${District__ORT02}
+            alias:
+              - name: District__ORT02
+                value: District__ORT02
+        - columnName: PO_Box__PFACH
+          type: NONE
+          expression:
+            expressionStatement: ${PO_Box__PFACH}
+            alias:
+              - name: PO_Box__PFACH
+                value: PO_Box__PFACH
+        - columnName: PO_Box_Postal_Code__PSTL2
+          type: NONE
+          expression:
+            expressionStatement: ${PO_Box_Postal_Code__PSTL2}
+            alias:
+              - name: PO_Box_Postal_Code__PSTL2
+                value: PO_Box_Postal_Code__PSTL2
+        - columnName: County_Code__COUNC
+          type: NONE
+          expression:
+            expressionStatement: ${County_Code__COUNC}
+            alias:
+              - name: County_Code__COUNC
+                value: County_Code__COUNC
+        - columnName: City_Code__CITYC
+          type: NONE
+          expression:
+            expressionStatement: ${City_Code__CITYC}
+            alias:
+              - name: City_Code__CITYC
+                value: City_Code__CITYC
+        - columnName: Regional_market__RPMKR
+          type: NONE
+          expression:
+            expressionStatement: ${Regional_market__RPMKR}
+            alias:
+              - name: Regional_market__RPMKR
+                value: Regional_market__RPMKR
+        - columnName: Physical_Inventory_Blocking_Indicator__SPERR
+          type: NONE
+          expression:
+            expressionStatement: ${Physical_Inventory_Blocking_Indicator__SPERR}
+            alias:
+              - name: Physical_Inventory_Blocking_Indicator__SPERR
+                value: Physical_Inventory_Blocking_Indicator__SPERR
+        - columnName: Language_Key__SPRAS
+          type: NONE
+          expression:
+            expressionStatement: ${Language_Key__SPRAS}
+            alias:
+              - name: Language_Key__SPRAS
+                value: Language_Key__SPRAS
+        - columnName: Tax_Number_1__STCD1
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_1__STCD1}
+            alias:
+              - name: Tax_Number_1__STCD1
+                value: Tax_Number_1__STCD1
+        - columnName: Tax_Number_2__STCD2
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_2__STCD2}
+            alias:
+              - name: Tax_Number_2__STCD2
+                value: Tax_Number_2__STCD2
+        - columnName: Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA}
+            alias:
+              - name: Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA
+                value: Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA
+        - columnName: Liable_for_VAT__STKZU
+          type: NONE
+          expression:
+            expressionStatement: ${Liable_for_VAT__STKZU}
+            alias:
+              - name: Liable_for_VAT__STKZU
+                value: Liable_for_VAT__STKZU
+        - columnName: Telebox_number__TELBX
+          type: NONE
+          expression:
+            expressionStatement: ${Telebox_number__TELBX}
+            alias:
+              - name: Telebox_number__TELBX
+                value: Telebox_number__TELBX
+        - columnName: Second_telephone_number__TELF2
+          type: NONE
+          expression:
+            expressionStatement: ${Second_telephone_number__TELF2}
+            alias:
+              - name: Second_telephone_number__TELF2
+                value: Second_telephone_number__TELF2
+        - columnName: Teletex_number__TELTX
+          type: NONE
+          expression:
+            expressionStatement: ${Teletex_number__TELTX}
+            alias:
+              - name: Teletex_number__TELTX
+                value: Teletex_number__TELTX
+        - columnName: Telex_number__TELX1
+          type: NONE
+          expression:
+            expressionStatement: ${Telex_number__TELX1}
+            alias:
+              - name: Telex_number__TELX1
+                value: Telex_number__TELX1
+        - columnName: Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE
+          type: NONE
+          expression:
+            expressionStatement: ${Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE}
+            alias:
+              - name: Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE
+                value: Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE
+        - columnName: Indicator_Alternative_Payee_in_Document_Allowed__XZEMP
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Alternative_Payee_in_Document_Allowed__XZEMP}
+            alias:
+              - name: Indicator_Alternative_Payee_in_Document_Allowed__XZEMP
+                value: Indicator_Alternative_Payee_in_Document_Allowed__XZEMP
+        - columnName: Company_ID__VBUND
+          type: NONE
+          expression:
+            expressionStatement: ${Company_ID__VBUND}
+            alias:
+              - name: Company_ID__VBUND
+                value: Company_ID__VBUND
+        - columnName: VAT_Registration_Number__STCEG
+          type: NONE
+          expression:
+            expressionStatement: ${VAT_Registration_Number__STCEG}
+            alias:
+              - name: VAT_Registration_Number__STCEG
+                value: VAT_Registration_Number__STCEG
+        - columnName: Indicator_Competitor__DEAR1
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Competitor__DEAR1}
+            alias:
+              - name: Indicator_Competitor__DEAR1
+                value: Indicator_Competitor__DEAR1
+        - columnName: Indicator_Sales_partner__DEAR2
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Sales_partner__DEAR2}
+            alias:
+              - name: Indicator_Sales_partner__DEAR2
+                value: Indicator_Sales_partner__DEAR2
+        - columnName: Indicator_Sales_prospect__DEAR3
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Sales_prospect__DEAR3}
+            alias:
+              - name: Indicator_Sales_prospect__DEAR3
+                value: Indicator_Sales_prospect__DEAR3
+        - columnName: Indicator_for_customer_type_4__DEAR4
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_customer_type_4__DEAR4}
+            alias:
+              - name: Indicator_for_customer_type_4__DEAR4
+                value: Indicator_for_customer_type_4__DEAR4
+        - columnName: ID_for_default_sold_to_party__DEAR5
+          type: NONE
+          expression:
+            expressionStatement: ${ID_for_default_sold_to_party__DEAR5}
+            alias:
+              - name: ID_for_default_sold_to_party__DEAR5
+                value: ID_for_default_sold_to_party__DEAR5
+        - columnName: Legal_status__GFORM
+          type: NONE
+          expression:
+            expressionStatement: ${Legal_status__GFORM}
+            alias:
+              - name: Legal_status__GFORM
+                value: Legal_status__GFORM
+        - columnName: Industry_code_1__BRAN1
+          type: NONE
+          expression:
+            expressionStatement: ${Industry_code_1__BRAN1}
+            alias:
+              - name: Industry_code_1__BRAN1
+                value: Industry_code_1__BRAN1
+        - columnName: Industry_code_2__BRAN2
+          type: NONE
+          expression:
+            expressionStatement: ${Industry_code_2__BRAN2}
+            alias:
+              - name: Industry_code_2__BRAN2
+                value: Industry_code_2__BRAN2
+        - columnName: Industry_code_3__BRAN3
+          type: NONE
+          expression:
+            expressionStatement: ${Industry_code_3__BRAN3}
+            alias:
+              - name: Industry_code_3__BRAN3
+                value: Industry_code_3__BRAN3
+        - columnName: Industry_code_4__BRAN4
+          type: NONE
+          expression:
+            expressionStatement: ${Industry_code_4__BRAN4}
+            alias:
+              - name: Industry_code_4__BRAN4
+                value: Industry_code_4__BRAN4
+        - columnName: Industry_code_5__BRAN5
+          type: NONE
+          expression:
+            expressionStatement: ${Industry_code_5__BRAN5}
+            alias:
+              - name: Industry_code_5__BRAN5
+                value: Industry_code_5__BRAN5
+        - columnName: Initial_contact__EKONT
+          type: NONE
+          expression:
+            expressionStatement: ${Initial_contact__EKONT}
+            alias:
+              - name: Initial_contact__EKONT
+                value: Initial_contact__EKONT
+        - columnName: Annual_sales__UMSAT
+          type: NONE
+          expression:
+            expressionStatement: ${Annual_sales__UMSAT}
+            alias:
+              - name: Annual_sales__UMSAT
+                value: Annual_sales__UMSAT
+        - columnName: Year_For_Which_Sales_are_Given__UMJAH
+          type: NONE
+          expression:
+            expressionStatement: ${Year_For_Which_Sales_are_Given__UMJAH}
+            alias:
+              - name: Year_For_Which_Sales_are_Given__UMJAH
+                value: Year_For_Which_Sales_are_Given__UMJAH
+        - columnName: Currency_of_sales_figure__UWAER
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_of_sales_figure__UWAER}
+            alias:
+              - name: Currency_of_sales_figure__UWAER
+                value: Currency_of_sales_figure__UWAER
+        - columnName: Yearly_number_of_employees__JMZAH
+          type: NONE
+          expression:
+            expressionStatement: ${Yearly_number_of_employees__JMZAH}
+            alias:
+              - name: Yearly_number_of_employees__JMZAH
+                value: Yearly_number_of_employees__JMZAH
+        - columnName: Year_for_which_the_number_of_employees_is_given__JMJAH
+          type: NONE
+          expression:
+            expressionStatement: ${Year_for_which_the_number_of_employees_is_given__JMJAH}
+            alias:
+              - name: Year_for_which_the_number_of_employees_is_given__JMJAH
+                value: Year_for_which_the_number_of_employees_is_given__JMJAH
+        - columnName: Attribute_1__KATR1
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_1__KATR1}
+            alias:
+              - name: Attribute_1__KATR1
+                value: Attribute_1__KATR1
+        - columnName: Attribute_2__KATR2
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_2__KATR2}
+            alias:
+              - name: Attribute_2__KATR2
+                value: Attribute_2__KATR2
+        - columnName: Attribute_3__KATR3
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_3__KATR3}
+            alias:
+              - name: Attribute_3__KATR3
+                value: Attribute_3__KATR3
+        - columnName: Attribute_4__KATR4
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_4__KATR4}
+            alias:
+              - name: Attribute_4__KATR4
+                value: Attribute_4__KATR4
+        - columnName: Attribute_5__KATR5
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_5__KATR5}
+            alias:
+              - name: Attribute_5__KATR5
+                value: Attribute_5__KATR5
+        - columnName: Attribute_6__KATR6
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_6__KATR6}
+            alias:
+              - name: Attribute_6__KATR6
+                value: Attribute_6__KATR6
+        - columnName: Attribute_7__KATR7
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_7__KATR7}
+            alias:
+              - name: Attribute_7__KATR7
+                value: Attribute_7__KATR7
+        - columnName: Attribute_8__KATR8
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_8__KATR8}
+            alias:
+              - name: Attribute_8__KATR8
+                value: Attribute_8__KATR8
+        - columnName: Attribute_9__KATR9
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_9__KATR9}
+            alias:
+              - name: Attribute_9__KATR9
+                value: Attribute_9__KATR9
+        - columnName: Attribute_10__KATR10
+          type: NONE
+          expression:
+            expressionStatement: ${Attribute_10__KATR10}
+            alias:
+              - name: Attribute_10__KATR10
+                value: Attribute_10__KATR10
+        - columnName: Natural_Person__STKZN
+          type: NONE
+          expression:
+            expressionStatement: ${Natural_Person__STKZN}
+            alias:
+              - name: Natural_Person__STKZN
+                value: Natural_Person__STKZN
+        - columnName: Annual_sales__UMSA1
+          type: NONE
+          expression:
+            expressionStatement: ${Annual_sales__UMSA1}
+            alias:
+              - name: Annual_sales__UMSA1
+                value: Annual_sales__UMSA1
+        - columnName: Tax_Jurisdiction__TXJCD
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Jurisdiction__TXJCD}
+            alias:
+              - name: Tax_Jurisdiction__TXJCD
+                value: Tax_Jurisdiction__TXJCD
+        - columnName: Fiscal_Year_Variant__PERIV
+          type: NONE
+          expression:
+            expressionStatement: ${Fiscal_Year_Variant__PERIV}
+            alias:
+              - name: Fiscal_Year_Variant__PERIV
+                value: Fiscal_Year_Variant__PERIV
+        - columnName: Usage_Indicator__ABRVW
+          type: NONE
+          expression:
+            expressionStatement: ${Usage_Indicator__ABRVW}
+            alias:
+              - name: Usage_Indicator__ABRVW
+                value: Usage_Indicator__ABRVW
+        - columnName: Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI
+          type: NONE
+          expression:
+            expressionStatement: ${Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI}
+            alias:
+              - name: Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI
+                value: Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI
+        - columnName: Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI
+          type: NONE
+          expression:
+            expressionStatement: ${Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI}
+            alias:
+              - name: Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI
+                value: Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI
+        - columnName: Reference_Account_Group_for_One_Time_Account_Customer__KTOCD
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_Account_Group_for_One_Time_Account_Customer__KTOCD}
+            alias:
+              - name: Reference_Account_Group_for_One_Time_Account_Customer__KTOCD
+                value: Reference_Account_Group_for_One_Time_Account_Customer__KTOCD
+        - columnName: PO_Box_city__PFORT
+          type: NONE
+          expression:
+            expressionStatement: ${PO_Box_city__PFORT}
+            alias:
+              - name: PO_Box_city__PFORT
+                value: PO_Box_city__PFORT
+        - columnName: Plant__WERKS
+          type: NONE
+          expression:
+            expressionStatement: ${Plant__WERKS}
+            alias:
+              - name: Plant__WERKS
+                value: Plant__WERKS
+        - columnName: Recipient_Code_for_Data_Medium_Exchange__DTAMS
+          type: NONE
+          expression:
+            expressionStatement: ${Recipient_Code_for_Data_Medium_Exchange__DTAMS}
+            alias:
+              - name: Recipient_Code_for_Data_Medium_Exchange__DTAMS
+                value: Recipient_Code_for_Data_Medium_Exchange__DTAMS
+        - columnName: Instruction_Key_for_Data_Medium_Exchange__DTAWS
+          type: NONE
+          expression:
+            expressionStatement: ${Instruction_Key_for_Data_Medium_Exchange__DTAWS}
+            alias:
+              - name: Instruction_Key_for_Data_Medium_Exchange__DTAWS
+                value: Instruction_Key_for_Data_Medium_Exchange__DTAWS
+        - columnName: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+          type: NONE
+          expression:
+            expressionStatement: ${DUEVO_Decision_Field_for_Annual_Notification__DUEFL}
+            alias:
+              - name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+                value: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+        - columnName: Assignment_to_Hierarchy__HZUOR
+          type: NONE
+          expression:
+            expressionStatement: ${Assignment_to_Hierarchy__HZUOR}
+            alias:
+              - name: Assignment_to_Hierarchy__HZUOR
+                value: Assignment_to_Hierarchy__HZUOR
+        - columnName: Payment_Block__SPERZ
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_Block__SPERZ}
+            alias:
+              - name: Payment_Block__SPERZ
+                value: Payment_Block__SPERZ
+        - columnName: IS_R_Labeling_customer_plant_group__ETIKG
+          type: NONE
+          expression:
+            expressionStatement: ${IS_R_Labeling_customer_plant_group__ETIKG}
+            alias:
+              - name: IS_R_Labeling_customer_plant_group__ETIKG
+                value: IS_R_Labeling_customer_plant_group__ETIKG
+        - columnName: ID_for_mainly_non_military_use__CIVVE
+          type: NONE
+          expression:
+            expressionStatement: ${ID_for_mainly_non_military_use__CIVVE}
+            alias:
+              - name: ID_for_mainly_non_military_use__CIVVE
+                value: ID_for_mainly_non_military_use__CIVVE
+        - columnName: ID_for_mainly_military_use__MILVE
+          type: NONE
+          expression:
+            expressionStatement: ${ID_for_mainly_military_use__MILVE}
+            alias:
+              - name: ID_for_mainly_military_use__MILVE
+                value: ID_for_mainly_military_use__MILVE
+        - columnName: Customer_condition_group_1__KDKG1
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_condition_group_1__KDKG1}
+            alias:
+              - name: Customer_condition_group_1__KDKG1
+                value: Customer_condition_group_1__KDKG1
+        - columnName: Customer_condition_group_2__KDKG2
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_condition_group_2__KDKG2}
+            alias:
+              - name: Customer_condition_group_2__KDKG2
+                value: Customer_condition_group_2__KDKG2
+        - columnName: Customer_condition_group_3__KDKG3
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_condition_group_3__KDKG3}
+            alias:
+              - name: Customer_condition_group_3__KDKG3
+                value: Customer_condition_group_3__KDKG3
+        - columnName: Customer_condition_group_4__KDKG4
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_condition_group_4__KDKG4}
+            alias:
+              - name: Customer_condition_group_4__KDKG4
+                value: Customer_condition_group_4__KDKG4
+        - columnName: Customer_condition_group_5__KDKG5
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_condition_group_5__KDKG5}
+            alias:
+              - name: Customer_condition_group_5__KDKG5
+                value: Customer_condition_group_5__KDKG5
+        - columnName: Indicator_Alternative_payer_using_account_number__XKNZA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Alternative_payer_using_account_number__XKNZA}
+            alias:
+              - name: Indicator_Alternative_payer_using_account_number__XKNZA
+                value: Indicator_Alternative_payer_using_account_number__XKNZA
+        - columnName: LIS_internal_use_of_update_groups__FITYP
+          type: NONE
+          expression:
+            expressionStatement: ${LIS_internal_use_of_update_groups__FITYP}
+            alias:
+              - name: LIS_internal_use_of_update_groups__FITYP
+                value: LIS_internal_use_of_update_groups__FITYP
+        - columnName: Tax_Number_Type__STCDT
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_Type__STCDT}
+            alias:
+              - name: Tax_Number_Type__STCDT
+                value: Tax_Number_Type__STCDT
+        - columnName: Tax_Number_3__STCD3
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_3__STCD3}
+            alias:
+              - name: Tax_Number_3__STCD3
+                value: Tax_Number_3__STCD3
+        - columnName: Tax_Number_4__STCD4
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_4__STCD4}
+            alias:
+              - name: Tax_Number_4__STCD4
+                value: Tax_Number_4__STCD4
+        - columnName: Tax_Number_5__STCD5
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_5__STCD5}
+            alias:
+              - name: Tax_Number_5__STCD5
+                value: Tax_Number_5__STCD5
+        - columnName: Customer_is_ICMS_exempt__XICMS
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_is_ICMS_exempt__XICMS}
+            alias:
+              - name: Customer_is_ICMS_exempt__XICMS
+                value: Customer_is_ICMS_exempt__XICMS
+        - columnName: Customer_is_IPI_exempt__XXIPI
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_is_IPI_exempt__XXIPI}
+            alias:
+              - name: Customer_is_IPI_exempt__XXIPI
+                value: Customer_is_IPI_exempt__XXIPI
+        - columnName: Customers_CFOP_category__CFOPC
+          type: NONE
+          expression:
+            expressionStatement: ${Customers_CFOP_category__CFOPC}
+            alias:
+              - name: Customers_CFOP_category__CFOPC
+                value: Customers_CFOP_category__CFOPC
+        - columnName: Tax_law_ICMS__TXLW1
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_law_ICMS__TXLW1}
+            alias:
+              - name: Tax_law_ICMS__TXLW1
+                value: Tax_law_ICMS__TXLW1
+        - columnName: Tax_law_IPI__TXLW2
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_law_IPI__TXLW2}
+            alias:
+              - name: Tax_law_IPI__TXLW2
+                value: Tax_law_IPI__TXLW2
+        - columnName: Indicator_for_biochemical_warfare_for_legal_control__CCC01
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_biochemical_warfare_for_legal_control__CCC01}
+            alias:
+              - name: Indicator_for_biochemical_warfare_for_legal_control__CCC01
+                value: Indicator_for_biochemical_warfare_for_legal_control__CCC01
+        - columnName: Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02}
+            alias:
+              - name: Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02
+                value: Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02
+        - columnName: Indicator_for_national_security_for_legal_control__CCC03
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_national_security_for_legal_control__CCC03}
+            alias:
+              - name: Indicator_for_national_security_for_legal_control__CCC03
+                value: Indicator_for_national_security_for_legal_control__CCC03
+        - columnName: Indicator_for_missile_technology_for_legal_control__CCC04
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_missile_technology_for_legal_control__CCC04}
+            alias:
+              - name: Indicator_for_missile_technology_for_legal_control__CCC04
+                value: Indicator_for_missile_technology_for_legal_control__CCC04
+        - columnName: Central_sales_block_for_customer__CASSD
+          type: NONE
+          expression:
+            expressionStatement: ${Central_sales_block_for_customer__CASSD}
+            alias:
+              - name: Central_sales_block_for_customer__CASSD
+                value: Central_sales_block_for_customer__CASSD
+        - columnName: Uniform_resource_locator__KNURL
+          type: NONE
+          expression:
+            expressionStatement: ${Uniform_resource_locator__KNURL}
+            alias:
+              - name: Uniform_resource_locator__KNURL
+                value: Uniform_resource_locator__KNURL
+        - columnName: Name_of_Representative__J_1KFREPRE
+          type: NONE
+          expression:
+            expressionStatement: ${Name_of_Representative__J_1KFREPRE}
+            alias:
+              - name: Name_of_Representative__J_1KFREPRE
+                value: Name_of_Representative__J_1KFREPRE
+        - columnName: Type_of_Business__J_1KFTBUS
+          type: NONE
+          expression:
+            expressionStatement: ${Type_of_Business__J_1KFTBUS}
+            alias:
+              - name: Type_of_Business__J_1KFTBUS
+                value: Type_of_Business__J_1KFTBUS
+        - columnName: Type_of_Industry__J_1KFTIND
+          type: NONE
+          expression:
+            expressionStatement: ${Type_of_Industry__J_1KFTIND}
+            alias:
+              - name: Type_of_Industry__J_1KFTIND
+                value: Type_of_Industry__J_1KFTIND
+        - columnName: Status_of_Change_Authorization_Central__CONFS
+          type: NONE
+          expression:
+            expressionStatement: ${Status_of_Change_Authorization_Central__CONFS}
+            alias:
+              - name: Status_of_Change_Authorization_Central__CONFS
+                value: Status_of_Change_Authorization_Central__CONFS
+        - columnName: Date_on_which_object_was_last_changed__UPDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Date_on_which_object_was_last_changed__UPDAT}
+            alias:
+              - name: Date_on_which_object_was_last_changed__UPDAT
+                value: Date_on_which_object_was_last_changed__UPDAT
+        - columnName: Last_changed_at__UPTIM
+          type: NONE
+          expression:
+            expressionStatement: ${Last_changed_at__UPTIM}
+            alias:
+              - name: Last_changed_at__UPTIM
+                value: Last_changed_at__UPTIM
+        - columnName: Component_from_configuration_can_no_longer_be_deleted__NODEL
+          type: NONE
+          expression:
+            expressionStatement: ${Component_from_configuration_can_no_longer_be_deleted__NODEL}
+            alias:
+              - name: Component_from_configuration_can_no_longer_be_deleted__NODEL
+                value: Component_from_configuration_can_no_longer_be_deleted__NODEL
+        - columnName: Indicator_Consumer__DEAR6
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Consumer__DEAR6}
+            alias:
+              - name: Indicator_Consumer__DEAR6
+                value: Indicator_Consumer__DEAR6
+        - columnName: Business_Purpose_Completed_Flag__CVP_XBLCK
+          type: NONE
+          expression:
+            expressionStatement: ${Business_Purpose_Completed_Flag__CVP_XBLCK}
+            alias:
+              - name: Business_Purpose_Completed_Flag__CVP_XBLCK
+                value: Business_Purpose_Completed_Flag__CVP_XBLCK
+        - columnName: Suframa_Code__SUFRAMA
+          type: NONE
+          expression:
+            expressionStatement: ${Suframa_Code__SUFRAMA}
+            alias:
+              - name: Suframa_Code__SUFRAMA
+                value: Suframa_Code__SUFRAMA
+        - columnName: RG_Number__RG
+          type: NONE
+          expression:
+            expressionStatement: ${RG_Number__RG}
+            alias:
+              - name: RG_Number__RG
+                value: RG_Number__RG
+        - columnName: Issued_by__EXP
+          type: NONE
+          expression:
+            expressionStatement: ${Issued_by__EXP}
+            alias:
+              - name: Issued_by__EXP
+                value: Issued_by__EXP
+        - columnName: State__UF
+          type: NONE
+          expression:
+            expressionStatement: ${State__UF}
+            alias:
+              - name: State__UF
+                value: State__UF
+        - columnName: RG_Issuing_Date__RGDATE
+          type: NONE
+          expression:
+            expressionStatement: ${RG_Issuing_Date__RGDATE}
+            alias:
+              - name: RG_Issuing_Date__RGDATE
+                value: RG_Issuing_Date__RGDATE
+        - columnName: RIC_Number__RIC
+          type: NONE
+          expression:
+            expressionStatement: ${RIC_Number__RIC}
+            alias:
+              - name: RIC_Number__RIC
+                value: RIC_Number__RIC
+        - columnName: Foreign_National_Registration__RNE
+          type: NONE
+          expression:
+            expressionStatement: ${Foreign_National_Registration__RNE}
+            alias:
+              - name: Foreign_National_Registration__RNE
+                value: Foreign_National_Registration__RNE
+        - columnName: RNE_Issuing_Date__RNEDATE
+          type: NONE
+          expression:
+            expressionStatement: ${RNE_Issuing_Date__RNEDATE}
+            alias:
+              - name: RNE_Issuing_Date__RNEDATE
+                value: RNE_Issuing_Date__RNEDATE
+        - columnName: CNAE__CNAE
+          type: NONE
+          expression:
+            expressionStatement: ${CNAE__CNAE}
+            alias:
+              - name: CNAE__CNAE
+                value: CNAE__CNAE
+        - columnName: Legal_Nature__LEGALNAT
+          type: NONE
+          expression:
+            expressionStatement: ${Legal_Nature__LEGALNAT}
+            alias:
+              - name: Legal_Nature__LEGALNAT
+                value: Legal_Nature__LEGALNAT
+        - columnName: CRT_Number__CRTN
+          type: NONE
+          expression:
+            expressionStatement: ${CRT_Number__CRTN}
+            alias:
+              - name: CRT_Number__CRTN
+                value: CRT_Number__CRTN
+        - columnName: ICMS_Taxpayer__ICMSTAXPAY
+          type: NONE
+          expression:
+            expressionStatement: ${ICMS_Taxpayer__ICMSTAXPAY}
+            alias:
+              - name: ICMS_Taxpayer__ICMSTAXPAY
+                value: ICMS_Taxpayer__ICMSTAXPAY
+        - columnName: Type_of_Industry__INDTYP
+          type: NONE
+          expression:
+            expressionStatement: ${Type_of_Industry__INDTYP}
+            alias:
+              - name: Type_of_Industry__INDTYP
+                value: Type_of_Industry__INDTYP
+        - columnName: Tax_Declaration_Type__TDT
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Declaration_Type__TDT}
+            alias:
+              - name: Tax_Declaration_Type__TDT
+                value: Tax_Declaration_Type__TDT
+        - columnName: Company_Size__COMSIZE
+          type: NONE
+          expression:
+            expressionStatement: ${Company_Size__COMSIZE}
+            alias:
+              - name: Company_Size__COMSIZE
+                value: Company_Size__COMSIZE
+        - columnName: Declaration_Regimen_for_PIS_COFINS__DECREGPC
+          type: NONE
+          expression:
+            expressionStatement: ${Declaration_Regimen_for_PIS_COFINS__DECREGPC}
+            alias:
+              - name: Declaration_Regimen_for_PIS_COFINS__DECREGPC
+                value: Declaration_Regimen_for_PIS_COFINS__DECREGPC
+        - columnName: data_element_for_customer__KNA1_EEW_CUST
+          type: NONE
+          expression:
+            expressionStatement: ${data_element_for_customer__KNA1_EEW_CUST}
+            alias:
+              - name: data_element_for_customer__KNA1_EEW_CUST
+                value: data_element_for_customer__KNA1_EEW_CUST
+        - columnName: Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT
+          type: NONE
+          expression:
+            expressionStatement: ${Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT}
+            alias:
+              - name: Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT
+                value: Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT
+        - columnName: Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL
+          type: NONE
+          expression:
+            expressionStatement: ${Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL}
+            alias:
+              - name: Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL
+                value: Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL
+        - columnName: Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT}
+            alias:
+              - name: Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT
+                value: Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT
+        - columnName: Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL
+          type: NONE
+          expression:
+            expressionStatement: ${Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL}
+            alias:
+              - name: Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL
+                value: Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL
+        - columnName: Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR
+          type: NONE
+          expression:
+            expressionStatement: ${Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR}
+            alias:
+              - name: Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR
+                value: Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR
+        - columnName: Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT
+          type: NONE
+          expression:
+            expressionStatement: ${Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT}
+            alias:
+              - name: Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT
+                value: Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT
+        - columnName: Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT
+          type: NONE
+          expression:
+            expressionStatement: ${Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT}
+            alias:
+              - name: Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT
+                value: Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT
+        - columnName: Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE
+          type: NONE
+          expression:
+            expressionStatement: ${Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE}
+            alias:
+              - name: Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE
+                value: Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE
+        - columnName: Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF
+          type: NONE
+          expression:
+            expressionStatement: ${Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF}
+            alias:
+              - name: Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF
+                value: Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF
+        - columnName: Collective_Unloading_Point_for_VSO__VSO_R_DPOINT
+          type: NONE
+          expression:
+            expressionStatement: ${Collective_Unloading_Point_for_VSO__VSO_R_DPOINT}
+            alias:
+              - name: Collective_Unloading_Point_for_VSO__VSO_R_DPOINT
+                value: Collective_Unloading_Point_for_VSO__VSO_R_DPOINT
+        - columnName: Agency_Location_Code__ALC
+          type: NONE
+          expression:
+            expressionStatement: ${Agency_Location_Code__ALC}
+            alias:
+              - name: Agency_Location_Code__ALC
+                value: Agency_Location_Code__ALC
+        - columnName: Payment_Office__PMT_OFFICE
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_Office__PMT_OFFICE}
+            alias:
+              - name: Payment_Office__PMT_OFFICE
+                value: Payment_Office__PMT_OFFICE
+        - columnName: Fee_schedule__FEE_SCHEDULE
+          type: NONE
+          expression:
+            expressionStatement: ${Fee_schedule__FEE_SCHEDULE}
+            alias:
+              - name: Fee_schedule__FEE_SCHEDULE
+                value: Fee_schedule__FEE_SCHEDULE
+        - columnName: DUNS_Number__DUNS
+          type: NONE
+          expression:
+            expressionStatement: ${DUNS_Number__DUNS}
+            alias:
+              - name: DUNS_Number__DUNS
+                value: DUNS_Number__DUNS
+        - columnName: DUNS4__DUNS4
+          type: NONE
+          expression:
+            expressionStatement: ${DUNS4__DUNS4}
+            alias:
+              - name: DUNS4__DUNS4
+                value: DUNS4__DUNS4
+        - columnName: Processor_group__PSOFG
+          type: NONE
+          expression:
+            expressionStatement: ${Processor_group__PSOFG}
+            alias:
+              - name: Processor_group__PSOFG
+                value: Processor_group__PSOFG
+        - columnName: Subledger_acct_preprocessing_procedure__PSOIS
+          type: NONE
+          expression:
+            expressionStatement: ${Subledger_acct_preprocessing_procedure__PSOIS}
+            alias:
+              - name: Subledger_acct_preprocessing_procedure__PSOIS
+                value: Subledger_acct_preprocessing_procedure__PSOIS
+        - columnName: Name_1__PSON1
+          type: NONE
+          expression:
+            expressionStatement: ${Name_1__PSON1}
+            alias:
+              - name: Name_1__PSON1
+                value: Name_1__PSON1
+        - columnName: Name_2__PSON2
+          type: NONE
+          expression:
+            expressionStatement: ${Name_2__PSON2}
+            alias:
+              - name: Name_2__PSON2
+                value: Name_2__PSON2
+        - columnName: Name_3__PSON3
+          type: NONE
+          expression:
+            expressionStatement: ${Name_3__PSON3}
+            alias:
+              - name: Name_3__PSON3
+                value: Name_3__PSON3
+        - columnName: First_Name__PSOVN
+          type: NONE
+          expression:
+            expressionStatement: ${First_Name__PSOVN}
+            alias:
+              - name: First_Name__PSOVN
+                value: First_Name__PSOVN
+        - columnName: Title__PSOTL
+          type: NONE
+          expression:
+            expressionStatement: ${Title__PSOTL}
+            alias:
+              - name: Title__PSOTL
+                value: Title__PSOTL
+        - columnName: House_number_is_no_longer_used_from_Release_46B__PSOHS
+          type: NONE
+          expression:
+            expressionStatement: ${House_number_is_no_longer_used_from_Release_46B__PSOHS}
+            alias:
+              - name: House_number_is_no_longer_used_from_Release_46B__PSOHS
+                value: House_number_is_no_longer_used_from_Release_46B__PSOHS
+        - columnName: Street_No_longer_used_from_Release_46B__PSOST
+          type: NONE
+          expression:
+            expressionStatement: ${Street_No_longer_used_from_Release_46B__PSOST}
+            alias:
+              - name: Street_No_longer_used_from_Release_46B__PSOST
+                value: Street_No_longer_used_from_Release_46B__PSOST
+        - columnName: Description__PSOO1
+          type: NONE
+          expression:
+            expressionStatement: ${Description__PSOO1}
+            alias:
+              - name: Description__PSOO1
+                value: Description__PSOO1
+        - columnName: Description__PSOO2
+          type: NONE
+          expression:
+            expressionStatement: ${Description__PSOO2}
+            alias:
+              - name: Description__PSOO2
+                value: Description__PSOO2
+        - columnName: Description__PSOO3
+          type: NONE
+          expression:
+            expressionStatement: ${Description__PSOO3}
+            alias:
+              - name: Description__PSOO3
+                value: Description__PSOO3
+        - columnName: Description__PSOO4
+          type: NONE
+          expression:
+            expressionStatement: ${Description__PSOO4}
+            alias:
+              - name: Description__PSOO4
+                value: Description__PSOO4
+        - columnName: Description__PSOO5
+          type: NONE
+          expression:
+            expressionStatement: ${Description__PSOO5}
+            alias:
+              - name: Description__PSOO5
+                value: Description__PSOO5
+        - columnName: ECC_Number__J_1IEXCD
+          type: NONE
+          expression:
+            expressionStatement: ${ECC_Number__J_1IEXCD}
+            alias:
+              - name: ECC_Number__J_1IEXCD
+                value: ECC_Number__J_1IEXCD
+        - columnName: Excise_Registration_Number__J_1IEXRN
+          type: NONE
+          expression:
+            expressionStatement: ${Excise_Registration_Number__J_1IEXRN}
+            alias:
+              - name: Excise_Registration_Number__J_1IEXRN
+                value: Excise_Registration_Number__J_1IEXRN
+        - columnName: Excise_Range__J_1IEXRG
+          type: NONE
+          expression:
+            expressionStatement: ${Excise_Range__J_1IEXRG}
+            alias:
+              - name: Excise_Range__J_1IEXRG
+                value: Excise_Range__J_1IEXRG
+        - columnName: Excise_Division__J_1IEXDI
+          type: NONE
+          expression:
+            expressionStatement: ${Excise_Division__J_1IEXDI}
+            alias:
+              - name: Excise_Division__J_1IEXDI
+                value: Excise_Division__J_1IEXDI
+        - columnName: Excise_Commissionerate__J_1IEXCO
+          type: NONE
+          expression:
+            expressionStatement: ${Excise_Commissionerate__J_1IEXCO}
+            alias:
+              - name: Excise_Commissionerate__J_1IEXCO
+                value: Excise_Commissionerate__J_1IEXCO
+        - columnName: Central_Sales_Tax_Number__J_1ICSTNO
+          type: NONE
+          expression:
+            expressionStatement: ${Central_Sales_Tax_Number__J_1ICSTNO}
+            alias:
+              - name: Central_Sales_Tax_Number__J_1ICSTNO
+                value: Central_Sales_Tax_Number__J_1ICSTNO
+        - columnName: Local_Sales_Tax_Number__J_1ILSTNO
+          type: NONE
+          expression:
+            expressionStatement: ${Local_Sales_Tax_Number__J_1ILSTNO}
+            alias:
+              - name: Local_Sales_Tax_Number__J_1ILSTNO
+                value: Local_Sales_Tax_Number__J_1ILSTNO
+        - columnName: Permanent_Account_Number__J_1IPANNO
+          type: NONE
+          expression:
+            expressionStatement: ${Permanent_Account_Number__J_1IPANNO}
+            alias:
+              - name: Permanent_Account_Number__J_1IPANNO
+                value: Permanent_Account_Number__J_1IPANNO
+        - columnName: Excise_tax_indicator_for_customer__J_1IEXCICU
+          type: NONE
+          expression:
+            expressionStatement: ${Excise_tax_indicator_for_customer__J_1IEXCICU}
+            alias:
+              - name: Excise_tax_indicator_for_customer__J_1IEXCICU
+                value: Excise_tax_indicator_for_customer__J_1IEXCICU
+        - columnName: Last_Changed_On__AEDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Last_Changed_On__AEDAT}
+            alias:
+              - name: Last_Changed_On__AEDAT
+                value: Last_Changed_On__AEDAT
+        - columnName: User_Name__USNAM
+          type: NONE
+          expression:
+            expressionStatement: ${User_Name__USNAM}
+            alias:
+              - name: User_Name__USNAM
+                value: User_Name__USNAM
+        - columnName: Service_Tax_Registration_Number__J_1ISERN
+          type: NONE
+          expression:
+            expressionStatement: ${Service_Tax_Registration_Number__J_1ISERN}
+            alias:
+              - name: Service_Tax_Registration_Number__J_1ISERN
+                value: Service_Tax_Registration_Number__J_1ISERN
+        - columnName: PAN_Reference_Number__J_1IPANREF
+          type: NONE
+          expression:
+            expressionStatement: ${PAN_Reference_Number__J_1IPANREF}
+            alias:
+              - name: PAN_Reference_Number__J_1IPANREF
+                value: PAN_Reference_Number__J_1IPANREF
+        - columnName: Recipient_Type__J_3GETYP
+          type: NONE
+          expression:
+            expressionStatement: ${Recipient_Type__J_3GETYP}
+            alias:
+              - name: Recipient_Type__J_3GETYP
+                value: Recipient_Type__J_3GETYP
+        - columnName: Reference_Type_for_Recipient__J_3GREFTYP
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_Type_for_Recipient__J_3GREFTYP}
+            alias:
+              - name: Reference_Type_for_Recipient__J_3GREFTYP
+                value: Reference_Type_for_Recipient__J_3GREFTYP
+        - columnName: WBS_Element__PSPNR
+          type: NONE
+          expression:
+            expressionStatement: ${WBS_Element__PSPNR}
+            alias:
+              - name: WBS_Element__PSPNR
+                value: WBS_Element__PSPNR
+        - columnName: Order_Number_QM_Order__COAUFNR
+          type: NONE
+          expression:
+            expressionStatement: ${Order_Number_QM_Order__COAUFNR}
+            alias:
+              - name: Order_Number_QM_Order__COAUFNR
+                value: Order_Number_QM_Order__COAUFNR
+        - columnName: External_Sold_to_Party__J_3GAGEXT
+          type: NONE
+          expression:
+            expressionStatement: ${External_Sold_to_Party__J_3GAGEXT}
+            alias:
+              - name: External_Sold_to_Party__J_3GAGEXT
+                value: External_Sold_to_Party__J_3GAGEXT
+        - columnName: Customer_Internal_Settlement__J_3GAGINT
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Internal_Settlement__J_3GAGINT}
+            alias:
+              - name: Customer_Internal_Settlement__J_3GAGINT
+                value: Customer_Internal_Settlement__J_3GAGINT
+        - columnName: Dummy_Recipient__J_3GAGDUMI
+          type: NONE
+          expression:
+            expressionStatement: ${Dummy_Recipient__J_3GAGDUMI}
+            alias:
+              - name: Dummy_Recipient__J_3GAGDUMI
+                value: Dummy_Recipient__J_3GAGDUMI
+        - columnName: Standard_Recipient__J_3GAGSTDI
+          type: NONE
+          expression:
+            expressionStatement: ${Standard_Recipient__J_3GAGSTDI}
+            alias:
+              - name: Standard_Recipient__J_3GAGSTDI
+                value: Standard_Recipient__J_3GAGSTDI
+        - columnName: Storage_Location__LGORT
+          type: NONE
+          expression:
+            expressionStatement: ${Storage_Location__LGORT}
+            alias:
+              - name: Storage_Location__LGORT
+                value: Storage_Location__LGORT
+        - columnName: Controlling_Area__KOKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Controlling_Area__KOKRS}
+            alias:
+              - name: Controlling_Area__KOKRS
+                value: Controlling_Area__KOKRS
+        - columnName: Cost_Center__KOSTL
+          type: NONE
+          expression:
+            expressionStatement: ${Cost_Center__KOSTL}
+            alias:
+              - name: Cost_Center__KOSTL
+                value: Cost_Center__KOSTL
+        - columnName: Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG
+          type: NONE
+          expression:
+            expressionStatement: ${Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG}
+            alias:
+              - name: Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG
+                value: Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG
+        - columnName: Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG
+          type: NONE
+          expression:
+            expressionStatement: ${Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG}
+            alias:
+              - name: Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG
+                value: Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG
+        - columnName: Settlement_Type__J_3GABRART
+          type: NONE
+          expression:
+            expressionStatement: ${Settlement_Type__J_3GABRART}
+            alias:
+              - name: Settlement_Type__J_3GABRART
+                value: Settlement_Type__J_3GABRART
+        - columnName: Hours_per_Month__J_3GSTDMON
+          type: NONE
+          expression:
+            expressionStatement: ${Hours_per_Month__J_3GSTDMON}
+            alias:
+              - name: Hours_per_Month__J_3GSTDMON
+                value: Hours_per_Month__J_3GSTDMON
+        - columnName: Hours_per_Day__J_3GSTDTAG
+          type: NONE
+          expression:
+            expressionStatement: ${Hours_per_Day__J_3GSTDTAG}
+            alias:
+              - name: Hours_per_Day__J_3GSTDTAG
+                value: Hours_per_Day__J_3GSTDTAG
+        - columnName: Number_of_Days_Month__J_3GTAGMON
+          type: NONE
+          expression:
+            expressionStatement: ${Number_of_Days_Month__J_3GTAGMON}
+            alias:
+              - name: Number_of_Days_Month__J_3GTAGMON
+                value: Number_of_Days_Month__J_3GTAGMON
+        - columnName: Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG
+          type: NONE
+          expression:
+            expressionStatement: ${Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG}
+            alias:
+              - name: Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG
+                value: Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG
+        - columnName: Fill_PBE_Documents_Indicator__J_3GMASCHB
+          type: NONE
+          expression:
+            expressionStatement: ${Fill_PBE_Documents_Indicator__J_3GMASCHB}
+            alias:
+              - name: Fill_PBE_Documents_Indicator__J_3GMASCHB
+                value: Fill_PBE_Documents_Indicator__J_3GMASCHB
+        - columnName: Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA}
+            alias:
+              - name: Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA
+                value: Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA
+        - columnName: Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA}
+            alias:
+              - name: Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA
+                value: Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA
+        - columnName: Blocking_Indicator_for_Document_Entry__J_3GBLSPER
+          type: NONE
+          expression:
+            expressionStatement: ${Blocking_Indicator_for_Document_Entry__J_3GBLSPER}
+            alias:
+              - name: Blocking_Indicator_for_Document_Entry__J_3GBLSPER
+                value: Blocking_Indicator_for_Document_Entry__J_3GBLSPER
+        - columnName: Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO}
+            alias:
+              - name: Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO
+                value: Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO
+        - columnName: Calendar_ID__J_3GCALID
+          type: NONE
+          expression:
+            expressionStatement: ${Calendar_ID__J_3GCALID}
+            alias:
+              - name: Calendar_ID__J_3GCALID
+                value: Calendar_ID__J_3GCALID
+        - columnName: Indicator_for_Complete_Month__J_3GVMONAT
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_Complete_Month__J_3GVMONAT}
+            alias:
+              - name: Indicator_for_Complete_Month__J_3GVMONAT
+                value: Indicator_for_Complete_Month__J_3GVMONAT
+        - columnName: Settlement_Indicator__J_3GABRKEN
+          type: NONE
+          expression:
+            expressionStatement: ${Settlement_Indicator__J_3GABRKEN}
+            alias:
+              - name: Settlement_Indicator__J_3GABRKEN
+                value: Settlement_Indicator__J_3GABRKEN
+        - columnName: Date_of_Last_Settlement__J_3GLABRECH
+          type: NONE
+          expression:
+            expressionStatement: ${Date_of_Last_Settlement__J_3GLABRECH}
+            alias:
+              - name: Date_of_Last_Settlement__J_3GLABRECH
+                value: Date_of_Last_Settlement__J_3GLABRECH
+        - columnName: Date_of_Current_Settlement__J_3GAABRECH
+          type: NONE
+          expression:
+            expressionStatement: ${Date_of_Current_Settlement__J_3GAABRECH}
+            alias:
+              - name: Date_of_Current_Settlement__J_3GAABRECH
+                value: Date_of_Current_Settlement__J_3GAABRECH
+        - columnName: Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG
+          type: NONE
+          expression:
+            expressionStatement: ${Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG}
+            alias:
+              - name: Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG
+                value: Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG
+        - columnName: Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN
+          type: NONE
+          expression:
+            expressionStatement: ${Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN}
+            alias:
+              - name: Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN
+                value: Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN
+        - columnName: Indicator_Deadline_Logic__J_3GFRISTLO
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Deadline_Logic__J_3GFRISTLO}
+            alias:
+              - name: Indicator_Deadline_Logic__J_3GFRISTLO
+                value: Indicator_Deadline_Logic__J_3GFRISTLO
+        - columnName: Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE
+          type: NONE
+          expression:
+            expressionStatement: ${Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE}
+            alias:
+              - name: Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE
+                value: Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE
+        - columnName: Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE
+          type: NONE
+          expression:
+            expressionStatement: ${Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE}
+            alias:
+              - name: Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE
+                value: Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE
+        - columnName: Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE
+          type: NONE
+          expression:
+            expressionStatement: ${Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE}
+            alias:
+              - name: Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE
+                value: Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE
+        - columnName: Indicator_Shift_Price__J_3GSCHPRS
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Shift_Price__J_3GSCHPRS}
+            alias:
+              - name: Indicator_Shift_Price__J_3GSCHPRS
+                value: Indicator_Shift_Price__J_3GSCHPRS
+        - columnName: Status_of_Construction_Site_Inventory__J_3GINVSTA
+          type: NONE
+          expression:
+            expressionStatement: ${Status_of_Construction_Site_Inventory__J_3GINVSTA}
+            alias:
+              - name: Status_of_Construction_Site_Inventory__J_3GINVSTA
+                value: Status_of_Construction_Site_Inventory__J_3GINVSTA
+        - columnName: Planning_Area__SAPCEM_DBER
+          type: NONE
+          expression:
+            expressionStatement: ${Planning_Area__SAPCEM_DBER}
+            alias:
+              - name: Planning_Area__SAPCEM_DBER
+                value: Planning_Area__SAPCEM_DBER
+        - columnName: Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ}
+            alias:
+              - name: Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ
+                value: Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ
+        - columnName: TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM
+          type: NONE
+          expression:
+            expressionStatement: ${TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM}
+            alias:
+              - name: TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM
+                value: TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM
+        - columnName: TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK
+          type: NONE
+          expression:
+            expressionStatement: ${TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK}
+            alias:
+              - name: TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK
+                value: TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK
+        - columnName: Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION}
+            alias:
+              - name: Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION
+                value: Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION
+        - columnName: Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE
+          type: NONE
+          expression:
+            expressionStatement: ${Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE}
+            alias:
+              - name: Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE
+                value: Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE
+        - columnName: TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE
+          type: NONE
+          expression:
+            expressionStatement: ${TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE}
+            alias:
+              - name: TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE
+                value: TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE
+        - columnName: Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE
+          type: NONE
+          expression:
+            expressionStatement: ${Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE}
+            alias:
+              - name: Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE
+                value: Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE
+        - columnName: Delivery_Date_Rule__DELIVERY_DATE_RULE
+          type: NONE
+          expression:
+            expressionStatement: ${Delivery_Date_Rule__DELIVERY_DATE_RULE}
+            alias:
+              - name: Delivery_Date_Rule__DELIVERY_DATE_RULE
+                value: Delivery_Date_Rule__DELIVERY_DATE_RULE
+        - columnName: PH_Business_Style_Text__PH_BIZ_STYLE
+          type: NONE
+          expression:
+            expressionStatement: ${PH_Business_Style_Text__PH_BIZ_STYLE}
+            alias:
+              - name: PH_Business_Style_Text__PH_BIZ_STYLE
+                value: PH_Business_Style_Text__PH_BIZ_STYLE
+        - columnName: GST_TDS_Registration__GST_TDS
+          type: NONE
+          expression:
+            expressionStatement: ${GST_TDS_Registration__GST_TDS}
+            alias:
+              - name: GST_TDS_Registration__GST_TDS
+                value: GST_TDS_Registration__GST_TDS
+        - columnName: Tax_Number_6__STCD6
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Number_6__STCD6}
+            alias:
+              - name: Tax_Number_6__STCD6
+                value: Tax_Number_6__STCD6
+        - columnName: System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID
+          type: NONE
+          expression:
+            expressionStatement: ${System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID}
+            alias:
+              - name: System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID
+                value: System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID
+        - columnName: System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND
+          type: NONE
+          expression:
+            expressionStatement: ${System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND}
+            alias:
+              - name: System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND
+                value: System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND
+        - columnName: Payment_Reason__PAYTRSN
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_Reason__PAYTRSN}
+            alias:
+              - name: Payment_Reason__PAYTRSN
+                value: Payment_Reason__PAYTRSN
+        - columnName: Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST}
+            alias:
+              - name: Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST
+                value: Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST
+        - columnName: Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT}
+            alias:
+              - name: Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT
+                value: Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT
+        - columnName: Client__MANDT
+          type: NONE
+          expression:
+            expressionStatement: ${Client__MANDT}
+            alias:
+              - name: Client__MANDT
+                value: Client__MANDT
+    fullyType2Sources: false
+    subtype: MODEL_BASED
+    materializedSource: false

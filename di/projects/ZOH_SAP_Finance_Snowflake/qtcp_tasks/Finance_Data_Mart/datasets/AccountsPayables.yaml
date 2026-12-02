@@ -1,0 +1,3389 @@
+properties:
+  id: accountspayables-nl9f
+  name: AccountsPayables
+  inputDatasets:
+    - datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    - datasetId: universaljournalheader-2249
+      name: UniversalJournalHeader
+      taskId: finance_model-0684
+  datasetAttributes:
+    materialized: ON
+    hasStandardViewsWithHeaders: ON
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Ledger__RLDNR
+        primaryKeyOrdinal: 1
+        id: ledger__rldnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__RBUKRS
+        primaryKeyOrdinal: 1
+        id: company_code__rbukrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year__GJAHR
+        primaryKeyOrdinal: 1
+        id: fiscal_year__gjahr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Document_line__DOCLN
+        primaryKeyOrdinal: 1
+        id: document_line__docln
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_year__RYEAR
+        nullable: true
+        id: fiscal_year__ryear
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Document_Number_of_an_Accounting_Document__BELNR
+        primaryKeyOrdinal: 1
+        id: document_number_of_an_accounting_document__belnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Account_type__KOART
+        nullable: true
+        id: account_type__koart
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Profit_Center__PRCTR
+        nullable: true
+        id: profit_center__prctr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        nullable: true
+        id: controlling_area__kokrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Chart_of_Accounts__KTOPL
+        nullable: true
+        id: chart_of_accounts__ktopl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number_of_Supplier__LIFNR
+        nullable: true
+        id: account_number_of_supplier__lifnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Offsetting_Account_Number__GKONT
+        nullable: true
+        id: offsetting_account_number__gkont
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__RTCUR
+        nullable: true
+        id: currency_key__rtcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_key_of_the_original_transaction_currency__RWCUR
+        nullable: true
+        id: currency_key_of_the_original_transaction_currency__rwcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Company_Code_Currency__RHCUR
+        nullable: true
+        id: company_code_currency__rhcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Global_Currency__RKCUR
+        nullable: true
+        id: global_currency__rkcur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number__RACCT
+        nullable: true
+        id: account_number__racct
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Balance_Transaction_Currency__TSL
+        nullable: true
+        id: amount_in_balance_transaction_currency__tsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Transaction_Currency__WSL
+        nullable: true
+        id: amount_in_transaction_currency__wsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Company_Code_Currency__HSL
+        nullable: true
+        id: amount_in_company_code_currency__hsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Global_Currency__KSL
+        nullable: true
+        id: amount_in_global_currency__ksl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Debit_Credit_Indicator__DRCRK
+        nullable: true
+        id: debit_credit_indicator__drcrk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Material_Number__MATNR
+        nullable: true
+        id: material_number__matnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Customer_Number__KUNNR
+        nullable: true
+        id: customer_number__kunnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Functional_Currency__RFCCUR
+        nullable: true
+        id: functional_currency__rfccur
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Functional_Currency__FCSL
+        nullable: true
+        id: amount_in_functional_currency__fcsl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Posting_Date_in_the_Document__BUDAT
+        nullable: true
+        id: posting_date_in_the_document__budat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Document_Date_in_Document__BLDAT
+        nullable: true
+        id: document_date_in_document__bldat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type__BLART
+        nullable: true
+        id: document_type__blart
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Cost_Center__RCNTR
+        nullable: true
+        id: cost_center__rcntr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Bill_to_Party__KUNRE
+        nullable: true
+        id: bill_to_party__kunre
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Ship_to_Party__KUNWE
+        nullable: true
+        id: ship_to_party__kunwe
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Original_cost_center__UKOSTL
+        nullable: true
+        id: original_cost_center__ukostl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Client__MANDT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$mandt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: AccountsPayables_UniversalJournalHeader_Document_Type__BLART
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$blart
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: AccountsPayables_UniversalJournalHeader_Document_Date_in_Document__BLDAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$bldat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: AccountsPayables_UniversalJournalHeader_Posting_Date_in_the_Document__BUDAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$budat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Fiscal_period__MONAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$monat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$cpudt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Time_of_Entry__CPUTM
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$cputm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Last_Changed_On__AEDAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$aedat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_the_Last_Document_Update__UPDDT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$upddt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Translation_Date__WWERT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$wwert
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Name__USNAM
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$usnam
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Transaction_Code__TCODE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$tcode
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$bvorg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Reference_Document_Number__XBLNR
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xblnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Recurring_Entry_Document_Number__DBBLG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$dbblg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$dbblg_gjahr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$dbblg_bukrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reverse_Document_Number__STBLG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$stblg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year_of_Reversal_Document__STJAH
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$stjah
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Document_Header_Text__BKTXT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$bktxt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__WAERS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$waers
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+          originalTypeFull: NUMBER(9,5)
+        name: Exchange_rate__KURSF
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kursf
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key_for_the_Group_Currency__KZWRS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kzwrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+          originalTypeFull: NUMBER(9,5)
+        name: Group_Currency_Exchange_Rate__KZKRS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kzkrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Document_Status__BSTAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$bstat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_posted_net___XNETB
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xnetb
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 2
+          originalTypeFull: NUMBER(13,2)
+        name: Unplanned_delivery_costs__FRATH
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$frath
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xrueb
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Business_Transaction__GLVOR
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glvor
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Group_Name__GRPID
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$grpid
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Document_Name_in_the_Archive_System__DOKID
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$dokid
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Identification_of_an_arc_in_a_DRP_network__ARCID
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$arcid
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Internal_Document_Type_for_Document_Control__IBLAR
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$iblar
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Reference_procedure__AWTYP
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$awtyp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Reference_Key__AWKEY
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$awkey
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Financial_Management_Area__FIKRS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$fikrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Local_Currency__HWAER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$hwaer
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key_of_Second_Local_Currency__HWAE2
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$hwae2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key_of_Third_Local_Currency__HWAE3
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$hwae3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+          originalTypeFull: NUMBER(9,5)
+        name: Exchange_Rate_for_the_Second_Local_Currency__KURS2
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kurs2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+          originalTypeFull: NUMBER(9,5)
+        name: Exchange_Rate_for_the_Third_Local_Currency__KURS3
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kurs3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Source_Currency_for_Currency_Translation__BASW2
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$basw2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Source_Currency_for_Currency_Translation__BASW3
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$basw3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Translation_Date_Type_for_Second_Local_Currency__UMRD2
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$umrd2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Translation_Date_Type_for_Third_Local_Currency__UMRD3
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$umrd3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xstov
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Planned_Date_for_the_Reverse_Posting__STODT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$stodt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Calculate_Tax_Automatically__XMWST
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xmwst
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Currency_Type_of_Second_Local_Currency__CURT2
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$curt2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Currency_Type_of_Third_Local_Currency__CURT3
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$curt3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Exchange_Rate_Type__KUTY2
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kuty2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Exchange_Rate_Type__KUTY3
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kuty3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xsnet
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Source_Company_Code__AUSBK
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ausbk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xusvr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$duefl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_system_of_source_document__AWSYS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$awsys
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+          originalTypeFull: NUMBER(9,5)
+        name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$txkrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 9
+          scale: 5
+          originalTypeFull: NUMBER(9,5)
+        name: Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ctxkrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Lot_Number_for_Documents__LOTKZ
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$lotkz
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xwvof
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Reason_for_Reversal_or_Inverse_Posting__STGRD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$stgrd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Name_of_User_Who_Parked_This_Document__PPNAM
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ppnam
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ppdat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Time_of_Parking__PPTME
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$pptme
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Bank_Branch__BRNCH
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$brnch
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Number_of_pages_of_invoice__NUMPG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$numpg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_entry_represents_a_discount_document__ADISC
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$adisc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xref1_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xref2_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xreversal
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Invoice_Receipt_Date__REINDAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$reindat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: AccountsPayables_UniversalJournalHeader_Ledger__RLDNR
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$rldnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: HCM_Localization_Including_MOLGA_00__LDGRP
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ldgrp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 13
+          originalTypeFull: NVARCHAR(13)
+        name: Real_Estate_Management_Mandate__PROPMANO
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$propmano
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 26
+          originalTypeFull: NVARCHAR(26)
+        name: Alternative_Reference_Number__XBLNR_ALT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xblnr_alt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Tax_Reporting_Date__VATDATE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$vatdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Classification_of_an_FI_Document__DOCCAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$doccat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Terms_of_Payment_Must_Be_Split__XSPLIT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xsplit
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Cash_Relevant_Document__CASH_ALLOC
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$cash_alloc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Follow_on_document_indicator__FOLLOW_ON
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$follow_on
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xreorg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$subset
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Exchange_Rate_Type__KURST
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kurst
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 28
+          scale: 14
+          originalTypeFull: NUMBER(28,14)
+        name: Market_Data_Exchange_Rate__KURSX
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kursx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 28
+          scale: 14
+          originalTypeFull: NUMBER(28,14)
+        name: Market_Data_Exchange_Rate_2__KUR2X
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kur2x
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 28
+          scale: 14
+          originalTypeFull: NUMBER(28,14)
+        name: Market_Data_Exchange_Rate_3__KUR3X
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kur3x
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Document_Originates_from_Multi_Currency_Accounting__XMCA
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xmca
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_of_Resubmission__RESUBMISSION
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$resubmission
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$logsystem_sender
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code_in_Sender_System__BUKRS_SENDER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$bukrs_sender
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$belnr_sender
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$gjahr_sender
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Internally_Assigned_SubID_for_AWKEY__INTSUBID
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$intsubid
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$aworg_rev
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$awref_rev
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Identifier_for_reversal_document__XREVERSING
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xreversing
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_was_reversed__XREVERSED
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xreversed
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: General_Ledger_Business_Transaction_Group__GLBTGRP
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glbtgrp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: CO_Business_Transaction__CO_VRGNG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$co_vrgng
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Document_Type_of_Reference_Document__CO_REFBT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$co_refbt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$co_alebn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$co_valdt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$co_belnr_sender
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area_in_Sender_System__KOKRS_SENDER
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$kokrs_sender
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Accounting_Principle__ACC_PRINCIPLE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$acc_principle
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Data_Filter_Value_for_Data_Aging___DATAAGING
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$_dataaging
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$trava_pn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ldgrpspec_pn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$afabespec_pn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Secondary_journal_entry__XSECONDARY
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xsecondary
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Reprocessing_status_code__REPROCESSING_STATUS_CODE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$reprocessing_status_code
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Partial_Processing_Indicator__TRR_PARTIAL_IND
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$trr_partial_ind
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Invoice_Type__ANXTYPE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$anxtype
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 13
+          scale: 2
+          originalTypeFull: NUMBER(13,2)
+        name: Annexation_Amount__ANXAMNT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$anxamnt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: NUMERIC
+          precision: 6
+          scale: 3
+          originalTypeFull: NUMBER(6,3)
+        name: Annexation_Percentage__ANXPERC
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$anxperc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$zvat_indc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Document_Status__SAPF15_STATUS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$/sapf15/status
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_category_payment_requests__PSOTY
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psoty
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Reason__PSOAK
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psoak
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Region__PSOKS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psoks
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Reason_for_reversal_IS_PS_requests__PSOSG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psosg
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: IS_PS_File_number__PSOFN
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psofn
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Interest_Formula__INTFORM
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$intform
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Interest_Calc_Date__INTDATE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$intdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Posting_Day__PSOBT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psobt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Actual_posting__PSOZL
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psozl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: '1_Due_date__PSODT'
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psodt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Last_changed_at__PSOTM
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$psotm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Type_of_Payment_Transfer__FM_UMART
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$fm_umart
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Payment_cards_Card_type__CCINS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ccins
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Payment_cards_Card_number__CCNUM
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ccnum
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Payment_Statistical_Sampling_Block__SSBLK
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ssblk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Lot_Number_for_Documents__BATCH
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$batch
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Server_Name__SNAME
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$sname
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Sampled_Invoice_by_Payment_Certification__SAMPLED
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$sampled
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Include_Exclude_Flag__EXCLUDE_FLAG
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$exclude_flag
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$blind
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Treasury_Offset_Status__OFFSET_STATUS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$offset_status
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$offset_refer_dat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Reason_for_Late_Payment__PENRC
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$penrc
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Number_of_the_Document_Condition__KNUMV
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$knumv
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Document_block__BLO
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$blo
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Counter_value__CNT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$cnt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Type_of_Payment_Basis_Document__PYBASTYP
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$pybastyp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Payment_Basis_Document_Number__PYBASNO
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$pybasno
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Payment_Basis_Document_Date__PYBASDAT
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$pybasdat
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 34
+          originalTypeFull: NVARCHAR(34)
+        name: IBAN_International_Bank_Account_Number__PYIBAN
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$pyiban
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Incoming_Document_Number__INWARDNO_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$inwardno_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Incoming_Document_Date__INWARDDT_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$inwarddt_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Parking_Transaction__PPTCOD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$pptcod
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$item_removal_status
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 80
+          originalTypeFull: NVARCHAR(80)
+        name: Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_ref1_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_dat1_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_ref2_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_dat2_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_ref3_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_dat3_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_ref4_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_dat4_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 50
+          originalTypeFull: NVARCHAR(50)
+        name: Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_ref5_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_dat5_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_bp1_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$glo_bp2_hd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$ev_postng_ctrl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Tax_Fulfillment_Date__FULFILLDATE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$fulfilldate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Withholding_Tax_Reporting_Date__WHTDATE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$whtdate
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Business_Transaction_Type__CBTTYPE
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$cbttype
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Closing_step__CLOSINGSTEP
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$closingstep
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xdiffledgervalues
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xledgermissing
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$xuniquecvtyps
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+        nullable: true
+        id: accountspayables_universaljournalheader-7409$_$tax_country_hd
+        properties:
+          documentMetadata: false
+  factDatasetSettings:
+    type: TRANSACTIONAL
+    rootDataEntityId:
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+      taskId: finance_model-0684
+    entityRelationshipPath:
+      - accountspayables_universaljournalheader-7409
+    factDimension:
+      - name: CompanyCode Dimension
+        dimension:
+          type: NONE
+          datasetId: companycode_dimension-nl9i
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: accountspayables_companycodedimension-1537
+        dimensionRelationshipPathDisplayName: AccountsPayables_CompanyCodeDimension
+        dimensionRelationshipPathShortName: ''
+      - name: ControllingArea Dimension
+        dimension:
+          type: NONE
+          datasetId: controllingarea_dimension-ribh
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: accountspayables_controllingareadimension-7499
+        dimensionRelationshipPathDisplayName: AccountsPayables_ControllingAreaDimension
+        dimensionRelationshipPathShortName: ''
+      - name: CostCenter Dimension
+        dimension:
+          type: NONE
+          datasetId: costcenter_dimension-ribi
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: accountspayables_costcenterdimension-9911
+        dimensionRelationshipPathDisplayName: AccountsPayables_CostCenterDimension
+        dimensionRelationshipPathShortName: ''
+      - name: Customer Dimension
+        dimension:
+          type: NONE
+          datasetId: customer_dimension-sbtw
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: accountspayables_customerdimension-1489
+        dimensionRelationshipPathDisplayName: AccountsPayables_CustomerDimension
+        dimensionRelationshipPathShortName: ''
+      - name: ProfitCenter Dimension
+        dimension:
+          type: NONE
+          datasetId: profitcenter_dimension-sbtf
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: accountspayables_profitcenterdimension-6599
+        dimensionRelationshipPathDisplayName: AccountsPayables_ProfitCenterDimension
+        dimensionRelationshipPathShortName: ''
+      - name: Supplier Dimension
+        dimension:
+          type: NONE
+          datasetId: supplier_dimension-sbtj
+          taskId: finance_data_mart-sbtp
+        dimensionRelationshipPath: accountspayables_supplierdimension-5331
+        dimensionRelationshipPathDisplayName: AccountsPayables_SupplierDimension
+        dimensionRelationshipPathShortName: ''
+    mapping:
+      columns:
+        - columnName: Ledger__RLDNR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Ledger__RLDNR}
+            alias:
+              - name: Ledger__RLDNR
+                value: Ledger__RLDNR
+        - columnName: Company_Code__RBUKRS
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Company_Code__RBUKRS}
+            alias:
+              - name: Company_Code__RBUKRS
+                value: Company_Code__RBUKRS
+        - columnName: Fiscal_Year__GJAHR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Fiscal_Year__GJAHR}
+            alias:
+              - name: Fiscal_Year__GJAHR
+                value: Fiscal_Year__GJAHR
+        - columnName: Document_line__DOCLN
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Document_line__DOCLN}
+            alias:
+              - name: Document_line__DOCLN
+                value: Document_line__DOCLN
+        - columnName: Fiscal_year__RYEAR
+          type: NONE
+          expression:
+            expressionStatement: ${Fiscal_year__RYEAR}
+            alias:
+              - name: Fiscal_year__RYEAR
+                value: Fiscal_year__RYEAR
+        - columnName: Document_Number_of_an_Accounting_Document__BELNR
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Document_Number_of_an_Accounting_Document__BELNR}
+            alias:
+              - name: Document_Number_of_an_Accounting_Document__BELNR
+                value: Document_Number_of_an_Accounting_Document__BELNR
+        - columnName: Account_type__KOART
+          type: NONE
+          expression:
+            expressionStatement: ${Account_type__KOART}
+            alias:
+              - name: Account_type__KOART
+                value: Account_type__KOART
+        - columnName: Profit_Center__PRCTR
+          type: NONE
+          expression:
+            expressionStatement: ${Profit_Center__PRCTR}
+            alias:
+              - name: Profit_Center__PRCTR
+                value: Profit_Center__PRCTR
+        - columnName: Controlling_Area__KOKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Controlling_Area__KOKRS}
+            alias:
+              - name: Controlling_Area__KOKRS
+                value: Controlling_Area__KOKRS
+        - columnName: Chart_of_Accounts__KTOPL
+          type: NONE
+          expression:
+            expressionStatement: ${Chart_of_Accounts__KTOPL}
+            alias:
+              - name: Chart_of_Accounts__KTOPL
+                value: Chart_of_Accounts__KTOPL
+        - columnName: Account_Number_of_Supplier__LIFNR
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Number_of_Supplier__LIFNR}
+            alias:
+              - name: Account_Number_of_Supplier__LIFNR
+                value: Account_Number_of_Supplier__LIFNR
+        - columnName: Offsetting_Account_Number__GKONT
+          type: NONE
+          expression:
+            expressionStatement: ${Offsetting_Account_Number__GKONT}
+            alias:
+              - name: Offsetting_Account_Number__GKONT
+                value: Offsetting_Account_Number__GKONT
+        - columnName: Currency_Key__RTCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key__RTCUR}
+            alias:
+              - name: Currency_Key__RTCUR
+                value: Currency_Key__RTCUR
+        - columnName: Currency_key_of_the_original_transaction_currency__RWCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_key_of_the_original_transaction_currency__RWCUR}
+            alias:
+              - name: Currency_key_of_the_original_transaction_currency__RWCUR
+                value: Currency_key_of_the_original_transaction_currency__RWCUR
+        - columnName: Company_Code_Currency__RHCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Company_Code_Currency__RHCUR}
+            alias:
+              - name: Company_Code_Currency__RHCUR
+                value: Company_Code_Currency__RHCUR
+        - columnName: Global_Currency__RKCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Global_Currency__RKCUR}
+            alias:
+              - name: Global_Currency__RKCUR
+                value: Global_Currency__RKCUR
+        - columnName: Account_Number__RACCT
+          type: NONE
+          expression:
+            expressionStatement: ${Account_Number__RACCT}
+            alias:
+              - name: Account_Number__RACCT
+                value: Account_Number__RACCT
+        - columnName: Amount_in_Balance_Transaction_Currency__TSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Balance_Transaction_Currency__TSL}
+            alias:
+              - name: Amount_in_Balance_Transaction_Currency__TSL
+                value: Amount_in_Balance_Transaction_Currency__TSL
+        - columnName: Amount_in_Transaction_Currency__WSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Transaction_Currency__WSL}
+            alias:
+              - name: Amount_in_Transaction_Currency__WSL
+                value: Amount_in_Transaction_Currency__WSL
+        - columnName: Amount_in_Company_Code_Currency__HSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Company_Code_Currency__HSL}
+            alias:
+              - name: Amount_in_Company_Code_Currency__HSL
+                value: Amount_in_Company_Code_Currency__HSL
+        - columnName: Amount_in_Global_Currency__KSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Global_Currency__KSL}
+            alias:
+              - name: Amount_in_Global_Currency__KSL
+                value: Amount_in_Global_Currency__KSL
+        - columnName: Debit_Credit_Indicator__DRCRK
+          type: NONE
+          expression:
+            expressionStatement: ${Debit_Credit_Indicator__DRCRK}
+            alias:
+              - name: Debit_Credit_Indicator__DRCRK
+                value: Debit_Credit_Indicator__DRCRK
+        - columnName: Material_Number__MATNR
+          type: NONE
+          expression:
+            expressionStatement: ${Material_Number__MATNR}
+            alias:
+              - name: Material_Number__MATNR
+                value: Material_Number__MATNR
+        - columnName: Customer_Number__KUNNR
+          type: NONE
+          expression:
+            expressionStatement: ${Customer_Number__KUNNR}
+            alias:
+              - name: Customer_Number__KUNNR
+                value: Customer_Number__KUNNR
+        - columnName: Functional_Currency__RFCCUR
+          type: NONE
+          expression:
+            expressionStatement: ${Functional_Currency__RFCCUR}
+            alias:
+              - name: Functional_Currency__RFCCUR
+                value: Functional_Currency__RFCCUR
+        - columnName: Amount_in_Functional_Currency__FCSL
+          type: NONE
+          expression:
+            expressionStatement: ${Amount_in_Functional_Currency__FCSL}
+            alias:
+              - name: Amount_in_Functional_Currency__FCSL
+                value: Amount_in_Functional_Currency__FCSL
+        - columnName: Posting_Date_in_the_Document__BUDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Posting_Date_in_the_Document__BUDAT}
+            alias:
+              - name: Posting_Date_in_the_Document__BUDAT
+                value: Posting_Date_in_the_Document__BUDAT
+        - columnName: Document_Date_in_Document__BLDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Date_in_Document__BLDAT}
+            alias:
+              - name: Document_Date_in_Document__BLDAT
+                value: Document_Date_in_Document__BLDAT
+        - columnName: Document_Type__BLART
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Type__BLART}
+            alias:
+              - name: Document_Type__BLART
+                value: Document_Type__BLART
+        - columnName: Cost_Center__RCNTR
+          type: NONE
+          expression:
+            expressionStatement: ${Cost_Center__RCNTR}
+            alias:
+              - name: Cost_Center__RCNTR
+                value: Cost_Center__RCNTR
+        - columnName: Bill_to_Party__KUNRE
+          type: NONE
+          expression:
+            expressionStatement: ${Bill_to_Party__KUNRE}
+            alias:
+              - name: Bill_to_Party__KUNRE
+                value: Bill_to_Party__KUNRE
+        - columnName: Ship_to_Party__KUNWE
+          type: NONE
+          expression:
+            expressionStatement: ${Ship_to_Party__KUNWE}
+            alias:
+              - name: Ship_to_Party__KUNWE
+                value: Ship_to_Party__KUNWE
+        - columnName: Original_cost_center__UKOSTL
+          type: NONE
+          expression:
+            expressionStatement: ${Original_cost_center__UKOSTL}
+            alias:
+              - name: Original_cost_center__UKOSTL
+                value: Original_cost_center__UKOSTL
+        - columnName: Client__MANDT
+          type: NONE
+          expression:
+            expressionStatement: ${Client__MANDT}
+            alias:
+              - name: Client__MANDT
+                value: accountspayables_universaljournalheader-7409$_$Client__MANDT
+        - columnName: AccountsPayables_UniversalJournalHeader_Document_Type__BLART
+          type: NONE
+          expression:
+            expressionStatement: ${AccountsPayables_UniversalJournalHeader_Document_Type__BLART}
+            alias:
+              - name: AccountsPayables_UniversalJournalHeader_Document_Type__BLART
+                value: accountspayables_universaljournalheader-7409$_$Document_Type__BLART
+        - columnName: AccountsPayables_UniversalJournalHeader_Document_Date_in_Document__BLDAT
+          type: NONE
+          expression:
+            expressionStatement: ${AccountsPayables_UniversalJournalHeader_Document_Date_in_Document__BLDAT}
+            alias:
+              - name: AccountsPayables_UniversalJournalHeader_Document_Date_in_Document__BLDAT
+                value: accountspayables_universaljournalheader-7409$_$Document_Date_in_Document__BLDAT
+        - columnName: AccountsPayables_UniversalJournalHeader_Posting_Date_in_the_Document__BUDAT
+          type: NONE
+          expression:
+            expressionStatement: ${AccountsPayables_UniversalJournalHeader_Posting_Date_in_the_Document__BUDAT}
+            alias:
+              - name: AccountsPayables_UniversalJournalHeader_Posting_Date_in_the_Document__BUDAT
+                value: accountspayables_universaljournalheader-7409$_$Posting_Date_in_the_Document__BUDAT
+        - columnName: Fiscal_period__MONAT
+          type: NONE
+          expression:
+            expressionStatement: ${Fiscal_period__MONAT}
+            alias:
+              - name: Fiscal_period__MONAT
+                value: accountspayables_universaljournalheader-7409$_$Fiscal_period__MONAT
+        - columnName: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+          type: NONE
+          expression:
+            expressionStatement: ${Day_On_Which_Accounting_Document_Was_Entered__CPUDT}
+            alias:
+              - name: Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+                value: accountspayables_universaljournalheader-7409$_$Day_On_Which_Accounting_Document_Was_Entered__CPUDT
+        - columnName: Time_of_Entry__CPUTM
+          type: NONE
+          expression:
+            expressionStatement: ${Time_of_Entry__CPUTM}
+            alias:
+              - name: Time_of_Entry__CPUTM
+                value: accountspayables_universaljournalheader-7409$_$Time_of_Entry__CPUTM
+        - columnName: Last_Changed_On__AEDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Last_Changed_On__AEDAT}
+            alias:
+              - name: Last_Changed_On__AEDAT
+                value: accountspayables_universaljournalheader-7409$_$Last_Changed_On__AEDAT
+        - columnName: Date_of_the_Last_Document_Update__UPDDT
+          type: NONE
+          expression:
+            expressionStatement: ${Date_of_the_Last_Document_Update__UPDDT}
+            alias:
+              - name: Date_of_the_Last_Document_Update__UPDDT
+                value: accountspayables_universaljournalheader-7409$_$Date_of_the_Last_Document_Update__UPDDT
+        - columnName: Translation_Date__WWERT
+          type: NONE
+          expression:
+            expressionStatement: ${Translation_Date__WWERT}
+            alias:
+              - name: Translation_Date__WWERT
+                value: accountspayables_universaljournalheader-7409$_$Translation_Date__WWERT
+        - columnName: User_Name__USNAM
+          type: NONE
+          expression:
+            expressionStatement: ${User_Name__USNAM}
+            alias:
+              - name: User_Name__USNAM
+                value: accountspayables_universaljournalheader-7409$_$User_Name__USNAM
+        - columnName: Transaction_Code__TCODE
+          type: NONE
+          expression:
+            expressionStatement: ${Transaction_Code__TCODE}
+            alias:
+              - name: Transaction_Code__TCODE
+                value: accountspayables_universaljournalheader-7409$_$Transaction_Code__TCODE
+        - columnName: Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+          type: NONE
+          expression:
+            expressionStatement: ${Number_of_Cross_Company_Code_Posting_Transaction__BVORG}
+            alias:
+              - name: Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+                value: accountspayables_universaljournalheader-7409$_$Number_of_Cross_Company_Code_Posting_Transaction__BVORG
+        - columnName: Reference_Document_Number__XBLNR
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_Document_Number__XBLNR}
+            alias:
+              - name: Reference_Document_Number__XBLNR
+                value: accountspayables_universaljournalheader-7409$_$Reference_Document_Number__XBLNR
+        - columnName: Recurring_Entry_Document_Number__DBBLG
+          type: NONE
+          expression:
+            expressionStatement: ${Recurring_Entry_Document_Number__DBBLG}
+            alias:
+              - name: Recurring_Entry_Document_Number__DBBLG
+                value: accountspayables_universaljournalheader-7409$_$Recurring_Entry_Document_Number__DBBLG
+        - columnName: Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+          type: NONE
+          expression:
+            expressionStatement: ${Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR}
+            alias:
+              - name: Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+                value: accountspayables_universaljournalheader-7409$_$Recurring_Entry_Document_Fiscal_Year__DBBLG_GJAHR
+        - columnName: Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Recurring_Entry_Document_Company_Code__DBBLG_BUKRS}
+            alias:
+              - name: Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+                value: accountspayables_universaljournalheader-7409$_$Recurring_Entry_Document_Company_Code__DBBLG_BUKRS
+        - columnName: Reverse_Document_Number__STBLG
+          type: NONE
+          expression:
+            expressionStatement: ${Reverse_Document_Number__STBLG}
+            alias:
+              - name: Reverse_Document_Number__STBLG
+                value: accountspayables_universaljournalheader-7409$_$Reverse_Document_Number__STBLG
+        - columnName: Fiscal_Year_of_Reversal_Document__STJAH
+          type: NONE
+          expression:
+            expressionStatement: ${Fiscal_Year_of_Reversal_Document__STJAH}
+            alias:
+              - name: Fiscal_Year_of_Reversal_Document__STJAH
+                value: accountspayables_universaljournalheader-7409$_$Fiscal_Year_of_Reversal_Document__STJAH
+        - columnName: Document_Header_Text__BKTXT
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Header_Text__BKTXT}
+            alias:
+              - name: Document_Header_Text__BKTXT
+                value: accountspayables_universaljournalheader-7409$_$Document_Header_Text__BKTXT
+        - columnName: Currency_Key__WAERS
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key__WAERS}
+            alias:
+              - name: Currency_Key__WAERS
+                value: accountspayables_universaljournalheader-7409$_$Currency_Key__WAERS
+        - columnName: Exchange_rate__KURSF
+          type: NONE
+          expression:
+            expressionStatement: ${Exchange_rate__KURSF}
+            alias:
+              - name: Exchange_rate__KURSF
+                value: accountspayables_universaljournalheader-7409$_$Exchange_rate__KURSF
+        - columnName: Currency_Key_for_the_Group_Currency__KZWRS
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key_for_the_Group_Currency__KZWRS}
+            alias:
+              - name: Currency_Key_for_the_Group_Currency__KZWRS
+                value: accountspayables_universaljournalheader-7409$_$Currency_Key_for_the_Group_Currency__KZWRS
+        - columnName: Group_Currency_Exchange_Rate__KZKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Group_Currency_Exchange_Rate__KZKRS}
+            alias:
+              - name: Group_Currency_Exchange_Rate__KZKRS
+                value: accountspayables_universaljournalheader-7409$_$Group_Currency_Exchange_Rate__KZKRS
+        - columnName: Document_Status__BSTAT
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Status__BSTAT}
+            alias:
+              - name: Document_Status__BSTAT
+                value: accountspayables_universaljournalheader-7409$_$Document_Status__BSTAT
+        - columnName: Indicator_Document_posted_net___XNETB
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Document_posted_net___XNETB}
+            alias:
+              - name: Indicator_Document_posted_net___XNETB
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Document_posted_net___XNETB
+        - columnName: Unplanned_delivery_costs__FRATH
+          type: NONE
+          expression:
+            expressionStatement: ${Unplanned_delivery_costs__FRATH}
+            alias:
+              - name: Unplanned_delivery_costs__FRATH
+                value: accountspayables_universaljournalheader-7409$_$Unplanned_delivery_costs__FRATH
+        - columnName: Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB}
+            alias:
+              - name: Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Document_Is_Posted_to_a_Previous_Period__XRUEB
+        - columnName: Business_Transaction__GLVOR
+          type: NONE
+          expression:
+            expressionStatement: ${Business_Transaction__GLVOR}
+            alias:
+              - name: Business_Transaction__GLVOR
+                value: accountspayables_universaljournalheader-7409$_$Business_Transaction__GLVOR
+        - columnName: Group_Name__GRPID
+          type: NONE
+          expression:
+            expressionStatement: ${Group_Name__GRPID}
+            alias:
+              - name: Group_Name__GRPID
+                value: accountspayables_universaljournalheader-7409$_$Group_Name__GRPID
+        - columnName: Document_Name_in_the_Archive_System__DOKID
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Name_in_the_Archive_System__DOKID}
+            alias:
+              - name: Document_Name_in_the_Archive_System__DOKID
+                value: accountspayables_universaljournalheader-7409$_$Document_Name_in_the_Archive_System__DOKID
+        - columnName: Identification_of_an_arc_in_a_DRP_network__ARCID
+          type: NONE
+          expression:
+            expressionStatement: ${Identification_of_an_arc_in_a_DRP_network__ARCID}
+            alias:
+              - name: Identification_of_an_arc_in_a_DRP_network__ARCID
+                value: accountspayables_universaljournalheader-7409$_$Identification_of_an_arc_in_a_DRP_network__ARCID
+        - columnName: Internal_Document_Type_for_Document_Control__IBLAR
+          type: NONE
+          expression:
+            expressionStatement: ${Internal_Document_Type_for_Document_Control__IBLAR}
+            alias:
+              - name: Internal_Document_Type_for_Document_Control__IBLAR
+                value: accountspayables_universaljournalheader-7409$_$Internal_Document_Type_for_Document_Control__IBLAR
+        - columnName: Reference_procedure__AWTYP
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_procedure__AWTYP}
+            alias:
+              - name: Reference_procedure__AWTYP
+                value: accountspayables_universaljournalheader-7409$_$Reference_procedure__AWTYP
+        - columnName: Reference_Key__AWKEY
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_Key__AWKEY}
+            alias:
+              - name: Reference_Key__AWKEY
+                value: accountspayables_universaljournalheader-7409$_$Reference_Key__AWKEY
+        - columnName: Financial_Management_Area__FIKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Financial_Management_Area__FIKRS}
+            alias:
+              - name: Financial_Management_Area__FIKRS
+                value: accountspayables_universaljournalheader-7409$_$Financial_Management_Area__FIKRS
+        - columnName: Local_Currency__HWAER
+          type: NONE
+          expression:
+            expressionStatement: ${Local_Currency__HWAER}
+            alias:
+              - name: Local_Currency__HWAER
+                value: accountspayables_universaljournalheader-7409$_$Local_Currency__HWAER
+        - columnName: Currency_Key_of_Second_Local_Currency__HWAE2
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key_of_Second_Local_Currency__HWAE2}
+            alias:
+              - name: Currency_Key_of_Second_Local_Currency__HWAE2
+                value: accountspayables_universaljournalheader-7409$_$Currency_Key_of_Second_Local_Currency__HWAE2
+        - columnName: Currency_Key_of_Third_Local_Currency__HWAE3
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key_of_Third_Local_Currency__HWAE3}
+            alias:
+              - name: Currency_Key_of_Third_Local_Currency__HWAE3
+                value: accountspayables_universaljournalheader-7409$_$Currency_Key_of_Third_Local_Currency__HWAE3
+        - columnName: Exchange_Rate_for_the_Second_Local_Currency__KURS2
+          type: NONE
+          expression:
+            expressionStatement: ${Exchange_Rate_for_the_Second_Local_Currency__KURS2}
+            alias:
+              - name: Exchange_Rate_for_the_Second_Local_Currency__KURS2
+                value: accountspayables_universaljournalheader-7409$_$Exchange_Rate_for_the_Second_Local_Currency__KURS2
+        - columnName: Exchange_Rate_for_the_Third_Local_Currency__KURS3
+          type: NONE
+          expression:
+            expressionStatement: ${Exchange_Rate_for_the_Third_Local_Currency__KURS3}
+            alias:
+              - name: Exchange_Rate_for_the_Third_Local_Currency__KURS3
+                value: accountspayables_universaljournalheader-7409$_$Exchange_Rate_for_the_Third_Local_Currency__KURS3
+        - columnName: Source_Currency_for_Currency_Translation__BASW2
+          type: NONE
+          expression:
+            expressionStatement: ${Source_Currency_for_Currency_Translation__BASW2}
+            alias:
+              - name: Source_Currency_for_Currency_Translation__BASW2
+                value: accountspayables_universaljournalheader-7409$_$Source_Currency_for_Currency_Translation__BASW2
+        - columnName: Source_Currency_for_Currency_Translation__BASW3
+          type: NONE
+          expression:
+            expressionStatement: ${Source_Currency_for_Currency_Translation__BASW3}
+            alias:
+              - name: Source_Currency_for_Currency_Translation__BASW3
+                value: accountspayables_universaljournalheader-7409$_$Source_Currency_for_Currency_Translation__BASW3
+        - columnName: Translation_Date_Type_for_Second_Local_Currency__UMRD2
+          type: NONE
+          expression:
+            expressionStatement: ${Translation_Date_Type_for_Second_Local_Currency__UMRD2}
+            alias:
+              - name: Translation_Date_Type_for_Second_Local_Currency__UMRD2
+                value: accountspayables_universaljournalheader-7409$_$Translation_Date_Type_for_Second_Local_Currency__UMRD2
+        - columnName: Translation_Date_Type_for_Third_Local_Currency__UMRD3
+          type: NONE
+          expression:
+            expressionStatement: ${Translation_Date_Type_for_Third_Local_Currency__UMRD3}
+            alias:
+              - name: Translation_Date_Type_for_Third_Local_Currency__UMRD3
+                value: accountspayables_universaljournalheader-7409$_$Translation_Date_Type_for_Third_Local_Currency__UMRD3
+        - columnName: Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Document_Is_Flagged_for_Reversal__XSTOV}
+            alias:
+              - name: Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Document_Is_Flagged_for_Reversal__XSTOV
+        - columnName: Planned_Date_for_the_Reverse_Posting__STODT
+          type: NONE
+          expression:
+            expressionStatement: ${Planned_Date_for_the_Reverse_Posting__STODT}
+            alias:
+              - name: Planned_Date_for_the_Reverse_Posting__STODT
+                value: accountspayables_universaljournalheader-7409$_$Planned_Date_for_the_Reverse_Posting__STODT
+        - columnName: Calculate_Tax_Automatically__XMWST
+          type: NONE
+          expression:
+            expressionStatement: ${Calculate_Tax_Automatically__XMWST}
+            alias:
+              - name: Calculate_Tax_Automatically__XMWST
+                value: accountspayables_universaljournalheader-7409$_$Calculate_Tax_Automatically__XMWST
+        - columnName: Currency_Type_of_Second_Local_Currency__CURT2
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Type_of_Second_Local_Currency__CURT2}
+            alias:
+              - name: Currency_Type_of_Second_Local_Currency__CURT2
+                value: accountspayables_universaljournalheader-7409$_$Currency_Type_of_Second_Local_Currency__CURT2
+        - columnName: Currency_Type_of_Third_Local_Currency__CURT3
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Type_of_Third_Local_Currency__CURT3}
+            alias:
+              - name: Currency_Type_of_Third_Local_Currency__CURT3
+                value: accountspayables_universaljournalheader-7409$_$Currency_Type_of_Third_Local_Currency__CURT3
+        - columnName: Exchange_Rate_Type__KUTY2
+          type: NONE
+          expression:
+            expressionStatement: ${Exchange_Rate_Type__KUTY2}
+            alias:
+              - name: Exchange_Rate_Type__KUTY2
+                value: accountspayables_universaljournalheader-7409$_$Exchange_Rate_Type__KUTY2
+        - columnName: Exchange_Rate_Type__KUTY3
+          type: NONE
+          expression:
+            expressionStatement: ${Exchange_Rate_Type__KUTY3}
+            alias:
+              - name: Exchange_Rate_Type__KUTY3
+                value: accountspayables_universaljournalheader-7409$_$Exchange_Rate_Type__KUTY3
+        - columnName: G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+          type: NONE
+          expression:
+            expressionStatement: ${G_L_Account_Amounts_Entered_Exclude_Tax__XSNET}
+            alias:
+              - name: G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+                value: accountspayables_universaljournalheader-7409$_$G_L_Account_Amounts_Entered_Exclude_Tax__XSNET
+        - columnName: Source_Company_Code__AUSBK
+          type: NONE
+          expression:
+            expressionStatement: ${Source_Company_Code__AUSBK}
+            alias:
+              - name: Source_Company_Code__AUSBK
+                value: accountspayables_universaljournalheader-7409$_$Source_Company_Code__AUSBK
+        - columnName: TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+          type: NONE
+          expression:
+            expressionStatement: ${TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR}
+            alias:
+              - name: TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+                value: accountspayables_universaljournalheader-7409$_$TSP_Use_Sales_Tax_Entered_on_Detail_Screen__XUSVR
+        - columnName: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+          type: NONE
+          expression:
+            expressionStatement: ${DUEVO_Decision_Field_for_Annual_Notification__DUEFL}
+            alias:
+              - name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+                value: accountspayables_universaljournalheader-7409$_$DUEVO_Decision_Field_for_Annual_Notification__DUEFL
+        - columnName: Logical_system_of_source_document__AWSYS
+          type: NONE
+          expression:
+            expressionStatement: ${Logical_system_of_source_document__AWSYS}
+            alias:
+              - name: Logical_system_of_source_document__AWSYS
+                value: accountspayables_universaljournalheader-7409$_$Logical_system_of_source_document__AWSYS
+        - columnName: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Foreign_Currency_Translation_for_Tax_Items__TXKRS}
+            alias:
+              - name: Foreign_Currency_Translation_for_Tax_Items__TXKRS
+                value: accountspayables_universaljournalheader-7409$_$Foreign_Currency_Translation_for_Tax_Items__TXKRS
+        - columnName: Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS}
+            alias:
+              - name: Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+                value: accountspayables_universaljournalheader-7409$_$Rate_for_Tax_Values_in_Reporting_Currency__CTXKRS
+        - columnName: Lot_Number_for_Documents__LOTKZ
+          type: NONE
+          expression:
+            expressionStatement: ${Lot_Number_for_Documents__LOTKZ}
+            alias:
+              - name: Lot_Number_for_Documents__LOTKZ
+                value: accountspayables_universaljournalheader-7409$_$Lot_Number_for_Documents__LOTKZ
+        - columnName: Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF}
+            alias:
+              - name: Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Customer_Bill_of_Exchange_Payment_Before_Due_Date__XWVOF
+        - columnName: Reason_for_Reversal_or_Inverse_Posting__STGRD
+          type: NONE
+          expression:
+            expressionStatement: ${Reason_for_Reversal_or_Inverse_Posting__STGRD}
+            alias:
+              - name: Reason_for_Reversal_or_Inverse_Posting__STGRD
+                value: accountspayables_universaljournalheader-7409$_$Reason_for_Reversal_or_Inverse_Posting__STGRD
+        - columnName: Name_of_User_Who_Parked_This_Document__PPNAM
+          type: NONE
+          expression:
+            expressionStatement: ${Name_of_User_Who_Parked_This_Document__PPNAM}
+            alias:
+              - name: Name_of_User_Who_Parked_This_Document__PPNAM
+                value: accountspayables_universaljournalheader-7409$_$Name_of_User_Who_Parked_This_Document__PPNAM
+        - columnName: PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+          type: NONE
+          expression:
+            expressionStatement: ${PP_Planning_calendar_start_date_for_period_calculation__PPDAT}
+            alias:
+              - name: PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+                value: accountspayables_universaljournalheader-7409$_$PP_Planning_calendar_start_date_for_period_calculation__PPDAT
+        - columnName: Time_of_Parking__PPTME
+          type: NONE
+          expression:
+            expressionStatement: ${Time_of_Parking__PPTME}
+            alias:
+              - name: Time_of_Parking__PPTME
+                value: accountspayables_universaljournalheader-7409$_$Time_of_Parking__PPTME
+        - columnName: Bank_Branch__BRNCH
+          type: NONE
+          expression:
+            expressionStatement: ${Bank_Branch__BRNCH}
+            alias:
+              - name: Bank_Branch__BRNCH
+                value: accountspayables_universaljournalheader-7409$_$Bank_Branch__BRNCH
+        - columnName: Number_of_pages_of_invoice__NUMPG
+          type: NONE
+          expression:
+            expressionStatement: ${Number_of_pages_of_invoice__NUMPG}
+            alias:
+              - name: Number_of_pages_of_invoice__NUMPG
+                value: accountspayables_universaljournalheader-7409$_$Number_of_pages_of_invoice__NUMPG
+        - columnName: Indicator_entry_represents_a_discount_document__ADISC
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_entry_represents_a_discount_document__ADISC}
+            alias:
+              - name: Indicator_entry_represents_a_discount_document__ADISC
+                value: accountspayables_universaljournalheader-7409$_$Indicator_entry_represents_a_discount_document__ADISC
+        - columnName: Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_Key_1_Internal_for_Document_Header__XREF1_HD}
+            alias:
+              - name: Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+                value: accountspayables_universaljournalheader-7409$_$Reference_Key_1_Internal_for_Document_Header__XREF1_HD
+        - columnName: Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Reference_Key_2_Internal_for_Document_Header__XREF2_HD}
+            alias:
+              - name: Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+                value: accountspayables_universaljournalheader-7409$_$Reference_Key_2_Internal_for_Document_Header__XREF2_HD
+        - columnName: Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+          type: NONE
+          expression:
+            expressionStatement: ${Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL}
+            alias:
+              - name: Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+                value: accountspayables_universaljournalheader-7409$_$Specifies_Whether_Document_Is_Reversal_Doc_or_Reversed_Doc__XREVERSAL
+        - columnName: Invoice_Receipt_Date__REINDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Invoice_Receipt_Date__REINDAT}
+            alias:
+              - name: Invoice_Receipt_Date__REINDAT
+                value: accountspayables_universaljournalheader-7409$_$Invoice_Receipt_Date__REINDAT
+        - columnName: AccountsPayables_UniversalJournalHeader_Ledger__RLDNR
+          type: NONE
+          expression:
+            expressionStatement: ${AccountsPayables_UniversalJournalHeader_Ledger__RLDNR}
+            alias:
+              - name: AccountsPayables_UniversalJournalHeader_Ledger__RLDNR
+                value: accountspayables_universaljournalheader-7409$_$Ledger__RLDNR
+        - columnName: HCM_Localization_Including_MOLGA_00__LDGRP
+          type: NONE
+          expression:
+            expressionStatement: ${HCM_Localization_Including_MOLGA_00__LDGRP}
+            alias:
+              - name: HCM_Localization_Including_MOLGA_00__LDGRP
+                value: accountspayables_universaljournalheader-7409$_$HCM_Localization_Including_MOLGA_00__LDGRP
+        - columnName: Real_Estate_Management_Mandate__PROPMANO
+          type: NONE
+          expression:
+            expressionStatement: ${Real_Estate_Management_Mandate__PROPMANO}
+            alias:
+              - name: Real_Estate_Management_Mandate__PROPMANO
+                value: accountspayables_universaljournalheader-7409$_$Real_Estate_Management_Mandate__PROPMANO
+        - columnName: Alternative_Reference_Number__XBLNR_ALT
+          type: NONE
+          expression:
+            expressionStatement: ${Alternative_Reference_Number__XBLNR_ALT}
+            alias:
+              - name: Alternative_Reference_Number__XBLNR_ALT
+                value: accountspayables_universaljournalheader-7409$_$Alternative_Reference_Number__XBLNR_ALT
+        - columnName: Tax_Reporting_Date__VATDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Reporting_Date__VATDATE}
+            alias:
+              - name: Tax_Reporting_Date__VATDATE
+                value: accountspayables_universaljournalheader-7409$_$Tax_Reporting_Date__VATDATE
+        - columnName: Classification_of_an_FI_Document__DOCCAT
+          type: NONE
+          expression:
+            expressionStatement: ${Classification_of_an_FI_Document__DOCCAT}
+            alias:
+              - name: Classification_of_an_FI_Document__DOCCAT
+                value: accountspayables_universaljournalheader-7409$_$Classification_of_an_FI_Document__DOCCAT
+        - columnName: Terms_of_Payment_Must_Be_Split__XSPLIT
+          type: NONE
+          expression:
+            expressionStatement: ${Terms_of_Payment_Must_Be_Split__XSPLIT}
+            alias:
+              - name: Terms_of_Payment_Must_Be_Split__XSPLIT
+                value: accountspayables_universaljournalheader-7409$_$Terms_of_Payment_Must_Be_Split__XSPLIT
+        - columnName: Cash_Relevant_Document__CASH_ALLOC
+          type: NONE
+          expression:
+            expressionStatement: ${Cash_Relevant_Document__CASH_ALLOC}
+            alias:
+              - name: Cash_Relevant_Document__CASH_ALLOC
+                value: accountspayables_universaljournalheader-7409$_$Cash_Relevant_Document__CASH_ALLOC
+        - columnName: Follow_on_document_indicator__FOLLOW_ON
+          type: NONE
+          expression:
+            expressionStatement: ${Follow_on_document_indicator__FOLLOW_ON}
+            alias:
+              - name: Follow_on_document_indicator__FOLLOW_ON
+                value: accountspayables_universaljournalheader-7409$_$Follow_on_document_indicator__FOLLOW_ON
+        - columnName: Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+          type: NONE
+          expression:
+            expressionStatement: ${Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG}
+            alias:
+              - name: Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+                value: accountspayables_universaljournalheader-7409$_$Doc_Contains_Open_Item_that_Was_Transferred_During_Reorg__XREORG
+        - columnName: Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+          type: NONE
+          expression:
+            expressionStatement: ${Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET}
+            alias:
+              - name: Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+                value: accountspayables_universaljournalheader-7409$_$Defines_Subset_of_Components_for_the_FI_CO_Interface__SUBSET
+        - columnName: Exchange_Rate_Type__KURST
+          type: NONE
+          expression:
+            expressionStatement: ${Exchange_Rate_Type__KURST}
+            alias:
+              - name: Exchange_Rate_Type__KURST
+                value: accountspayables_universaljournalheader-7409$_$Exchange_Rate_Type__KURST
+        - columnName: Market_Data_Exchange_Rate__KURSX
+          type: NONE
+          expression:
+            expressionStatement: ${Market_Data_Exchange_Rate__KURSX}
+            alias:
+              - name: Market_Data_Exchange_Rate__KURSX
+                value: accountspayables_universaljournalheader-7409$_$Market_Data_Exchange_Rate__KURSX
+        - columnName: Market_Data_Exchange_Rate_2__KUR2X
+          type: NONE
+          expression:
+            expressionStatement: ${Market_Data_Exchange_Rate_2__KUR2X}
+            alias:
+              - name: Market_Data_Exchange_Rate_2__KUR2X
+                value: accountspayables_universaljournalheader-7409$_$Market_Data_Exchange_Rate_2__KUR2X
+        - columnName: Market_Data_Exchange_Rate_3__KUR3X
+          type: NONE
+          expression:
+            expressionStatement: ${Market_Data_Exchange_Rate_3__KUR3X}
+            alias:
+              - name: Market_Data_Exchange_Rate_3__KUR3X
+                value: accountspayables_universaljournalheader-7409$_$Market_Data_Exchange_Rate_3__KUR3X
+        - columnName: Document_Originates_from_Multi_Currency_Accounting__XMCA
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Originates_from_Multi_Currency_Accounting__XMCA}
+            alias:
+              - name: Document_Originates_from_Multi_Currency_Accounting__XMCA
+                value: accountspayables_universaljournalheader-7409$_$Document_Originates_from_Multi_Currency_Accounting__XMCA
+        - columnName: Date_of_Resubmission__RESUBMISSION
+          type: NONE
+          expression:
+            expressionStatement: ${Date_of_Resubmission__RESUBMISSION}
+            alias:
+              - name: Date_of_Resubmission__RESUBMISSION
+                value: accountspayables_universaljournalheader-7409$_$Date_of_Resubmission__RESUBMISSION
+        - columnName: Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+          type: NONE
+          expression:
+            expressionStatement: ${Logical_System_of_the_Sender__LOGSYSTEM_SENDER}
+            alias:
+              - name: Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+                value: accountspayables_universaljournalheader-7409$_$Logical_System_of_the_Sender__LOGSYSTEM_SENDER
+        - columnName: Company_Code_in_Sender_System__BUKRS_SENDER
+          type: NONE
+          expression:
+            expressionStatement: ${Company_Code_in_Sender_System__BUKRS_SENDER}
+            alias:
+              - name: Company_Code_in_Sender_System__BUKRS_SENDER
+                value: accountspayables_universaljournalheader-7409$_$Company_Code_in_Sender_System__BUKRS_SENDER
+        - columnName: Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER}
+            alias:
+              - name: Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+                value: accountspayables_universaljournalheader-7409$_$Document_Number_of_an_Accounting_Document_in_Sender_System__BELNR_SENDER
+        - columnName: Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+          type: NONE
+          expression:
+            expressionStatement: ${Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER}
+            alias:
+              - name: Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+                value: accountspayables_universaljournalheader-7409$_$Fiscal_Year_of_an_Accounting_Document_in_the_Sender_System__GJAHR_SENDER
+        - columnName: Internally_Assigned_SubID_for_AWKEY__INTSUBID
+          type: NONE
+          expression:
+            expressionStatement: ${Internally_Assigned_SubID_for_AWKEY__INTSUBID}
+            alias:
+              - name: Internally_Assigned_SubID_for_AWKEY__INTSUBID
+                value: accountspayables_universaljournalheader-7409$_$Internally_Assigned_SubID_for_AWKEY__INTSUBID
+        - columnName: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+          type: NONE
+          expression:
+            expressionStatement: ${Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV}
+            alias:
+              - name: Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+                value: accountspayables_universaljournalheader-7409$_$Reversal_Reference_Organizations_of_Document_to_Be_Reversed__AWORG_REV
+        - columnName: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+          type: NONE
+          expression:
+            expressionStatement: ${Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV}
+            alias:
+              - name: Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+                value: accountspayables_universaljournalheader-7409$_$Reversal_Reference_Document_No_of_Document_to_Be_Reversed__AWREF_REV
+        - columnName: Identifier_for_reversal_document__XREVERSING
+          type: NONE
+          expression:
+            expressionStatement: ${Identifier_for_reversal_document__XREVERSING}
+            alias:
+              - name: Identifier_for_reversal_document__XREVERSING
+                value: accountspayables_universaljournalheader-7409$_$Identifier_for_reversal_document__XREVERSING
+        - columnName: Indicator_Document_was_reversed__XREVERSED
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Document_was_reversed__XREVERSED}
+            alias:
+              - name: Indicator_Document_was_reversed__XREVERSED
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Document_was_reversed__XREVERSED
+        - columnName: General_Ledger_Business_Transaction_Group__GLBTGRP
+          type: NONE
+          expression:
+            expressionStatement: ${General_Ledger_Business_Transaction_Group__GLBTGRP}
+            alias:
+              - name: General_Ledger_Business_Transaction_Group__GLBTGRP
+                value: accountspayables_universaljournalheader-7409$_$General_Ledger_Business_Transaction_Group__GLBTGRP
+        - columnName: CO_Business_Transaction__CO_VRGNG
+          type: NONE
+          expression:
+            expressionStatement: ${CO_Business_Transaction__CO_VRGNG}
+            alias:
+              - name: CO_Business_Transaction__CO_VRGNG
+                value: accountspayables_universaljournalheader-7409$_$CO_Business_Transaction__CO_VRGNG
+        - columnName: Document_Type_of_Reference_Document__CO_REFBT
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Type_of_Reference_Document__CO_REFBT}
+            alias:
+              - name: Document_Type_of_Reference_Document__CO_REFBT
+                value: accountspayables_universaljournalheader-7409$_$Document_Type_of_Reference_Document__CO_REFBT
+        - columnName: For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+          type: NONE
+          expression:
+            expressionStatement: ${For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN}
+            alias:
+              - name: For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+                value: accountspayables_universaljournalheader-7409$_$For_ALE_CO_Document_Number_in_Generating_System__CO_ALEBN
+        - columnName: Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+          type: NONE
+          expression:
+            expressionStatement: ${Special_Valuation_Date_for_Cost_Accounting__CO_VALDT}
+            alias:
+              - name: Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+                value: accountspayables_universaljournalheader-7409$_$Special_Valuation_Date_for_Cost_Accounting__CO_VALDT
+        - columnName: CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+          type: NONE
+          expression:
+            expressionStatement: ${CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER}
+            alias:
+              - name: CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+                value: accountspayables_universaljournalheader-7409$_$CO_Document_Number_of_Controlling_Document_in_Sender_System__CO_BELNR_SENDER
+        - columnName: Controlling_Area_in_Sender_System__KOKRS_SENDER
+          type: NONE
+          expression:
+            expressionStatement: ${Controlling_Area_in_Sender_System__KOKRS_SENDER}
+            alias:
+              - name: Controlling_Area_in_Sender_System__KOKRS_SENDER
+                value: accountspayables_universaljournalheader-7409$_$Controlling_Area_in_Sender_System__KOKRS_SENDER
+        - columnName: Accounting_Principle__ACC_PRINCIPLE
+          type: NONE
+          expression:
+            expressionStatement: ${Accounting_Principle__ACC_PRINCIPLE}
+            alias:
+              - name: Accounting_Principle__ACC_PRINCIPLE
+                value: accountspayables_universaljournalheader-7409$_$Accounting_Principle__ACC_PRINCIPLE
+        - columnName: Data_Filter_Value_for_Data_Aging___DATAAGING
+          type: NONE
+          expression:
+            expressionStatement: ${Data_Filter_Value_for_Data_Aging___DATAAGING}
+            alias:
+              - name: Data_Filter_Value_for_Data_Aging___DATAAGING
+                value: accountspayables_universaljournalheader-7409$_$Data_Filter_Value_for_Data_Aging___DATAAGING
+        - columnName: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+          type: NONE
+          expression:
+            expressionStatement: ${Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN}
+            alias:
+              - name: Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+                value: accountspayables_universaljournalheader-7409$_$Transfer_Variant_for_Intercompany_Asset_Transfers__TRAVA_PN
+        - columnName: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN}
+            alias:
+              - name: Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Document_Was_Entered_LDGRP_Specific__LDGRPSPEC_PN
+        - columnName: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Posting_with_Area_Limitation__AFABESPEC_PN}
+            alias:
+              - name: Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Posting_with_Area_Limitation__AFABESPEC_PN
+        - columnName: Secondary_journal_entry__XSECONDARY
+          type: NONE
+          expression:
+            expressionStatement: ${Secondary_journal_entry__XSECONDARY}
+            alias:
+              - name: Secondary_journal_entry__XSECONDARY
+                value: accountspayables_universaljournalheader-7409$_$Secondary_journal_entry__XSECONDARY
+        - columnName: Reprocessing_status_code__REPROCESSING_STATUS_CODE
+          type: NONE
+          expression:
+            expressionStatement: ${Reprocessing_status_code__REPROCESSING_STATUS_CODE}
+            alias:
+              - name: Reprocessing_status_code__REPROCESSING_STATUS_CODE
+                value: accountspayables_universaljournalheader-7409$_$Reprocessing_status_code__REPROCESSING_STATUS_CODE
+        - columnName: Partial_Processing_Indicator__TRR_PARTIAL_IND
+          type: NONE
+          expression:
+            expressionStatement: ${Partial_Processing_Indicator__TRR_PARTIAL_IND}
+            alias:
+              - name: Partial_Processing_Indicator__TRR_PARTIAL_IND
+                value: accountspayables_universaljournalheader-7409$_$Partial_Processing_Indicator__TRR_PARTIAL_IND
+        - columnName: Invoice_Type__ANXTYPE
+          type: NONE
+          expression:
+            expressionStatement: ${Invoice_Type__ANXTYPE}
+            alias:
+              - name: Invoice_Type__ANXTYPE
+                value: accountspayables_universaljournalheader-7409$_$Invoice_Type__ANXTYPE
+        - columnName: Annexation_Amount__ANXAMNT
+          type: NONE
+          expression:
+            expressionStatement: ${Annexation_Amount__ANXAMNT}
+            alias:
+              - name: Annexation_Amount__ANXAMNT
+                value: accountspayables_universaljournalheader-7409$_$Annexation_Amount__ANXAMNT
+        - columnName: Annexation_Percentage__ANXPERC
+          type: NONE
+          expression:
+            expressionStatement: ${Annexation_Percentage__ANXPERC}
+            alias:
+              - name: Annexation_Percentage__ANXPERC
+                value: accountspayables_universaljournalheader-7409$_$Annexation_Percentage__ANXPERC
+        - columnName: VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+          type: NONE
+          expression:
+            expressionStatement: ${VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC}
+            alias:
+              - name: VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+                value: accountspayables_universaljournalheader-7409$_$VAT_indicator_contain_run_date_of_vat_file__ZVAT_INDC
+        - columnName: Document_Status__SAPF15_STATUS
+          type: NONE
+          expression:
+            expressionStatement: ${Document_Status__SAPF15_STATUS}
+            alias:
+              - name: Document_Status__SAPF15_STATUS
+                value: accountspayables_universaljournalheader-7409$_$Document_Status__SAPF15_STATUS
+        - columnName: Document_category_payment_requests__PSOTY
+          type: NONE
+          expression:
+            expressionStatement: ${Document_category_payment_requests__PSOTY}
+            alias:
+              - name: Document_category_payment_requests__PSOTY
+                value: accountspayables_universaljournalheader-7409$_$Document_category_payment_requests__PSOTY
+        - columnName: Reason__PSOAK
+          type: NONE
+          expression:
+            expressionStatement: ${Reason__PSOAK}
+            alias:
+              - name: Reason__PSOAK
+                value: accountspayables_universaljournalheader-7409$_$Reason__PSOAK
+        - columnName: Region__PSOKS
+          type: NONE
+          expression:
+            expressionStatement: ${Region__PSOKS}
+            alias:
+              - name: Region__PSOKS
+                value: accountspayables_universaljournalheader-7409$_$Region__PSOKS
+        - columnName: Reason_for_reversal_IS_PS_requests__PSOSG
+          type: NONE
+          expression:
+            expressionStatement: ${Reason_for_reversal_IS_PS_requests__PSOSG}
+            alias:
+              - name: Reason_for_reversal_IS_PS_requests__PSOSG
+                value: accountspayables_universaljournalheader-7409$_$Reason_for_reversal_IS_PS_requests__PSOSG
+        - columnName: IS_PS_File_number__PSOFN
+          type: NONE
+          expression:
+            expressionStatement: ${IS_PS_File_number__PSOFN}
+            alias:
+              - name: IS_PS_File_number__PSOFN
+                value: accountspayables_universaljournalheader-7409$_$IS_PS_File_number__PSOFN
+        - columnName: Interest_Formula__INTFORM
+          type: NONE
+          expression:
+            expressionStatement: ${Interest_Formula__INTFORM}
+            alias:
+              - name: Interest_Formula__INTFORM
+                value: accountspayables_universaljournalheader-7409$_$Interest_Formula__INTFORM
+        - columnName: Interest_Calc_Date__INTDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Interest_Calc_Date__INTDATE}
+            alias:
+              - name: Interest_Calc_Date__INTDATE
+                value: accountspayables_universaljournalheader-7409$_$Interest_Calc_Date__INTDATE
+        - columnName: Posting_Day__PSOBT
+          type: NONE
+          expression:
+            expressionStatement: ${Posting_Day__PSOBT}
+            alias:
+              - name: Posting_Day__PSOBT
+                value: accountspayables_universaljournalheader-7409$_$Posting_Day__PSOBT
+        - columnName: Actual_posting__PSOZL
+          type: NONE
+          expression:
+            expressionStatement: ${Actual_posting__PSOZL}
+            alias:
+              - name: Actual_posting__PSOZL
+                value: accountspayables_universaljournalheader-7409$_$Actual_posting__PSOZL
+        - columnName: '1_Due_date__PSODT'
+          type: NONE
+          expression:
+            expressionStatement: ${1_Due_date__PSODT}
+            alias:
+              - name: '1_Due_date__PSODT'
+                value: accountspayables_universaljournalheader-7409$_$1_Due_date__PSODT
+        - columnName: Last_changed_at__PSOTM
+          type: NONE
+          expression:
+            expressionStatement: ${Last_changed_at__PSOTM}
+            alias:
+              - name: Last_changed_at__PSOTM
+                value: accountspayables_universaljournalheader-7409$_$Last_changed_at__PSOTM
+        - columnName: Type_of_Payment_Transfer__FM_UMART
+          type: NONE
+          expression:
+            expressionStatement: ${Type_of_Payment_Transfer__FM_UMART}
+            alias:
+              - name: Type_of_Payment_Transfer__FM_UMART
+                value: accountspayables_universaljournalheader-7409$_$Type_of_Payment_Transfer__FM_UMART
+        - columnName: Payment_cards_Card_type__CCINS
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_cards_Card_type__CCINS}
+            alias:
+              - name: Payment_cards_Card_type__CCINS
+                value: accountspayables_universaljournalheader-7409$_$Payment_cards_Card_type__CCINS
+        - columnName: Payment_cards_Card_number__CCNUM
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_cards_Card_number__CCNUM}
+            alias:
+              - name: Payment_cards_Card_number__CCNUM
+                value: accountspayables_universaljournalheader-7409$_$Payment_cards_Card_number__CCNUM
+        - columnName: Payment_Statistical_Sampling_Block__SSBLK
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_Statistical_Sampling_Block__SSBLK}
+            alias:
+              - name: Payment_Statistical_Sampling_Block__SSBLK
+                value: accountspayables_universaljournalheader-7409$_$Payment_Statistical_Sampling_Block__SSBLK
+        - columnName: Lot_Number_for_Documents__BATCH
+          type: NONE
+          expression:
+            expressionStatement: ${Lot_Number_for_Documents__BATCH}
+            alias:
+              - name: Lot_Number_for_Documents__BATCH
+                value: accountspayables_universaljournalheader-7409$_$Lot_Number_for_Documents__BATCH
+        - columnName: Server_Name__SNAME
+          type: NONE
+          expression:
+            expressionStatement: ${Server_Name__SNAME}
+            alias:
+              - name: Server_Name__SNAME
+                value: accountspayables_universaljournalheader-7409$_$Server_Name__SNAME
+        - columnName: Sampled_Invoice_by_Payment_Certification__SAMPLED
+          type: NONE
+          expression:
+            expressionStatement: ${Sampled_Invoice_by_Payment_Certification__SAMPLED}
+            alias:
+              - name: Sampled_Invoice_by_Payment_Certification__SAMPLED
+                value: accountspayables_universaljournalheader-7409$_$Sampled_Invoice_by_Payment_Certification__SAMPLED
+        - columnName: Include_Exclude_Flag__EXCLUDE_FLAG
+          type: NONE
+          expression:
+            expressionStatement: ${Include_Exclude_Flag__EXCLUDE_FLAG}
+            alias:
+              - name: Include_Exclude_Flag__EXCLUDE_FLAG
+                value: accountspayables_universaljournalheader-7409$_$Include_Exclude_Flag__EXCLUDE_FLAG
+        - columnName: Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND}
+            alias:
+              - name: Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Doc_index_compilation_active_for_purchase_orders__BLIND
+        - columnName: Treasury_Offset_Status__OFFSET_STATUS
+          type: NONE
+          expression:
+            expressionStatement: ${Treasury_Offset_Status__OFFSET_STATUS}
+            alias:
+              - name: Treasury_Offset_Status__OFFSET_STATUS
+                value: accountspayables_universaljournalheader-7409$_$Treasury_Offset_Status__OFFSET_STATUS
+        - columnName: Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+          type: NONE
+          expression:
+            expressionStatement: ${Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT}
+            alias:
+              - name: Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+                value: accountspayables_universaljournalheader-7409$_$Date_Record_Referred_to_Treasury__OFFSET_REFER_DAT
+        - columnName: Reason_for_Late_Payment__PENRC
+          type: NONE
+          expression:
+            expressionStatement: ${Reason_for_Late_Payment__PENRC}
+            alias:
+              - name: Reason_for_Late_Payment__PENRC
+                value: accountspayables_universaljournalheader-7409$_$Reason_for_Late_Payment__PENRC
+        - columnName: Number_of_the_Document_Condition__KNUMV
+          type: NONE
+          expression:
+            expressionStatement: ${Number_of_the_Document_Condition__KNUMV}
+            alias:
+              - name: Number_of_the_Document_Condition__KNUMV
+                value: accountspayables_universaljournalheader-7409$_$Number_of_the_Document_Condition__KNUMV
+        - columnName: Document_block__BLO
+          type: NONE
+          expression:
+            expressionStatement: ${Document_block__BLO}
+            alias:
+              - name: Document_block__BLO
+                value: accountspayables_universaljournalheader-7409$_$Document_block__BLO
+        - columnName: Counter_value__CNT
+          type: NONE
+          expression:
+            expressionStatement: ${Counter_value__CNT}
+            alias:
+              - name: Counter_value__CNT
+                value: accountspayables_universaljournalheader-7409$_$Counter_value__CNT
+        - columnName: Type_of_Payment_Basis_Document__PYBASTYP
+          type: NONE
+          expression:
+            expressionStatement: ${Type_of_Payment_Basis_Document__PYBASTYP}
+            alias:
+              - name: Type_of_Payment_Basis_Document__PYBASTYP
+                value: accountspayables_universaljournalheader-7409$_$Type_of_Payment_Basis_Document__PYBASTYP
+        - columnName: Payment_Basis_Document_Number__PYBASNO
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_Basis_Document_Number__PYBASNO}
+            alias:
+              - name: Payment_Basis_Document_Number__PYBASNO
+                value: accountspayables_universaljournalheader-7409$_$Payment_Basis_Document_Number__PYBASNO
+        - columnName: Payment_Basis_Document_Date__PYBASDAT
+          type: NONE
+          expression:
+            expressionStatement: ${Payment_Basis_Document_Date__PYBASDAT}
+            alias:
+              - name: Payment_Basis_Document_Date__PYBASDAT
+                value: accountspayables_universaljournalheader-7409$_$Payment_Basis_Document_Date__PYBASDAT
+        - columnName: IBAN_International_Bank_Account_Number__PYIBAN
+          type: NONE
+          expression:
+            expressionStatement: ${IBAN_International_Bank_Account_Number__PYIBAN}
+            alias:
+              - name: IBAN_International_Bank_Account_Number__PYIBAN
+                value: accountspayables_universaljournalheader-7409$_$IBAN_International_Bank_Account_Number__PYIBAN
+        - columnName: Incoming_Document_Number__INWARDNO_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Incoming_Document_Number__INWARDNO_HD}
+            alias:
+              - name: Incoming_Document_Number__INWARDNO_HD
+                value: accountspayables_universaljournalheader-7409$_$Incoming_Document_Number__INWARDNO_HD
+        - columnName: Incoming_Document_Date__INWARDDT_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Incoming_Document_Date__INWARDDT_HD}
+            alias:
+              - name: Incoming_Document_Date__INWARDDT_HD
+                value: accountspayables_universaljournalheader-7409$_$Incoming_Document_Date__INWARDDT_HD
+        - columnName: Parking_Transaction__PPTCOD
+          type: NONE
+          expression:
+            expressionStatement: ${Parking_Transaction__PPTCOD}
+            alias:
+              - name: Parking_Transaction__PPTCOD
+                value: accountspayables_universaljournalheader-7409$_$Parking_Transaction__PPTCOD
+        - columnName: Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+          type: NONE
+          expression:
+            expressionStatement: ${Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS}
+            alias:
+              - name: Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+                value: accountspayables_universaljournalheader-7409$_$Journal_Entry_Item_Removal_Status__ITEM_REMOVAL_STATUS
+        - columnName: Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD}
+            alias:
+              - name: Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Reference_1_in_the_Document__GLO_REF1_HD
+        - columnName: Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD}
+            alias:
+              - name: Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Date_1_in_the_Document__GLO_DAT1_HD
+        - columnName: Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD}
+            alias:
+              - name: Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Reference_2_in_the_Document__GLO_REF2_HD
+        - columnName: Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD}
+            alias:
+              - name: Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Date_2_in_the_Document__GLO_DAT2_HD
+        - columnName: Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD}
+            alias:
+              - name: Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Reference_3_in_the_Document__GLO_REF3_HD
+        - columnName: Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD}
+            alias:
+              - name: Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Date_3_in_the_Document__GLO_DAT3_HD
+        - columnName: Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD}
+            alias:
+              - name: Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Reference_4_in_the_Document__GLO_REF4_HD
+        - columnName: Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD}
+            alias:
+              - name: Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Date_4_in_the_Document__GLO_DAT4_HD
+        - columnName: Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD}
+            alias:
+              - name: Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Reference_5_in_the_Document__GLO_REF5_HD
+        - columnName: Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD}
+            alias:
+              - name: Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Date_5_in_the_Document__GLO_DAT5_HD
+        - columnName: Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD}
+            alias:
+              - name: Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_specific_Business_Partner_1_in_the_Document__GLO_BP1_HD
+        - columnName: Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD}
+            alias:
+              - name: Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+                value: accountspayables_universaljournalheader-7409$_$Country_Region_Specific_Business_Partner_2_in_the_Document__GLO_BP2_HD
+        - columnName: Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+          type: NONE
+          expression:
+            expressionStatement: ${Control_Posting_of_Entry_View__EV_POSTNG_CTRL}
+            alias:
+              - name: Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+                value: accountspayables_universaljournalheader-7409$_$Control_Posting_of_Entry_View__EV_POSTNG_CTRL
+        - columnName: Tax_Fulfillment_Date__FULFILLDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Fulfillment_Date__FULFILLDATE}
+            alias:
+              - name: Tax_Fulfillment_Date__FULFILLDATE
+                value: accountspayables_universaljournalheader-7409$_$Tax_Fulfillment_Date__FULFILLDATE
+        - columnName: Withholding_Tax_Reporting_Date__WHTDATE
+          type: NONE
+          expression:
+            expressionStatement: ${Withholding_Tax_Reporting_Date__WHTDATE}
+            alias:
+              - name: Withholding_Tax_Reporting_Date__WHTDATE
+                value: accountspayables_universaljournalheader-7409$_$Withholding_Tax_Reporting_Date__WHTDATE
+        - columnName: Business_Transaction_Type__CBTTYPE
+          type: NONE
+          expression:
+            expressionStatement: ${Business_Transaction_Type__CBTTYPE}
+            alias:
+              - name: Business_Transaction_Type__CBTTYPE
+                value: accountspayables_universaljournalheader-7409$_$Business_Transaction_Type__CBTTYPE
+        - columnName: Closing_step__CLOSINGSTEP
+          type: NONE
+          expression:
+            expressionStatement: ${Closing_step__CLOSINGSTEP}
+            alias:
+              - name: Closing_step__CLOSINGSTEP
+                value: accountspayables_universaljournalheader-7409$_$Closing_step__CLOSINGSTEP
+        - columnName: Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES}
+            alias:
+              - name: Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Lederspecific_values_provided_in_posting__XDIFFLEDGERVALUES
+        - columnName: Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING}
+            alias:
+              - name: Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Ledger_excluded_in_posting_using_ledgerspec_val__XLEDGERMISSING
+        - columnName: Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS}
+            alias:
+              - name: Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+                value: accountspayables_universaljournalheader-7409$_$Indicator_Posting_with_Unique_Currency_Types__XUNIQUECVTYPS
+        - columnName: Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Reporting_Country_Region__TAX_COUNTRY_HD}
+            alias:
+              - name: Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+                value: accountspayables_universaljournalheader-7409$_$Tax_Reporting_Country_Region__TAX_COUNTRY_HD
+    subtype: MODEL_BASED
+    materializedSource: false

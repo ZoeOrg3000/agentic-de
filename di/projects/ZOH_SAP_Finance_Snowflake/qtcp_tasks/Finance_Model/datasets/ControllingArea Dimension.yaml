@@ -1,0 +1,636 @@
+properties:
+  id: controllingarea_dimension-2040
+  name: ControllingArea Dimension
+  inputDatasets:
+    - datasetId: controllingarea_dimension-1218
+      name: ControllingArea Dimension
+      taskId: dimensions-6155
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Controlling_Area__KOKRS}
+          alias:
+            - name: Controlling_Area__KOKRS
+              value: Controlling_Area__KOKRS
+        id: controlling_area__kokrs
+      - datatype:
+          type: WSTRING
+          length: 25
+          originalTypeFull: NVARCHAR(25)
+        name: Name_of_the_controlling_area__BEZEI
+        nullable: true
+        expression:
+          expressionStatement: ${Name_of_the_controlling_area__BEZEI}
+          alias:
+            - name: Name_of_the_controlling_area__BEZEI
+              value: Name_of_the_controlling_area__BEZEI
+        id: name_of_the_controlling_area__bezei
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__WAERS
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_Key__WAERS}
+          alias:
+            - name: Currency_Key__WAERS
+              value: Currency_Key__WAERS
+        id: currency_key__waers
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Chart_of_Accounts__KTOPL
+        nullable: true
+        expression:
+          expressionStatement: ${Chart_of_Accounts__KTOPL}
+          alias:
+            - name: Chart_of_Accounts__KTOPL
+              value: Chart_of_Accounts__KTOPL
+        id: chart_of_accounts__ktopl
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Fiscal_Year_Variant__LMONA
+        nullable: true
+        expression:
+          expressionStatement: ${Fiscal_Year_Variant__LMONA}
+          alias:
+            - name: Fiscal_Year_Variant__LMONA
+              value: Fiscal_Year_Variant__LMONA
+        id: fiscal_year_variant__lmona
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Allocation_Indicator__KOKFI
+        nullable: true
+        expression:
+          expressionStatement: ${Allocation_Indicator__KOKFI}
+          alias:
+            - name: Allocation_Indicator__KOKFI
+              value: Allocation_Indicator__KOKFI
+        id: allocation_indicator__kokfi
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_System__LOGSYSTEM
+        nullable: true
+        expression:
+          expressionStatement: ${Logical_System__LOGSYSTEM}
+          alias:
+            - name: Logical_System__LOGSYSTEM
+              value: Logical_System__LOGSYSTEM
+        id: logical_system__logsystem
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Cost_center_distribution_method_using_ALE__ALEMT
+        nullable: true
+        expression:
+          expressionStatement: ${Cost_center_distribution_method_using_ALE__ALEMT}
+          alias:
+            - name: Cost_center_distribution_method_using_ALE__ALEMT
+              value: Cost_center_distribution_method_using_ALE__ALEMT
+        id: cost_center_distribution_method_using_ale__alemt
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_system_for_master_data_maintenance__MD_LOGSYSTEM
+        nullable: true
+        expression:
+          expressionStatement: ${Logical_system_for_master_data_maintenance__MD_LOGSYSTEM}
+          alias:
+            - name: Logical_system_for_master_data_maintenance__MD_LOGSYSTEM
+              value: Logical_system_for_master_data_maintenance__MD_LOGSYSTEM
+        id: logical_system_for_master_data_maintenance__md_logsystem
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Standard_Hierarchy_Area__KHINR
+        nullable: true
+        expression:
+          expressionStatement: ${Standard_Hierarchy_Area__KHINR}
+          alias:
+            - name: Standard_Hierarchy_Area__KHINR
+              value: Standard_Hierarchy_Area__KHINR
+        id: standard_hierarchy_area__khinr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Revenue_must_be_converted__KOMP1
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Revenue_must_be_converted__KOMP1}
+          alias:
+            - name: Indicator_Revenue_must_be_converted__KOMP1
+              value: Indicator_Revenue_must_be_converted__KOMP1
+        id: indicator_revenue_must_be_converted__komp1
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Productive_indicator_for_controlling_area__KOMP0
+        nullable: true
+        expression:
+          expressionStatement: ${Productive_indicator_for_controlling_area__KOMP0}
+          alias:
+            - name: Productive_indicator_for_controlling_area__KOMP0
+              value: Productive_indicator_for_controlling_area__KOMP0
+        id: productive_indicator_for_controlling_area__komp0
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_reserve_not_used_at_present__KOMP2
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_reserve_not_used_at_present__KOMP2}
+          alias:
+            - name: Indicator_reserve_not_used_at_present__KOMP2
+              value: Indicator_reserve_not_used_at_present__KOMP2
+        id: indicator_reserve_not_used_at_present__komp2
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Operating_concern__ERKRS
+        nullable: true
+        expression:
+          expressionStatement: ${Operating_concern__ERKRS}
+          alias:
+            - name: Operating_concern__ERKRS
+              value: Operating_concern__ERKRS
+        id: operating_concern__erkrs
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Dummy_Profit_Center__DPRCT
+        nullable: true
+        expression:
+          expressionStatement: ${Dummy_Profit_Center__DPRCT}
+          alias:
+            - name: Dummy_Profit_Center__DPRCT
+              value: Dummy_Profit_Center__DPRCT
+        id: dummy_profit_center__dprct
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Profit_center_area__PHINR
+        nullable: true
+        expression:
+          expressionStatement: ${Profit_center_area__PHINR}
+          alias:
+            - name: Profit_center_area__PHINR
+              value: Profit_center_area__PHINR
+        id: profit_center_area__phinr
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Profit_center_ledger__PCLDG
+        nullable: true
+        expression:
+          expressionStatement: ${Profit_center_ledger__PCLDG}
+          alias:
+            - name: Profit_center_ledger__PCLDG
+              value: Profit_center_ledger__PCLDG
+        id: profit_center_ledger__pcldg
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL
+        nullable: true
+        expression:
+          expressionStatement: ${Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL}
+          alias:
+            - name: Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL
+              value: Elimination_of_internal_bus_volume_for_Profit_Center_Acctg__PCBEL
+        id: elimination_of_internal_bus_volume_for_profit_center_acctg__pcbel
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK}
+          alias:
+            - name: Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK
+              value: Indicator_Different_Company_Code_Currency_is_Allowed__XWBUK
+        id: indicator_different_company_code_currency_is_allowed__xwbuk
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Standard_Hierarchy_Area__BPHINR
+        nullable: true
+        expression:
+          expressionStatement: ${Standard_Hierarchy_Area__BPHINR}
+          alias:
+            - name: Standard_Hierarchy_Area__BPHINR
+              value: Standard_Hierarchy_Area__BPHINR
+        id: standard_hierarchy_area__bphinr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_ALE_for_active_business_process_process_costs__XBPALE
+        nullable: true
+        expression:
+          expressionStatement: ${Indicator_ALE_for_active_business_process_process_costs__XBPALE}
+          alias:
+            - name: Indicator_ALE_for_active_business_process_process_costs__XBPALE
+              value: Indicator_ALE_for_active_business_process_process_costs__XBPALE
+        id: indicator_ale_for_active_business_process_process_costs__xbpale
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN
+        nullable: true
+        expression:
+          expressionStatement: ${Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN}
+          alias:
+            - name: Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN
+              value: Cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__KSTAR_FIN
+        id: cost_element_for_vendor_downpayments_w_o_purchase_ord_ref__kstar_fin
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID
+        nullable: true
+        expression:
+          expressionStatement: ${Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID}
+          alias:
+            - name: Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID
+              value: Revenue_type_for_debitor_downpayments_without_sales_ord_ref__KSTAR_FID
+        id: revenue_type_for_debitor_downpayments_without_sales_ord_ref__kstar_fid
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Local_Currency_for_Profit_Center_Accounting__PCACUR
+        nullable: true
+        expression:
+          expressionStatement: ${Local_Currency_for_Profit_Center_Accounting__PCACUR}
+          alias:
+            - name: Local_Currency_for_Profit_Center_Accounting__PCACUR
+              value: Local_Currency_for_Profit_Center_Accounting__PCACUR
+        id: local_currency_for_profit_center_accounting__pcacur
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Currency_type_of_the_profit_center_report_currency__PCACURTP
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_type_of_the_profit_center_report_currency__PCACURTP}
+          alias:
+            - name: Currency_type_of_the_profit_center_report_currency__PCACURTP
+              value: Currency_type_of_the_profit_center_report_currency__PCACURTP
+        id: currency_type_of_the_profit_center_report_currency__pcacurtp
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Store_transaction_currency_in_EC_PCA__PCATRCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Store_transaction_currency_in_EC_PCA__PCATRCUR}
+          alias:
+            - name: Store_transaction_currency_in_EC_PCA__PCATRCUR
+              value: Store_transaction_currency_in_EC_PCA__PCATRCUR
+        id: store_transaction_currency_in_ec_pca__pcatrcur
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Currency_Type_for_Controlling_Area__CTYP
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_Type_for_Controlling_Area__CTYP}
+          alias:
+            - name: Currency_Type_for_Controlling_Area__CTYP
+              value: Currency_Type_for_Controlling_Area__CTYP
+        id: currency_type_for_controlling_area__ctyp
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Reconciliation_Ledger_Active__RCLAC
+        nullable: true
+        expression:
+          expressionStatement: ${Reconciliation_Ledger_Active__RCLAC}
+          alias:
+            - name: Reconciliation_Ledger_Active__RCLAC
+              value: Reconciliation_Ledger_Active__RCLAC
+        id: reconciliation_ledger_active__rclac
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type__BLART
+        nullable: true
+        expression:
+          expressionStatement: ${Document_Type__BLART}
+          alias:
+            - name: Document_Type__BLART
+              value: Document_Type__BLART
+        id: document_type__blart
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Financial_Management_Area__FIKRS
+        nullable: true
+        expression:
+          expressionStatement: ${Financial_Management_Area__FIKRS}
+          alias:
+            - name: Financial_Management_Area__FIKRS
+              value: Financial_Management_Area__FIKRS
+        id: financial_management_area__fikrs
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC
+        nullable: true
+        expression:
+          expressionStatement: ${Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC}
+          alias:
+            - name: Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC
+              value: Reconciliation_Ledger_Acct_Determination_for_Primary_CElms__RCL_PRIMAC
+        id: reconciliation_ledger_acct_determination_for_primary_celms__rcl_primac
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT
+        nullable: true
+        expression:
+          expressionStatement: ${Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT}
+          alias:
+            - name: Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT
+              value: Method_for_Distributing_Profit_Centers_Using_ALE__PCA_ALEMT
+        id: method_for_distributing_profit_centers_using_ale__pca_alemt
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Valuation_View__PCA_VALU
+        nullable: true
+        expression:
+          expressionStatement: ${Valuation_View__PCA_VALU}
+          alias:
+            - name: Valuation_View__PCA_VALU
+              value: Valuation_View__PCA_VALU
+        id: valuation_view__pca_valu
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Currency_and_Valuation_Profile__CVPROF
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_and_Valuation_Profile__CVPROF}
+          alias:
+            - name: Currency_and_Valuation_Profile__CVPROF
+              value: Currency_and_Valuation_Profile__CVPROF
+        id: currency_and_valuation_profile__cvprof
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Ind_Currency_and_Valuation_Profile_Active__CVACT
+        nullable: true
+        expression:
+          expressionStatement: ${Ind_Currency_and_Valuation_Profile_Active__CVACT}
+          alias:
+            - name: Ind_Currency_and_Valuation_Profile_Active__CVACT
+              value: Ind_Currency_and_Valuation_Profile_Active__CVACT
+        id: ind_currency_and_valuation_profile_active__cvact
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Layout__VNAME
+        nullable: true
+        expression:
+          expressionStatement: ${Layout__VNAME}
+          alias:
+            - name: Layout__VNAME
+              value: Layout__VNAME
+        id: layout__vname
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF
+        nullable: true
+        expression:
+          expressionStatement: ${Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF}
+          alias:
+            - name: Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF
+              value: Account_control_when_transferring_valuation_differences__PCA_ACC_DIFF
+        id: account_control_when_transferring_valuation_differences__pca_acc_diff
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Valuation_View_for_Calculation_Base__TP_VALOHB
+        nullable: true
+        expression:
+          expressionStatement: ${Valuation_View_for_Calculation_Base__TP_VALOHB}
+          alias:
+            - name: Valuation_View_for_Calculation_Base__TP_VALOHB
+              value: Valuation_View_for_Calculation_Base__TP_VALOHB
+        id: valuation_view_for_calculation_base__tp_valohb
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR
+        nullable: true
+        expression:
+          expressionStatement: ${Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR}
+          alias:
+            - name: Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR
+              value: Default_Profit_Center_for_Nonassigned_Processes__DEFPRCTR
+        id: default_profit_center_for_nonassigned_processes__defprctr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Hide_Entry_in_Value_Help__F_OBSOLETE
+        nullable: true
+        expression:
+          expressionStatement: ${Hide_Entry_in_Value_Help__F_OBSOLETE}
+          alias:
+            - name: Hide_Entry_in_Value_Help__F_OBSOLETE
+              value: Hide_Entry_in_Value_Help__F_OBSOLETE
+        id: hide_entry_in_value_help__f_obsolete
+      - datatype:
+          type: WSTRING
+          length: 42
+          originalTypeFull: NVARCHAR(42)
+        name: Leading_Controlling_Financial_Statement_Version__LEADING_FSV
+        nullable: true
+        expression:
+          expressionStatement: ${Leading_Controlling_Financial_Statement_Version__LEADING_FSV}
+          alias:
+            - name: Leading_Controlling_Financial_Statement_Version__LEADING_FSV
+              value: Leading_Controlling_Financial_Statement_Version__LEADING_FSV
+        id: leading_controlling_financial_statement_version__leading_fsv
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD
+        nullable: true
+        expression:
+          expressionStatement: ${Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD}
+          alias:
+            - name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD
+              value: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_USE_NO_STD
+        id: do_not_use_standard_hierarchy_for_authorizations__auth_use_no_std
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1
+        nullable: true
+        expression:
+          expressionStatement: ${Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1}
+          alias:
+            - name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1
+              value: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD1
+        id: use_first_alternative_hierarchy_for_authorizations__auth_use_add1
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2
+        nullable: true
+        expression:
+          expressionStatement: ${Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2}
+          alias:
+            - name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2
+              value: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_USE_ADD2
+        id: use_second_alternative_hierarchy_for_authorizations__auth_use_add2
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD
+        nullable: true
+        expression:
+          expressionStatement: ${Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD}
+          alias:
+            - name: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD
+              value: Do_Not_Use_Standard_Hierarchy_for_Authorizations__AUTH_KE_NO_STD
+        id: do_not_use_standard_hierarchy_for_authorizations__auth_ke_no_std
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1
+        nullable: true
+        expression:
+          expressionStatement: ${Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1}
+          alias:
+            - name: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1
+              value: Use_First_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD1
+        id: use_first_alternative_hierarchy_for_authorizations__auth_ke_use_add1
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2
+        nullable: true
+        expression:
+          expressionStatement: ${Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2}
+          alias:
+            - name: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2
+              value: Use_Second_Alternative_Hierarchy_for_Authorizations__AUTH_KE_USE_ADD2
+        id: use_second_alternative_hierarchy_for_authorizations__auth_ke_use_add2
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE
+        nullable: true
+        expression:
+          expressionStatement: ${Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE}
+          alias:
+            - name: Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE
+              value: Alternative_Use_of_Object_Currency_in_GL__OBJCUR_USE
+        id: alternative_use_of_object_currency_in_gl__objcur_use
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Exchange_Rate_Type__OBJCUR_KURST
+        nullable: true
+        expression:
+          expressionStatement: ${Exchange_Rate_Type__OBJCUR_KURST}
+          alias:
+            - name: Exchange_Rate_Type__OBJCUR_KURST
+              value: Exchange_Rate_Type__OBJCUR_KURST
+        id: exchange_rate_type__objcur_kurst
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Type_of_translation_date__OBJCUR_CURDT
+        nullable: true
+        expression:
+          expressionStatement: ${Type_of_translation_date__OBJCUR_CURDT}
+          alias:
+            - name: Type_of_translation_date__OBJCUR_CURDT
+              value: Type_of_translation_date__OBJCUR_CURDT
+        id: type_of_translation_date__objcur_curdt
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Source_Currency_Type__OBJCUR_SRCCT
+        nullable: true
+        expression:
+          expressionStatement: ${Source_Currency_Type__OBJCUR_SRCCT}
+          alias:
+            - name: Source_Currency_Type__OBJCUR_SRCCT
+              value: Source_Currency_Type__OBJCUR_SRCCT
+        id: source_currency_type__objcur_srcct
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL
+        nullable: true
+        expression:
+          expressionStatement: ${Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL}
+          alias:
+            - name: Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL
+              value: Alternative_Source_Currency_Equal_Currency_Preferred__OBJCUR_SRCAL
+        id: alternative_source_currency_equal_currency_preferred__objcur_srcal
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5

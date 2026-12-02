@@ -1,714 +1,539 @@
 properties:
-  name: CostCenter Dimension
   id: costcenter_dimension-3672
-  type: CUSTOM
+  name: CostCenter Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: cost_center_master_record__csks-riyj
+    - datasetId: cost_center_master_record__csks-riyj
       name: Cost_Center_Master_Record__CSKS
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: cost_center_texts__cskt-riyk
+      taskId: sap_finance_snowflake_mirror-bfsq
+    - datasetId: cost_center_texts__cskt-riyk
       name: Cost_Center_Texts__CSKT
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Controlling_Area__KOKRS
-        datatype:
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Controlling_Area__KOKRS
         primaryKeyOrdinal: 1
-      - name: Cost_Center__KOSTL
-        datatype:
+        id: controlling_area__kokrs
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Cost_Center__KOSTL
         primaryKeyOrdinal: 1
-      - name: LEFT_Valid_To_Date__DATBI
-        datatype:
+        id: cost_center__kostl
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: LEFT_Valid_To_Date__DATBI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Valid_From_Date__DATAB
-        datatype:
+        id: left_valid_to_date__datbi
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Valid_From_Date__DATAB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
-        datatype:
+        id: valid_from_date__datab
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
-        datatype:
+        id: lock_indicator_for_actual_primary_postings__bkzkp
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_Code__BUKRS
-        datatype:
+        id: lock_indicator_for_plan_primary_costs__pkzkp
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Company_Code__BUKRS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Business_Area__GSBER
-        datatype:
+        id: company_code__bukrs
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Business_Area__GSBER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_Center_Category__KOSAR
-        datatype:
+        id: business_area__gsber
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Cost_Center_Category__KOSAR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Person_Responsible__VERAK
-        datatype:
+        id: cost_center_category__kosar
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Person_Responsible__VERAK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: User_Responsible__VERAK_USER
-        datatype:
+        id: person_responsible__verak
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: User_Responsible__VERAK_USER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_Key__WAERS
-        datatype:
+        id: user_responsible__verak_user
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Currency_Key__WAERS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Costing_Sheet__KALSM
-        datatype:
+        id: currency_key__waers
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Costing_Sheet__KALSM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Jurisdiction__TXJCD
-        datatype:
+        id: costing_sheet__kalsm
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Tax_Jurisdiction__TXJCD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Profit_Center__PRCTR
-        datatype:
+        id: tax_jurisdiction__txjcd
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Profit_Center__PRCTR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Plant__WERKS
-        datatype:
+        id: profit_center__prctr
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Plant__WERKS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Logical_System__LOGSYSTEM
-        datatype:
+        id: plant__werks
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Logical_System__LOGSYSTEM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Created_On__ERSDA
-        datatype:
+        id: logical_system__logsystem
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Created_On__ERSDA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: User_Name__USNAM
-        datatype:
+        id: created_on__ersda
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: User_Name__USNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
-        datatype:
+        id: user_name__usnam
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
-        datatype:
+        id: lock_indicator_for_actual_secondary_costs__bkzks
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Commitment_Update__BKZOB
-        datatype:
+        id: lock_indicator_for_actual_revenue_postings__bkzer
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Commitment_Update__BKZOB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
-        datatype:
+        id: lock_indicator_for_commitment_update__bkzob
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Lock_Indicator_for_Planning_Revenues__PKZER
-        datatype:
+        id: lock_indicator_for_plan_secondary_costs__pkzks
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Lock_Indicator_for_Planning_Revenues__PKZER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_Allowed_Allocation_Methods__VMETH
-        datatype:
+        id: lock_indicator_for_planning_revenues__pkzer
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Indicator_for_Allowed_Allocation_Methods__VMETH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_Recording_Consumption_Quantities__MGEFL
-        datatype:
+        id: indicator_for_allowed_allocation_methods__vmeth
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_Recording_Consumption_Quantities__MGEFL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Department__ABTEI
-        datatype:
+        id: indicator_for_recording_consumption_quantities__mgefl
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Department__ABTEI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Subsequent_Cost_Center__NKOST
-        datatype:
+        id: department__abtei
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Subsequent_Cost_Center__NKOST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Usage_of_the_condition_table__KVEWE
-        datatype:
+        id: subsequent_cost_center__nkost
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Usage_of_the_condition_table__KVEWE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Application__KAPPL
-        datatype:
+        id: usage_of_the_condition_table__kvewe
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Application__KAPPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: CO_CCA_Overhead_Key__KOSZSCHL
-        datatype:
+        id: application__kappl
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: CO_CCA_Overhead_Key__KOSZSCHL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Country_Region_Key__LAND1
-        datatype:
+        id: co_cca_overhead_key__koszschl
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Country_Region_Key__LAND1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Title__ANRED
-        datatype:
+        id: country_region_key__land1
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Title__ANRED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__NAME1
-        datatype:
+        id: title__anred
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name__NAME1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_2__NAME2
-        datatype:
+        id: name__name1
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_2__NAME2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_3__NAME3
-        datatype:
+        id: name_2__name2
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_3__NAME3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__NAME4
-        datatype:
+        id: name_3__name3
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name__NAME4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City__ORT01
-        datatype:
+        id: name__name4
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: City__ORT01
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: District__ORT02
-        datatype:
+        id: city__ort01
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: District__ORT02
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Street_and_House_Number__STRAS
-        datatype:
+        id: district__ort02
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Street_and_House_Number__STRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box__PFACH
-        datatype:
+        id: street_and_house_number__stras
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box__PFACH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Postal_Code__PSTLZ
-        datatype:
+        id: po_box__pfach
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Postal_Code__PSTLZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box_Postal_Code__PSTL2
-        datatype:
+        id: postal_code__pstlz
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box_Postal_Code__PSTL2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Region_State_Province_County__REGIO
-        datatype:
+        id: po_box_postal_code__pstl2
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Region_State_Province_County__REGIO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Language_Key__SPRAS
-        datatype:
+        id: region_state_province_county__regio
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Language_Key__SPRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Telebox_number__TELBX
-        datatype:
+        id: language_key__spras
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Telebox_number__TELBX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: First_telephone_number__TELF1
-        datatype:
+        id: telebox_number__telbx
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: First_telephone_number__TELF1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Second_telephone_number__TELF2
-        datatype:
+        id: first_telephone_number__telf1
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Second_telephone_number__TELF2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fax_Number__TELFX
-        datatype:
+        id: second_telephone_number__telf2
+      - datatype:
           type: WSTRING
           length: 31
-          precision: 0
-          scale: 0
+        name: Fax_Number__TELFX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Teletex_number__TELTX
-        datatype:
+        id: fax_number__telfx
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Teletex_number__TELTX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Telex_number__TELX1
-        datatype:
+        id: teletex_number__teltx
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Telex_number__TELX1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Data_communication_line_no__DATLT
-        datatype:
+        id: telex_number__telx1
+      - datatype:
           type: WSTRING
           length: 14
-          precision: 0
-          scale: 0
+        name: Data_communication_line_no__DATLT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Printer_Destination_for_CCtr_Report__DRNAM
-        datatype:
+        id: data_communication_line_no__datlt
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Printer_Destination_for_CCtr_Report__DRNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Standard_Hierarchy_Area__KHINR
-        datatype:
+        id: printer_destination_for_cctr_report__drnam
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Standard_Hierarchy_Area__KHINR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_Collector_Key__CCKEY
-        datatype:
+        id: standard_hierarchy_area__khinr
+      - datatype:
           type: WSTRING
           length: 23
-          precision: 0
-          scale: 0
+        name: Cost_Collector_Key__CCKEY
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
-        datatype:
+        id: cost_collector_key__cckey
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Object_Is_Statistical__STAKZ
-        datatype:
+        id: completion_flag_for_the_cost_center_master_record__kompl
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Object_Is_Statistical__STAKZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Object_number_forecast__OBJNR
-        datatype:
+        id: indicator_object_is_statistical__stakz
+      - datatype:
           type: WSTRING
           length: 22
-          precision: 0
-          scale: 0
+        name: Object_number_forecast__OBJNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Function_of_Transaction_TPPL__FUNKT
-        datatype:
+        id: object_number_forecast__objnr
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Function_of_Transaction_TPPL__FUNKT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Alternative_Function_of_Cost_Center__AFUNK
-        datatype:
+        id: function_of_transaction_tppl__funkt
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Alternative_Function_of_Cost_Center__AFUNK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
-        datatype:
+        id: alternative_function_of_cost_center__afunk
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
-        datatype:
+        id: template_for_activity_independent_formula_planning__cpi_templ
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Functional_Area__FUNC_AREA
-        datatype:
+        id: template_for_activity_dependent_formula_planning__cpd_templ
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Functional_Area__FUNC_AREA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
-        datatype:
+        id: functional_area__func_area
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
-        datatype:
+        id: template_activity_independent_allocation_to_cost_center__sci_templ
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: CCA_TEMPL_SKI__SKI_TEMPL
-        datatype:
+        id: template_activity_dependent_allocation_to_cost_center__scd_templ
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: CCA_TEMPL_SKI__SKI_TEMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
-        datatype:
+        id: cca_templ_ski__ski_templ
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Layout__VNAME
-        datatype:
+        id: template_act_stat_key_figure_cost_center_activity_type__skd_templ
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Layout__VNAME
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Rules_for_Issuing_an_Invoice__RECID
-        datatype:
+        id: layout__vname
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Rules_for_Issuing_an_Invoice__RECID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Equity_type__ETYPE
-        datatype:
+        id: rules_for_issuing_an_invoice__recid
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Equity_type__ETYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Joint_Venture_Object_Type__JV_OTYPE
-        datatype:
+        id: equity_type__etype
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Joint_Venture_Object_Type__JV_OTYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: JIB_JIBE_Class__JV_JIBCL
-        datatype:
+        id: joint_venture_object_type__jv_otype
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: JIB_JIBE_Class__JV_JIBCL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: JIB_JIBE_Subclass_A__JV_JIBSA
-        datatype:
+        id: jib_jibe_class__jv_jibcl
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: JIB_JIBE_Subclass_A__JV_JIBSA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Regulatory_indicator__FERC_IND
-        datatype:
+        id: jib_jibe_subclass_a__jv_jibsa
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Regulatory_indicator__FERC_IND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
-        datatype:
+        id: regulatory_indicator__ferc_ind
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
-        datatype:
+        id: dummy_function_in_length_1__eew_csks_ps_dummy
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Budget_Availability_Control_Profile__AVC_PROFILE
-        datatype:
+        id: budget_carrying_cost_center__budget_carrying_cost_ctr
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Budget_Availability_Control_Profile__AVC_PROFILE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
-        datatype:
+        id: budget_availability_control_profile__avc_profile
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fund__FUND
-        datatype:
+        id: budget_availability_control_for_cost_centers_is_active__avc_active
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Fund__FUND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Grant__GRANT_ID
-        datatype:
+        id: fund__fund
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Grant__GRANT_ID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
-        datatype:
+        id: grant__grant_id
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
-        datatype:
+        id: indicator_for_fund_with_fixed_assignment__fund_fix_assigned
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
-        datatype:
+        id: indicator_for_grant_with_fixed_assignment__grant_fix_assigned
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: RIGHT_Valid_To_Date__DATBI
-        datatype:
+        id: indicator_for_functional_area_with_fixed_assignment__func_area_fix_assigned
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: RIGHT_Valid_To_Date__DATBI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: General_Name__KTEXT
-        datatype:
+        id: right_valid_to_date__datbi
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: General_Name__KTEXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Long_Text__LTEXT
-        datatype:
+        id: general_name__ktext
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Long_Text__LTEXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description_of_merchant_ID_of_credit_card_company__MCTXT
-        datatype:
+        id: long_text__ltext
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Description_of_merchant_ID_of_credit_card_company__MCTXT
         nullable: true
-        primaryKeyOrdinal: 0
+        id: description_of_merchant_id_of_credit_card_company__mctxt
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -904,7 +729,6 @@ properties:
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$cost_center_master_record__csks-riyj'
         - name: Cost_Center_Texts__CSKT
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$cost_center_texts__cskt-riyk'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

@@ -1,2030 +1,1531 @@
 properties:
-  name: Customer Dimension
   id: customer_dimension-2498
-  type: CUSTOM
+  name: Customer Dimension
   inputDatasets:
-    - taskId: sap_finance_snowflake_mirror-bfsq
-      datasetId: general_data_in_customer_master__kna1-riyv
+    - datasetId: general_data_in_customer_master__kna1-riyv
       name: General_Data_in_Customer_Master__KNA1
       projectId: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+      taskId: sap_finance_snowflake_mirror-bfsq
   tableDef:
     columns:
-      - name: Customer_Number__KUNNR
-        datatype:
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
-        nullable: false
+        name: Customer_Number__KUNNR
         primaryKeyOrdinal: 1
-      - name: Country_Region_Key__LAND1
-        datatype:
+        id: customer_number__kunnr
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Country_Region_Key__LAND1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__NAME1
-        datatype:
+        id: country_region_key__land1
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name__NAME1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_2__NAME2
-        datatype:
+        id: name__name1
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_2__NAME2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City__ORT01
-        datatype:
+        id: name_2__name2
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: City__ORT01
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Postal_Code__PSTLZ
-        datatype:
+        id: city__ort01
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Postal_Code__PSTLZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Region_State_Province_County__REGIO
-        datatype:
+        id: postal_code__pstlz
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Region_State_Province_County__REGIO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Sort_field__SORTL
-        datatype:
+        id: region_state_province_county__regio
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Sort_field__SORTL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Street_and_House_Number__STRAS
-        datatype:
+        id: sort_field__sortl
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Street_and_House_Number__STRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: First_telephone_number__TELF1
-        datatype:
+        id: street_and_house_number__stras
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: First_telephone_number__TELF1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fax_Number__TELFX
-        datatype:
+        id: first_telephone_number__telf1
+      - datatype:
           type: WSTRING
           length: 31
-          precision: 0
-          scale: 0
+        name: Fax_Number__TELFX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Is_the_account_a_one_time_account__XCPDK
-        datatype:
+        id: fax_number__telfx
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Is_the_account_a_one_time_account__XCPDK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Address__ADRNR
-        datatype:
+        id: indicator_is_the_account_a_one_time_account__xcpdk
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Address__ADRNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Search_term_for_matchcode_search__MCOD1
-        datatype:
+        id: address__adrnr
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Search_term_for_matchcode_search__MCOD1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Search_Term_for_Matchcode_Search__MCOD2
-        datatype:
+        id: search_term_for_matchcode_search__mcod1
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Search_Term_for_Matchcode_Search__MCOD2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Search_term_for_matchcode_search__MCOD3
-        datatype:
+        id: search_term_for_matchcode_search__mcod2
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Search_term_for_matchcode_search__MCOD3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Title__ANRED
-        datatype:
+        id: search_term_for_matchcode_search__mcod3
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Title__ANRED
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_Blocked_for_Orders__AUFSD
-        datatype:
+        id: title__anred
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_Blocked_for_Orders__AUFSD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Express_train_station__BAHNE
-        datatype:
+        id: customer_blocked_for_orders__aufsd
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Express_train_station__BAHNE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Train_station__BAHNS
-        datatype:
+        id: express_train_station__bahne
+      - datatype:
           type: WSTRING
           length: 25
-          precision: 0
-          scale: 0
+        name: Train_station__BAHNS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: International_location_number_part_1__BBBNR
-        datatype:
+        id: train_station__bahns
+      - datatype:
           type: WSTRING
           length: 7
-          precision: 0
-          scale: 0
+        name: International_location_number_part_1__BBBNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: International_location_number_Part_2__BBSNR
-        datatype:
+        id: international_location_number_part_1__bbbnr
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: International_location_number_Part_2__BBSNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Authorization_Group__BEGRU
-        datatype:
+        id: international_location_number_part_2__bbsnr
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Authorization_Group__BEGRU
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Industry_key__BRSCH
-        datatype:
+        id: authorization_group__begru
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Industry_key__BRSCH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Check_digit_for_the_international_location_number__BUBKZ
-        datatype:
+        id: industry_key__brsch
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Check_digit_for_the_international_location_number__BUBKZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Data_communication_line_no__DATLT
-        datatype:
+        id: check_digit_for_the_international_location_number__bubkz
+      - datatype:
           type: WSTRING
           length: 14
-          precision: 0
-          scale: 0
+        name: Data_communication_line_no__DATLT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Record_Created_On__ERDAT
-        datatype:
+        id: data_communication_line_no__datlt
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Record_Created_On__ERDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
-        datatype:
+        id: record_created_on__erdat
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Name_of_Person_Responsible_for_Creating_the_Object__ERNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Unloading_points_exist__EXABL
-        datatype:
+        id: name_of_person_responsible_for_creating_the_object__ernam
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Unloading_points_exist__EXABL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Central_billing_block_for_customer__FAKSD
-        datatype:
+        id: indicator_unloading_points_exist__exabl
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Central_billing_block_for_customer__FAKSD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_number_of_the_master_record_with_the_fiscal_address__FISKN
-        datatype:
+        id: central_billing_block_for_customer__faksd
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Account_number_of_the_master_record_with_the_fiscal_address__FISKN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Working_Time_Calendar__KNAZK
-        datatype:
+        id: account_number_of_the_master_record_with_the_fiscal_address__fiskn
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Working_Time_Calendar__KNAZK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Number_of_an_Alternative_Payer__KNRZA
-        datatype:
+        id: working_time_calendar__knazk
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Account_Number_of_an_Alternative_Payer__KNRZA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Group_key__KONZS
-        datatype:
+        id: account_number_of_an_alternative_payer__knrza
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Group_key__KONZS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_Account_Group__KTOKD
-        datatype:
+        id: group_key__konzs
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Customer_Account_Group__KTOKD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_Classification__KUKLA
-        datatype:
+        id: customer_account_group__ktokd
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_Classification__KUKLA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Number_of_Supplier__LIFNR
-        datatype:
+        id: customer_classification__kukla
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Account_Number_of_Supplier__LIFNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Central_delivery_block_for_the_customer__LIFSD
-        datatype:
+        id: account_number_of_supplier__lifnr
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Central_delivery_block_for_the_customer__LIFSD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City_Coordinates__LOCCO
-        datatype:
+        id: central_delivery_block_for_the_customer__lifsd
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: City_Coordinates__LOCCO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Deletion_Indicator__LOEVM
-        datatype:
+        id: city_coordinates__locco
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Deletion_Indicator__LOEVM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_3__NAME3
-        datatype:
+        id: deletion_indicator__loevm
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_3__NAME3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name__NAME4
-        datatype:
+        id: name_3__name3
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name__NAME4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Nielsen_ID__NIELS
-        datatype:
+        id: name__name4
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Nielsen_ID__NIELS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: District__ORT02
-        datatype:
+        id: nielsen_id__niels
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: District__ORT02
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box__PFACH
-        datatype:
+        id: district__ort02
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box__PFACH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box_Postal_Code__PSTL2
-        datatype:
+        id: po_box__pfach
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: PO_Box_Postal_Code__PSTL2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: County_Code__COUNC
-        datatype:
+        id: po_box_postal_code__pstl2
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: County_Code__COUNC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: City_Code__CITYC
-        datatype:
+        id: county_code__counc
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: City_Code__CITYC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Regional_market__RPMKR
-        datatype:
+        id: city_code__cityc
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Regional_market__RPMKR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Physical_Inventory_Blocking_Indicator__SPERR
-        datatype:
+        id: regional_market__rpmkr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Physical_Inventory_Blocking_Indicator__SPERR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Language_Key__SPRAS
-        datatype:
+        id: physical_inventory_blocking_indicator__sperr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Language_Key__SPRAS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_1__STCD1
-        datatype:
+        id: language_key__spras
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Tax_Number_1__STCD1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_2__STCD2
-        datatype:
+        id: tax_number_1__stcd1
+      - datatype:
           type: WSTRING
           length: 11
-          precision: 0
-          scale: 0
+        name: Tax_Number_2__STCD2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA
-        datatype:
+        id: tax_number_2__stcd2
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Business_Partner_Subject_to_Equalization_Tax__STKZA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Liable_for_VAT__STKZU
-        datatype:
+        id: indicator_business_partner_subject_to_equalization_tax__stkza
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Liable_for_VAT__STKZU
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Telebox_number__TELBX
-        datatype:
+        id: liable_for_vat__stkzu
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Telebox_number__TELBX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Second_telephone_number__TELF2
-        datatype:
+        id: telebox_number__telbx
+      - datatype:
           type: WSTRING
           length: 16
-          precision: 0
-          scale: 0
+        name: Second_telephone_number__TELF2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Teletex_number__TELTX
-        datatype:
+        id: second_telephone_number__telf2
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Teletex_number__TELTX
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Telex_number__TELX1
-        datatype:
+        id: teletex_number__teltx
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Telex_number__TELX1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE
-        datatype:
+        id: telex_number__telx1
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Transportation_zone_to_or_from_which_the_goods_are_delivered__LZONE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Alternative_Payee_in_Document_Allowed__XZEMP
-        datatype:
+        id: transportation_zone_to_or_from_which_the_goods_are_delivered__lzone
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Alternative_Payee_in_Document_Allowed__XZEMP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_ID__VBUND
-        datatype:
+        id: indicator_alternative_payee_in_document_allowed__xzemp
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Company_ID__VBUND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: VAT_Registration_Number__STCEG
-        datatype:
+        id: company_id__vbund
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: VAT_Registration_Number__STCEG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Competitor__DEAR1
-        datatype:
+        id: vat_registration_number__stceg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Competitor__DEAR1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Sales_partner__DEAR2
-        datatype:
+        id: indicator_competitor__dear1
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Sales_partner__DEAR2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Sales_prospect__DEAR3
-        datatype:
+        id: indicator_sales_partner__dear2
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Sales_prospect__DEAR3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_customer_type_4__DEAR4
-        datatype:
+        id: indicator_sales_prospect__dear3
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_customer_type_4__DEAR4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: ID_for_default_sold_to_party__DEAR5
-        datatype:
+        id: indicator_for_customer_type_4__dear4
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: ID_for_default_sold_to_party__DEAR5
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Legal_status__GFORM
-        datatype:
+        id: id_for_default_sold_to_party__dear5
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Legal_status__GFORM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Industry_code_1__BRAN1
-        datatype:
+        id: legal_status__gform
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Industry_code_1__BRAN1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Industry_code_2__BRAN2
-        datatype:
+        id: industry_code_1__bran1
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Industry_code_2__BRAN2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Industry_code_3__BRAN3
-        datatype:
+        id: industry_code_2__bran2
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Industry_code_3__BRAN3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Industry_code_4__BRAN4
-        datatype:
+        id: industry_code_3__bran3
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Industry_code_4__BRAN4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Industry_code_5__BRAN5
-        datatype:
+        id: industry_code_4__bran4
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Industry_code_5__BRAN5
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Initial_contact__EKONT
-        datatype:
+        id: industry_code_5__bran5
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Initial_contact__EKONT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Annual_sales__UMSAT
-        datatype:
+        id: initial_contact__ekont
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 8
           scale: 2
+        name: Annual_sales__UMSAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Year_For_Which_Sales_are_Given__UMJAH
-        datatype:
+        id: annual_sales__umsat
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Year_For_Which_Sales_are_Given__UMJAH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Currency_of_sales_figure__UWAER
-        datatype:
+        id: year_for_which_sales_are_given__umjah
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Currency_of_sales_figure__UWAER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Yearly_number_of_employees__JMZAH
-        datatype:
+        id: currency_of_sales_figure__uwaer
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Yearly_number_of_employees__JMZAH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Year_for_which_the_number_of_employees_is_given__JMJAH
-        datatype:
+        id: yearly_number_of_employees__jmzah
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Year_for_which_the_number_of_employees_is_given__JMJAH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_1__KATR1
-        datatype:
+        id: year_for_which_the_number_of_employees_is_given__jmjah
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Attribute_1__KATR1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_2__KATR2
-        datatype:
+        id: attribute_1__katr1
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Attribute_2__KATR2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_3__KATR3
-        datatype:
+        id: attribute_2__katr2
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Attribute_3__KATR3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_4__KATR4
-        datatype:
+        id: attribute_3__katr3
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Attribute_4__KATR4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_5__KATR5
-        datatype:
+        id: attribute_4__katr4
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Attribute_5__KATR5
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_6__KATR6
-        datatype:
+        id: attribute_5__katr5
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Attribute_6__KATR6
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_7__KATR7
-        datatype:
+        id: attribute_6__katr6
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Attribute_7__KATR7
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_8__KATR8
-        datatype:
+        id: attribute_7__katr7
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Attribute_8__KATR8
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_9__KATR9
-        datatype:
+        id: attribute_8__katr8
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Attribute_9__KATR9
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Attribute_10__KATR10
-        datatype:
+        id: attribute_9__katr9
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Attribute_10__KATR10
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Natural_Person__STKZN
-        datatype:
+        id: attribute_10__katr10
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Natural_Person__STKZN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Annual_sales__UMSA1
-        datatype:
+        id: natural_person__stkzn
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 15
           scale: 2
+        name: Annual_sales__UMSA1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Jurisdiction__TXJCD
-        datatype:
+        id: annual_sales__umsa1
+      - datatype:
           type: WSTRING
           length: 15
-          precision: 0
-          scale: 0
+        name: Tax_Jurisdiction__TXJCD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fiscal_Year_Variant__PERIV
-        datatype:
+        id: tax_jurisdiction__txjcd
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Fiscal_Year_Variant__PERIV
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Usage_Indicator__ABRVW
-        datatype:
+        id: fiscal_year_variant__periv
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Usage_Indicator__ABRVW
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI
-        datatype:
+        id: usage_indicator__abrvw
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Inspection_Carried_Out_By_Customer_No_Inspection_Lot__INSPBYDEBI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI
-        datatype:
+        id: inspection_carried_out_by_customer_no_inspection_lot__inspbydebi
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Inspection_for_a_Delivery_Note_After_Outbound_Delivery__INSPATDEBI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reference_Account_Group_for_One_Time_Account_Customer__KTOCD
-        datatype:
+        id: inspection_for_a_delivery_note_after_outbound_delivery__inspatdebi
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Reference_Account_Group_for_One_Time_Account_Customer__KTOCD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PO_Box_city__PFORT
-        datatype:
+        id: reference_account_group_for_one_time_account_customer__ktocd
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: PO_Box_city__PFORT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Plant__WERKS
-        datatype:
+        id: po_box_city__pfort
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Plant__WERKS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Recipient_Code_for_Data_Medium_Exchange__DTAMS
-        datatype:
+        id: plant__werks
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Recipient_Code_for_Data_Medium_Exchange__DTAMS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Instruction_Key_for_Data_Medium_Exchange__DTAWS
-        datatype:
+        id: recipient_code_for_data_medium_exchange__dtams
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Instruction_Key_for_Data_Medium_Exchange__DTAWS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
-        datatype:
+        id: instruction_key_for_data_medium_exchange__dtaws
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: DUEVO_Decision_Field_for_Annual_Notification__DUEFL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Assignment_to_Hierarchy__HZUOR
-        datatype:
+        id: duevo_decision_field_for_annual_notification__duefl
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Assignment_to_Hierarchy__HZUOR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Payment_Block__SPERZ
-        datatype:
+        id: assignment_to_hierarchy__hzuor
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Payment_Block__SPERZ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: IS_R_Labeling_customer_plant_group__ETIKG
-        datatype:
+        id: payment_block__sperz
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: IS_R_Labeling_customer_plant_group__ETIKG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: ID_for_mainly_non_military_use__CIVVE
-        datatype:
+        id: is_r_labeling_customer_plant_group__etikg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: ID_for_mainly_non_military_use__CIVVE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: ID_for_mainly_military_use__MILVE
-        datatype:
+        id: id_for_mainly_non_military_use__civve
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: ID_for_mainly_military_use__MILVE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_condition_group_1__KDKG1
-        datatype:
+        id: id_for_mainly_military_use__milve
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_condition_group_1__KDKG1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_condition_group_2__KDKG2
-        datatype:
+        id: customer_condition_group_1__kdkg1
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_condition_group_2__KDKG2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_condition_group_3__KDKG3
-        datatype:
+        id: customer_condition_group_2__kdkg2
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_condition_group_3__KDKG3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_condition_group_4__KDKG4
-        datatype:
+        id: customer_condition_group_3__kdkg3
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_condition_group_4__KDKG4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_condition_group_5__KDKG5
-        datatype:
+        id: customer_condition_group_4__kdkg4
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customer_condition_group_5__KDKG5
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Alternative_payer_using_account_number__XKNZA
-        datatype:
+        id: customer_condition_group_5__kdkg5
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Alternative_payer_using_account_number__XKNZA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: LIS_internal_use_of_update_groups__FITYP
-        datatype:
+        id: indicator_alternative_payer_using_account_number__xknza
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: LIS_internal_use_of_update_groups__FITYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_Type__STCDT
-        datatype:
+        id: lis_internal_use_of_update_groups__fityp
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Tax_Number_Type__STCDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_3__STCD3
-        datatype:
+        id: tax_number_type__stcdt
+      - datatype:
           type: WSTRING
           length: 18
-          precision: 0
-          scale: 0
+        name: Tax_Number_3__STCD3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_4__STCD4
-        datatype:
+        id: tax_number_3__stcd3
+      - datatype:
           type: WSTRING
           length: 18
-          precision: 0
-          scale: 0
+        name: Tax_Number_4__STCD4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_5__STCD5
-        datatype:
+        id: tax_number_4__stcd4
+      - datatype:
           type: WSTRING
           length: 60
-          precision: 0
-          scale: 0
+        name: Tax_Number_5__STCD5
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_is_ICMS_exempt__XICMS
-        datatype:
+        id: tax_number_5__stcd5
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Customer_is_ICMS_exempt__XICMS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_is_IPI_exempt__XXIPI
-        datatype:
+        id: customer_is_icms_exempt__xicms
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Customer_is_IPI_exempt__XXIPI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customers_CFOP_category__CFOPC
-        datatype:
+        id: customer_is_ipi_exempt__xxipi
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Customers_CFOP_category__CFOPC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_law_ICMS__TXLW1
-        datatype:
+        id: customers_cfop_category__cfopc
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Tax_law_ICMS__TXLW1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_law_IPI__TXLW2
-        datatype:
+        id: tax_law_icms__txlw1
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Tax_law_IPI__TXLW2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_biochemical_warfare_for_legal_control__CCC01
-        datatype:
+        id: tax_law_ipi__txlw2
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_biochemical_warfare_for_legal_control__CCC01
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02
-        datatype:
+        id: indicator_for_biochemical_warfare_for_legal_control__ccc01
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_nuclear_nonproliferation_for_legal_control__CCC02
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_national_security_for_legal_control__CCC03
-        datatype:
+        id: indicator_for_nuclear_nonproliferation_for_legal_control__ccc02
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_national_security_for_legal_control__CCC03
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_missile_technology_for_legal_control__CCC04
-        datatype:
+        id: indicator_for_national_security_for_legal_control__ccc03
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_missile_technology_for_legal_control__CCC04
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Central_sales_block_for_customer__CASSD
-        datatype:
+        id: indicator_for_missile_technology_for_legal_control__ccc04
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Central_sales_block_for_customer__CASSD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Uniform_resource_locator__KNURL
-        datatype:
+        id: central_sales_block_for_customer__cassd
+      - datatype:
           type: WSTRING
           length: 132
-          precision: 0
-          scale: 0
+        name: Uniform_resource_locator__KNURL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_of_Representative__J_1KFREPRE
-        datatype:
+        id: uniform_resource_locator__knurl
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Name_of_Representative__J_1KFREPRE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Type_of_Business__J_1KFTBUS
-        datatype:
+        id: name_of_representative__j_1kfrepre
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Type_of_Business__J_1KFTBUS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Type_of_Industry__J_1KFTIND
-        datatype:
+        id: type_of_business__j_1kftbus
+      - datatype:
           type: WSTRING
           length: 30
-          precision: 0
-          scale: 0
+        name: Type_of_Industry__J_1KFTIND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Status_of_Change_Authorization_Central__CONFS
-        datatype:
+        id: type_of_industry__j_1kftind
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Status_of_Change_Authorization_Central__CONFS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Date_on_which_object_was_last_changed__UPDAT
-        datatype:
+        id: status_of_change_authorization_central__confs
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Date_on_which_object_was_last_changed__UPDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Last_changed_at__UPTIM
-        datatype:
+        id: date_on_which_object_was_last_changed__updat
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: Last_changed_at__UPTIM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Component_from_configuration_can_no_longer_be_deleted__NODEL
-        datatype:
+        id: last_changed_at__uptim
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Component_from_configuration_can_no_longer_be_deleted__NODEL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Consumer__DEAR6
-        datatype:
+        id: component_from_configuration_can_no_longer_be_deleted__nodel
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Consumer__DEAR6
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Business_Purpose_Completed_Flag__CVP_XBLCK
-        datatype:
+        id: indicator_consumer__dear6
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Business_Purpose_Completed_Flag__CVP_XBLCK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Suframa_Code__SUFRAMA
-        datatype:
+        id: business_purpose_completed_flag__cvp_xblck
+      - datatype:
           type: WSTRING
           length: 9
-          precision: 0
-          scale: 0
+        name: Suframa_Code__SUFRAMA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: RG_Number__RG
-        datatype:
+        id: suframa_code__suframa
+      - datatype:
           type: WSTRING
           length: 11
-          precision: 0
-          scale: 0
+        name: RG_Number__RG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Issued_by__EXP
-        datatype:
+        id: rg_number__rg
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Issued_by__EXP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: State__UF
-        datatype:
+        id: issued_by__exp
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: State__UF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: RG_Issuing_Date__RGDATE
-        datatype:
+        id: state__uf
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: RG_Issuing_Date__RGDATE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: RIC_Number__RIC
-        datatype:
+        id: rg_issuing_date__rgdate
+      - datatype:
           type: WSTRING
           length: 11
-          precision: 0
-          scale: 0
+        name: RIC_Number__RIC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Foreign_National_Registration__RNE
-        datatype:
+        id: ric_number__ric
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Foreign_National_Registration__RNE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: RNE_Issuing_Date__RNEDATE
-        datatype:
+        id: foreign_national_registration__rne
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: RNE_Issuing_Date__RNEDATE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: CNAE__CNAE
-        datatype:
+        id: rne_issuing_date__rnedate
+      - datatype:
           type: WSTRING
           length: 7
-          precision: 0
-          scale: 0
+        name: CNAE__CNAE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Legal_Nature__LEGALNAT
-        datatype:
+        id: cnae__cnae
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Legal_Nature__LEGALNAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: CRT_Number__CRTN
-        datatype:
+        id: legal_nature__legalnat
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: CRT_Number__CRTN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: ICMS_Taxpayer__ICMSTAXPAY
-        datatype:
+        id: crt_number__crtn
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: ICMS_Taxpayer__ICMSTAXPAY
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Type_of_Industry__INDTYP
-        datatype:
+        id: icms_taxpayer__icmstaxpay
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Type_of_Industry__INDTYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Declaration_Type__TDT
-        datatype:
+        id: type_of_industry__indtyp
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Tax_Declaration_Type__TDT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Company_Size__COMSIZE
-        datatype:
+        id: tax_declaration_type__tdt
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Company_Size__COMSIZE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Declaration_Regimen_for_PIS_COFINS__DECREGPC
-        datatype:
+        id: company_size__comsize
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Declaration_Regimen_for_PIS_COFINS__DECREGPC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: data_element_for_customer__KNA1_EEW_CUST
-        datatype:
+        id: declaration_regimen_for_pis_cofins__decregpc
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: data_element_for_customer__KNA1_EEW_CUST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT
-        datatype:
+        id: data_element_for_customer__kna1_eew_cust
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 13
           scale: 3
+        name: Maximum_Stacking_Height_of_the_Packaging_Material_VSO__VSO_R_PALHGT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL
-        datatype:
+        id: maximum_stacking_height_of_the_packaging_material_vso__vso_r_palhgt
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Unit_of_Length_for_Packaging_Material_VSO__VSO_R_PAL_UL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT
-        datatype:
+        id: unit_of_length_for_packaging_material_vso__vso_r_pal_ul
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Customer_Related_Packing_for_Each_Packaging_Material_VSO__VSO_R_PK_MAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL
-        datatype:
+        id: customer_related_packing_for_each_packaging_material_vso__vso_r_pk_mat
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Packaging_Material_of_the_Customer_in_VSO__VSO_R_MATPAL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR
-        datatype:
+        id: packaging_material_of_the_customer_in_vso__vso_r_matpal
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Number_Layers_Under_an_Inter_Pallet_VSO__VSO_R_I_NO_LYR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT
-        datatype:
+        id: number_layers_under_an_inter_pallet_vso__vso_r_i_no_lyr
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Packing_Material_Specific_for_Each_Packaging_Material__VSO_R_ONE_MAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT
-        datatype:
+        id: packing_material_specific_for_each_packaging_material__vso_r_one_mat
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Pack_Only_One_Package_Type_for_Each_PKM_VSO__VSO_R_ONE_SORT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE
-        datatype:
+        id: pack_only_one_package_type_for_each_pkm_vso__vso_r_one_sort
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Side_Preference_of_Loading_Unloading_VSO__VSO_R_ULD_SIDE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF
-        datatype:
+        id: side_preference_of_loading_unloading_vso__vso_r_uld_side
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Front_Back_Preference_of_Loading_Unloading_VSO__VSO_R_LOAD_PREF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Collective_Unloading_Point_for_VSO__VSO_R_DPOINT
-        datatype:
+        id: front_back_preference_of_loading_unloading_vso__vso_r_load_pref
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Collective_Unloading_Point_for_VSO__VSO_R_DPOINT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Agency_Location_Code__ALC
-        datatype:
+        id: collective_unloading_point_for_vso__vso_r_dpoint
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Agency_Location_Code__ALC
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Payment_Office__PMT_OFFICE
-        datatype:
+        id: agency_location_code__alc
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Payment_Office__PMT_OFFICE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fee_schedule__FEE_SCHEDULE
-        datatype:
+        id: payment_office__pmt_office
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Fee_schedule__FEE_SCHEDULE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: DUNS_Number__DUNS
-        datatype:
+        id: fee_schedule__fee_schedule
+      - datatype:
           type: WSTRING
           length: 9
-          precision: 0
-          scale: 0
+        name: DUNS_Number__DUNS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: DUNS4__DUNS4
-        datatype:
+        id: duns_number__duns
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: DUNS4__DUNS4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Processor_group__PSOFG
-        datatype:
+        id: duns4__duns4
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Processor_group__PSOFG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Subledger_acct_preprocessing_procedure__PSOIS
-        datatype:
+        id: processor_group__psofg
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Subledger_acct_preprocessing_procedure__PSOIS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_1__PSON1
-        datatype:
+        id: subledger_acct_preprocessing_procedure__psois
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_1__PSON1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_2__PSON2
-        datatype:
+        id: name_1__pson1
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_2__PSON2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Name_3__PSON3
-        datatype:
+        id: name_2__pson2
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: Name_3__PSON3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: First_Name__PSOVN
-        datatype:
+        id: name_3__pson3
+      - datatype:
           type: WSTRING
           length: 35
-          precision: 0
-          scale: 0
+        name: First_Name__PSOVN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Title__PSOTL
-        datatype:
+        id: first_name__psovn
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Title__PSOTL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: House_number_is_no_longer_used_from_Release_46B__PSOHS
-        datatype:
+        id: title__psotl
+      - datatype:
           type: WSTRING
           length: 6
-          precision: 0
-          scale: 0
+        name: House_number_is_no_longer_used_from_Release_46B__PSOHS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Street_No_longer_used_from_Release_46B__PSOST
-        datatype:
+        id: house_number_is_no_longer_used_from_release_46b__psohs
+      - datatype:
           type: WSTRING
           length: 28
-          precision: 0
-          scale: 0
+        name: Street_No_longer_used_from_Release_46B__PSOST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description__PSOO1
-        datatype:
+        id: street_no_longer_used_from_release_46b__psost
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Description__PSOO1
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description__PSOO2
-        datatype:
+        id: description__psoo1
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Description__PSOO2
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description__PSOO3
-        datatype:
+        id: description__psoo2
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Description__PSOO3
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description__PSOO4
-        datatype:
+        id: description__psoo3
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Description__PSOO4
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Description__PSOO5
-        datatype:
+        id: description__psoo4
+      - datatype:
           type: WSTRING
           length: 50
-          precision: 0
-          scale: 0
+        name: Description__PSOO5
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: ECC_Number__J_1IEXCD
-        datatype:
+        id: description__psoo5
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: ECC_Number__J_1IEXCD
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Excise_Registration_Number__J_1IEXRN
-        datatype:
+        id: ecc_number__j_1iexcd
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Excise_Registration_Number__J_1IEXRN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Excise_Range__J_1IEXRG
-        datatype:
+        id: excise_registration_number__j_1iexrn
+      - datatype:
           type: WSTRING
           length: 60
-          precision: 0
-          scale: 0
+        name: Excise_Range__J_1IEXRG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Excise_Division__J_1IEXDI
-        datatype:
+        id: excise_range__j_1iexrg
+      - datatype:
           type: WSTRING
           length: 60
-          precision: 0
-          scale: 0
+        name: Excise_Division__J_1IEXDI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Excise_Commissionerate__J_1IEXCO
-        datatype:
+        id: excise_division__j_1iexdi
+      - datatype:
           type: WSTRING
           length: 60
-          precision: 0
-          scale: 0
+        name: Excise_Commissionerate__J_1IEXCO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Central_Sales_Tax_Number__J_1ICSTNO
-        datatype:
+        id: excise_commissionerate__j_1iexco
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Central_Sales_Tax_Number__J_1ICSTNO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Local_Sales_Tax_Number__J_1ILSTNO
-        datatype:
+        id: central_sales_tax_number__j_1icstno
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Local_Sales_Tax_Number__J_1ILSTNO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Permanent_Account_Number__J_1IPANNO
-        datatype:
+        id: local_sales_tax_number__j_1ilstno
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Permanent_Account_Number__J_1IPANNO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Excise_tax_indicator_for_customer__J_1IEXCICU
-        datatype:
+        id: permanent_account_number__j_1ipanno
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Excise_tax_indicator_for_customer__J_1IEXCICU
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Last_Changed_On__AEDAT
-        datatype:
+        id: excise_tax_indicator_for_customer__j_1iexcicu
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Last_Changed_On__AEDAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: User_Name__USNAM
-        datatype:
+        id: last_changed_on__aedat
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: User_Name__USNAM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Service_Tax_Registration_Number__J_1ISERN
-        datatype:
+        id: user_name__usnam
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: Service_Tax_Registration_Number__J_1ISERN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PAN_Reference_Number__J_1IPANREF
-        datatype:
+        id: service_tax_registration_number__j_1isern
+      - datatype:
           type: WSTRING
           length: 40
-          precision: 0
-          scale: 0
+        name: PAN_Reference_Number__J_1IPANREF
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Recipient_Type__J_3GETYP
-        datatype:
+        id: pan_reference_number__j_1ipanref
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Recipient_Type__J_3GETYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Reference_Type_for_Recipient__J_3GREFTYP
-        datatype:
+        id: recipient_type__j_3getyp
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Reference_Type_for_Recipient__J_3GREFTYP
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: WBS_Element__PSPNR
-        datatype:
+        id: reference_type_for_recipient__j_3greftyp
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: WBS_Element__PSPNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Order_Number_QM_Order__COAUFNR
-        datatype:
+        id: wbs_element__pspnr
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: Order_Number_QM_Order__COAUFNR
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: External_Sold_to_Party__J_3GAGEXT
-        datatype:
+        id: order_number_qm_order__coaufnr
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: External_Sold_to_Party__J_3GAGEXT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_Internal_Settlement__J_3GAGINT
-        datatype:
+        id: external_sold_to_party__j_3gagext
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Customer_Internal_Settlement__J_3GAGINT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Dummy_Recipient__J_3GAGDUMI
-        datatype:
+        id: customer_internal_settlement__j_3gagint
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Dummy_Recipient__J_3GAGDUMI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Standard_Recipient__J_3GAGSTDI
-        datatype:
+        id: dummy_recipient__j_3gagdumi
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Standard_Recipient__J_3GAGSTDI
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Storage_Location__LGORT
-        datatype:
+        id: standard_recipient__j_3gagstdi
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Storage_Location__LGORT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Controlling_Area__KOKRS
-        datatype:
+        id: storage_location__lgort
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Controlling_Area__KOKRS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Cost_Center__KOSTL
-        datatype:
+        id: controlling_area__kokrs
+      - datatype:
           type: WSTRING
           length: 10
-          precision: 0
-          scale: 0
+        name: Cost_Center__KOSTL
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG
-        datatype:
+        id: cost_center__kostl
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Retirement_Date_Counts_for_Performance_Based_Equipment__J_3GABGLG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG
-        datatype:
+        id: retirement_date_counts_for_performance_based_equipment__j_3gabglg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Retirement_Date_Counts_for_Time_Based_Equipment__J_3GABGVG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Settlement_Type__J_3GABRART
-        datatype:
+        id: retirement_date_counts_for_time_based_equipment__j_3gabgvg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Settlement_Type__J_3GABRART
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Hours_per_Month__J_3GSTDMON
-        datatype:
+        id: settlement_type__j_3gabrart
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 5
           scale: 2
+        name: Hours_per_Month__J_3GSTDMON
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Hours_per_Day__J_3GSTDTAG
-        datatype:
+        id: hours_per_month__j_3gstdmon
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 5
           scale: 2
+        name: Hours_per_Day__J_3GSTDTAG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Number_of_Days_Month__J_3GTAGMON
-        datatype:
+        id: hours_per_day__j_3gstdtag
+      - datatype:
           type: NUMERIC
-          length: 0
           precision: 5
           scale: 2
+        name: Number_of_Days_Month__J_3GTAGMON
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG
-        datatype:
+        id: number_of_days_month__j_3gtagmon
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Function_for_Settlement_on_Acquisition_Date_PBE__J_3GZUGTAG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Fill_PBE_Documents_Indicator__J_3GMASCHB
-        datatype:
+        id: function_for_settlement_on_acquisition_date_pbe__j_3gzugtag
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Fill_PBE_Documents_Indicator__J_3GMASCHB
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA
-        datatype:
+        id: fill_pbe_documents_indicator__j_3gmaschb
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Take_Multiple_Usage_Periods_into_Account__J_3GMEINSA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA
-        datatype:
+        id: indicator_take_multiple_usage_periods_into_account__j_3gmeinsa
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Relevant_to_Short_Operation_Periods__J_3GKEINSA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Blocking_Indicator_for_Document_Entry__J_3GBLSPER
-        datatype:
+        id: indicator_relevant_to_short_operation_periods__j_3gkeinsa
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Blocking_Indicator_for_Document_Entry__J_3GBLSPER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO
-        datatype:
+        id: blocking_indicator_for_document_entry__j_3gblsper
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Calculate_PBE_as_TBE__J_3GKLEIVO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Calendar_ID__J_3GCALID
-        datatype:
+        id: indicator_calculate_pbe_as_tbe__j_3gkleivo
+      - datatype:
           type: WSTRING
           length: 2
-          precision: 0
-          scale: 0
+        name: Calendar_ID__J_3GCALID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_for_Complete_Month__J_3GVMONAT
-        datatype:
+        id: calendar_id__j_3gcalid
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_for_Complete_Month__J_3GVMONAT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Settlement_Indicator__J_3GABRKEN
-        datatype:
+        id: indicator_for_complete_month__j_3gvmonat
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Settlement_Indicator__J_3GABRKEN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Date_of_Last_Settlement__J_3GLABRECH
-        datatype:
+        id: settlement_indicator__j_3gabrken
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Date_of_Last_Settlement__J_3GLABRECH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Date_of_Current_Settlement__J_3GAABRECH
-        datatype:
+        id: date_of_last_settlement__j_3glabrech
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Date_of_Current_Settlement__J_3GAABRECH
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG
-        datatype:
+        id: date_of_current_settlement__j_3gaabrech
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Ind_Acquisition_Date_Counts_as_Daily_Settlement_for_PBE__J_3GZUTVHLG
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN
-        datatype:
+        id: ind_acquisition_date_counts_as_daily_settlement_for_pbe__j_3gzutvhlg
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Negative_Quantities_Allowed_Even_for_Chronolog_Inv_Mgmt__J_3GNEGMEN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Deadline_Logic__J_3GFRISTLO
-        datatype:
+        id: negative_quantities_allowed_even_for_chronolog_inv_mgmt__j_3gnegmen
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Deadline_Logic__J_3GFRISTLO
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE
-        datatype:
+        id: indicator_deadline_logic__j_3gfristlo
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Minimum_Usage_Period_for_Restricted_Usage_Days__J_3GEMINBE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE
-        datatype:
+        id: minimum_usage_period_for_restricted_usage_days__j_3geminbe
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Release_Notification_Allowance_for_Unrestricted_Usage_Days__J_3GFMGUE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE
-        datatype:
+        id: release_notification_allowance_for_unrestricted_usage_days__j_3gfmgue
+      - datatype:
           type: WSTRING
           length: 5
-          precision: 0
-          scale: 0
+        name: Surcharge_for_Unrestricted_Usage_Days__J_3GZUSCHUE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Shift_Price__J_3GSCHPRS
-        datatype:
+        id: surcharge_for_unrestricted_usage_days__j_3gzuschue
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Shift_Price__J_3GSCHPRS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Status_of_Construction_Site_Inventory__J_3GINVSTA
-        datatype:
+        id: indicator_shift_price__j_3gschprs
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Status_of_Construction_Site_Inventory__J_3GINVSTA
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Planning_Area__SAPCEM_DBER
-        datatype:
+        id: status_of_construction_site_inventory__j_3ginvsta
+      - datatype:
           type: WSTRING
           length: 8
-          precision: 0
-          scale: 0
+        name: Planning_Area__SAPCEM_DBER
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ
-        datatype:
+        id: planning_area__sapcem_dber
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Indicator_Settlement_Qty_Relevant_to_Equipment__SAPCEM_KVMEQ
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM
-        datatype:
+        id: indicator_settlement_qty_relevant_to_equipment__sapcem_kvmeq
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: TW_Bonded_Area_Confirm_in_Business_Partner_Extension__BONDED_AREA_CONFIRM
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK
-        datatype:
+        id: tw_bonded_area_confirm_in_business_partner_extension__bonded_area_confirm
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: TW_Donate_Mark_in_Business_Partner_Extension__DONATE_MARK
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION
-        datatype:
+        id: tw_donate_mark_in_business_partner_extension__donate_mark
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Account_Excluded_from_Rule_Based_Assignment__RULE_EXCLUSION
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE
-        datatype:
+        id: account_excluded_from_rule_based_assignment__rule_exclusion
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Consolidated_Invoicing_for_Taiwan__CONSOLIDATE_INVOICE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE
-        datatype:
+        id: consolidated_invoicing_for_taiwan__consolidate_invoice
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: TW_Allowance_Type_in_Business_Partner_Extension__ALLOWANCE_TYPE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE
-        datatype:
+        id: tw_allowance_type_in_business_partner_extension__allowance_type
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Taiwan_China_Mode_in_Business_Partner_Extension__EINVOICE_MODE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Delivery_Date_Rule__DELIVERY_DATE_RULE
-        datatype:
+        id: taiwan_china_mode_in_business_partner_extension__einvoice_mode
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Delivery_Date_Rule__DELIVERY_DATE_RULE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: PH_Business_Style_Text__PH_BIZ_STYLE
-        datatype:
+        id: delivery_date_rule__delivery_date_rule
+      - datatype:
           type: WSTRING
           length: 140
-          precision: 0
-          scale: 0
+        name: PH_Business_Style_Text__PH_BIZ_STYLE
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: GST_TDS_Registration__GST_TDS
-        datatype:
+        id: ph_business_style_text__ph_biz_style
+      - datatype:
           type: WSTRING
           length: 18
-          precision: 0
-          scale: 0
+        name: GST_TDS_Registration__GST_TDS
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Tax_Number_6__STCD6
-        datatype:
+        id: gst_tds_registration__gst_tds
+      - datatype:
           type: WSTRING
           length: 20
-          precision: 0
-          scale: 0
+        name: Tax_Number_6__STCD6
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID
-        datatype:
+        id: tax_number_6__stcd6
+      - datatype:
           type: WSTRING
           length: 12
-          precision: 0
-          scale: 0
+        name: System_for_Award_Management_Unique_Entity_Identifier__SAM_UE_ID
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND
-        datatype:
+        id: system_for_award_management_unique_entity_identifier__sam_ue_id
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: System_for_Award_Management_Electronic_Funds_Transfer_Ind__SAM_EFT_IND
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Payment_Reason__PAYTRSN
-        datatype:
+        id: system_for_award_management_electronic_funds_transfer_ind__sam_eft_ind
+      - datatype:
           type: WSTRING
           length: 4
-          precision: 0
-          scale: 0
+        name: Payment_Reason__PAYTRSN
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST
-        datatype:
+        id: payment_reason__paytrsn
+      - datatype:
           type: WSTRING
           length: 1
-          precision: 0
-          scale: 0
+        name: Customer_General_addr_dep_extensibility__KNA1_ADDR_EEW_CUST
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT
-        datatype:
+        id: customer_general_addr_dep_extensibility__kna1_addr_eew_cust
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Customer_group_for_Substitutiao_Tributaria_calculation__XSUBT
         nullable: true
-        primaryKeyOrdinal: 0
-      - name: Client__MANDT
-        datatype:
+        id: customer_group_for_substitutiao_tributaria_calculation__xsubt
+      - datatype:
           type: WSTRING
           length: 3
-          precision: 0
-          scale: 0
+        name: Client__MANDT
         nullable: true
-        primaryKeyOrdinal: 0
+        id: client__mandt
   customDatasetSettings:
     customSql:
       expressionStatement: |-
@@ -2285,7 +1786,6 @@ properties:
       alias:
         - name: General_Data_in_Customer_Master__KNA1
           value: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}$_$sap_finance_snowflake_mirror-bfsq$_$general_data_in_customer_master__kna1-riyv'
-    incremental: false
 modifiedByAi:
   lastUpdated: '2026-12-02T13:26:30.679Z'
   model: Claude Opus 5.5

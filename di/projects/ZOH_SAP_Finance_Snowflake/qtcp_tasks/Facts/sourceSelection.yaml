@@ -1,22 +1,22 @@
 explicitlySelected:
-  - name: Accounting_Document_Header__BKPF
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Accounting_Document_Header__BKPF
     type: TABLE
     sourceTableId: accounting_document_header__bkpf-riyw
-  - name: Controlling_area_assignment__TKA02
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Controlling_area_assignment__TKA02
     type: TABLE
     sourceTableId: controlling_area_assignment__tka02-riyh
-  - name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
     type: TABLE
     sourceTableId: statistical_line_item_in_asset_accounting__faat_doc_it-riy2
-  - name: Universal_Journal_Entry_Line_Items__ACDOCA
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Universal_Journal_Entry_Line_Items__ACDOCA
     type: TABLE
     sourceTableId: universal_journal_entry_line_items__acdoca-riyv
 modifiedByAi:

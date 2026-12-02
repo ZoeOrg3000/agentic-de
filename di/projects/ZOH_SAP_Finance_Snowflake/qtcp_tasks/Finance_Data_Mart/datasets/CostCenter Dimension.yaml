@@ -1,0 +1,1417 @@
+properties:
+  id: costcenter_dimension-ribi
+  name: CostCenter Dimension
+  inputDatasets:
+    - datasetId: costcenter_dimension-0553
+      name: CostCenter Dimension
+      taskId: finance_model-0684
+  datasetAttributes:
+    materialized: ON
+    hasStandardViewsWithHeaders: ON
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        nullable: true
+        primaryKeyOrdinal: 1
+        id: controlling_area__kokrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Cost_Center__KOSTL
+        nullable: true
+        primaryKeyOrdinal: 1
+        id: cost_center__kostl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: LEFT_Valid_To_Date__DATBI
+        nullable: true
+        id: left_valid_to_date__datbi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Valid_From_Date__DATAB
+        nullable: true
+        id: valid_from_date__datab
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+        nullable: true
+        id: lock_indicator_for_actual_primary_postings__bkzkp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+        nullable: true
+        id: lock_indicator_for_plan_primary_costs__pkzkp
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__BUKRS
+        nullable: true
+        id: company_code__bukrs
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Business_Area__GSBER
+        nullable: true
+        id: business_area__gsber
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Cost_Center_Category__KOSAR
+        nullable: true
+        id: cost_center_category__kosar
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Person_Responsible__VERAK
+        nullable: true
+        id: person_responsible__verak
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Responsible__VERAK_USER
+        nullable: true
+        id: user_responsible__verak_user
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__WAERS
+        nullable: true
+        id: currency_key__waers
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Costing_Sheet__KALSM
+        nullable: true
+        id: costing_sheet__kalsm
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Tax_Jurisdiction__TXJCD
+        nullable: true
+        id: tax_jurisdiction__txjcd
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Profit_Center__PRCTR
+        nullable: true
+        id: profit_center__prctr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Plant__WERKS
+        nullable: true
+        id: plant__werks
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Logical_System__LOGSYSTEM
+        nullable: true
+        id: logical_system__logsystem
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Created_On__ERSDA
+        nullable: true
+        id: created_on__ersda
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: User_Name__USNAM
+        nullable: true
+        id: user_name__usnam
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+        nullable: true
+        id: lock_indicator_for_actual_secondary_costs__bkzks
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+        nullable: true
+        id: lock_indicator_for_actual_revenue_postings__bkzer
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Commitment_Update__BKZOB
+        nullable: true
+        id: lock_indicator_for_commitment_update__bkzob
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+        nullable: true
+        id: lock_indicator_for_plan_secondary_costs__pkzks
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Lock_Indicator_for_Planning_Revenues__PKZER
+        nullable: true
+        id: lock_indicator_for_planning_revenues__pkzer
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Indicator_for_Allowed_Allocation_Methods__VMETH
+        nullable: true
+        id: indicator_for_allowed_allocation_methods__vmeth
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Recording_Consumption_Quantities__MGEFL
+        nullable: true
+        id: indicator_for_recording_consumption_quantities__mgefl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Department__ABTEI
+        nullable: true
+        id: department__abtei
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Subsequent_Cost_Center__NKOST
+        nullable: true
+        id: subsequent_cost_center__nkost
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Usage_of_the_condition_table__KVEWE
+        nullable: true
+        id: usage_of_the_condition_table__kvewe
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Application__KAPPL
+        nullable: true
+        id: application__kappl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: CO_CCA_Overhead_Key__KOSZSCHL
+        nullable: true
+        id: co_cca_overhead_key__koszschl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Country_Region_Key__LAND1
+        nullable: true
+        id: country_region_key__land1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Title__ANRED
+        nullable: true
+        id: title__anred
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name__NAME1
+        nullable: true
+        id: name__name1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_2__NAME2
+        nullable: true
+        id: name_2__name2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name_3__NAME3
+        nullable: true
+        id: name_3__name3
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Name__NAME4
+        nullable: true
+        id: name__name4
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: City__ORT01
+        nullable: true
+        id: city__ort01
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: District__ORT02
+        nullable: true
+        id: district__ort02
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 35
+          originalTypeFull: NVARCHAR(35)
+        name: Street_and_House_Number__STRAS
+        nullable: true
+        id: street_and_house_number__stras
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: PO_Box__PFACH
+        nullable: true
+        id: po_box__pfach
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Postal_Code__PSTLZ
+        nullable: true
+        id: postal_code__pstlz
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: PO_Box_Postal_Code__PSTL2
+        nullable: true
+        id: po_box_postal_code__pstl2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Region_State_Province_County__REGIO
+        nullable: true
+        id: region_state_province_county__regio
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Language_Key__SPRAS
+        nullable: true
+        id: language_key__spras
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 15
+          originalTypeFull: NVARCHAR(15)
+        name: Telebox_number__TELBX
+        nullable: true
+        id: telebox_number__telbx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: First_telephone_number__TELF1
+        nullable: true
+        id: first_telephone_number__telf1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Second_telephone_number__TELF2
+        nullable: true
+        id: second_telephone_number__telf2
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 31
+          originalTypeFull: NVARCHAR(31)
+        name: Fax_Number__TELFX
+        nullable: true
+        id: fax_number__telfx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Teletex_number__TELTX
+        nullable: true
+        id: teletex_number__teltx
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 30
+          originalTypeFull: NVARCHAR(30)
+        name: Telex_number__TELX1
+        nullable: true
+        id: telex_number__telx1
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 14
+          originalTypeFull: NVARCHAR(14)
+        name: Data_communication_line_no__DATLT
+        nullable: true
+        id: data_communication_line_no__datlt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Printer_Destination_for_CCtr_Report__DRNAM
+        nullable: true
+        id: printer_destination_for_cctr_report__drnam
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 12
+          originalTypeFull: NVARCHAR(12)
+        name: Standard_Hierarchy_Area__KHINR
+        nullable: true
+        id: standard_hierarchy_area__khinr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 23
+          originalTypeFull: NVARCHAR(23)
+        name: Cost_Collector_Key__CCKEY
+        nullable: true
+        id: cost_collector_key__cckey
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+        nullable: true
+        id: completion_flag_for_the_cost_center_master_record__kompl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_Object_Is_Statistical__STAKZ
+        nullable: true
+        id: indicator_object_is_statistical__stakz
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 22
+          originalTypeFull: NVARCHAR(22)
+        name: Object_number_forecast__OBJNR
+        nullable: true
+        id: object_number_forecast__objnr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Function_of_Transaction_TPPL__FUNKT
+        nullable: true
+        id: function_of_transaction_tppl__funkt
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Alternative_Function_of_Cost_Center__AFUNK
+        nullable: true
+        id: alternative_function_of_cost_center__afunk
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+        nullable: true
+        id: template_for_activity_independent_formula_planning__cpi_templ
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+        nullable: true
+        id: template_for_activity_dependent_formula_planning__cpd_templ
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 16
+          originalTypeFull: NVARCHAR(16)
+        name: Functional_Area__FUNC_AREA
+        nullable: true
+        id: functional_area__func_area
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+        nullable: true
+        id: template_activity_independent_allocation_to_cost_center__sci_templ
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+        nullable: true
+        id: template_activity_dependent_allocation_to_cost_center__scd_templ
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: CCA_TEMPL_SKI__SKI_TEMPL
+        nullable: true
+        id: cca_templ_ski__ski_templ
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+        nullable: true
+        id: template_act_stat_key_figure_cost_center_activity_type__skd_templ
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Layout__VNAME
+        nullable: true
+        id: layout__vname
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Rules_for_Issuing_an_Invoice__RECID
+        nullable: true
+        id: rules_for_issuing_an_invoice__recid
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: Equity_type__ETYPE
+        nullable: true
+        id: equity_type__etype
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Joint_Venture_Object_Type__JV_OTYPE
+        nullable: true
+        id: joint_venture_object_type__jv_otype
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 3
+          originalTypeFull: NVARCHAR(3)
+        name: JIB_JIBE_Class__JV_JIBCL
+        nullable: true
+        id: jib_jibe_class__jv_jibcl
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: JIB_JIBE_Subclass_A__JV_JIBSA
+        nullable: true
+        id: jib_jibe_subclass_a__jv_jibsa
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Regulatory_indicator__FERC_IND
+        nullable: true
+        id: regulatory_indicator__ferc_ind
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+        nullable: true
+        id: dummy_function_in_length_1__eew_csks_ps_dummy
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+        nullable: true
+        id: budget_carrying_cost_center__budget_carrying_cost_ctr
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Budget_Availability_Control_Profile__AVC_PROFILE
+        nullable: true
+        id: budget_availability_control_profile__avc_profile
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+        nullable: true
+        id: budget_availability_control_for_cost_centers_is_active__avc_active
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Fund__FUND
+        nullable: true
+        id: fund__fund
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Grant__GRANT_ID
+        nullable: true
+        id: grant__grant_id
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+        nullable: true
+        id: indicator_for_fund_with_fixed_assignment__fund_fix_assigned
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+        nullable: true
+        id: indicator_for_grant_with_fixed_assignment__grant_fix_assigned
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+        nullable: true
+        id: indicator_for_functional_area_with_fixed_assignment__func_area_fix_assigned
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: RIGHT_Valid_To_Date__DATBI
+        nullable: true
+        id: right_valid_to_date__datbi
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: General_Name__KTEXT
+        nullable: true
+        id: general_name__ktext
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Long_Text__LTEXT
+        nullable: true
+        id: long_text__ltext
+        properties:
+          documentMetadata: false
+      - datatype:
+          type: WSTRING
+          length: 20
+          originalTypeFull: NVARCHAR(20)
+        name: Description_of_merchant_ID_of_credit_card_company__MCTXT
+        nullable: true
+        id: description_of_merchant_id_of_credit_card_company__mctxt
+        properties:
+          documentMetadata: false
+  dimensionDatasetSettings:
+    type: TYPE1
+    rootDataEntityId:
+      datasetId: costcenter_dimension-0553
+      name: CostCenter Dimension
+      taskId: finance_model-0684
+    mapping:
+      columns:
+        - columnName: Controlling_Area__KOKRS
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Controlling_Area__KOKRS}
+            alias:
+              - name: Controlling_Area__KOKRS
+                value: Controlling_Area__KOKRS
+        - columnName: Cost_Center__KOSTL
+          type: ROOT_PK
+          expression:
+            expressionStatement: ${Cost_Center__KOSTL}
+            alias:
+              - name: Cost_Center__KOSTL
+                value: Cost_Center__KOSTL
+        - columnName: LEFT_Valid_To_Date__DATBI
+          type: NONE
+          expression:
+            expressionStatement: ${LEFT_Valid_To_Date__DATBI}
+            alias:
+              - name: LEFT_Valid_To_Date__DATBI
+                value: LEFT_Valid_To_Date__DATBI
+        - columnName: Valid_From_Date__DATAB
+          type: NONE
+          expression:
+            expressionStatement: ${Valid_From_Date__DATAB}
+            alias:
+              - name: Valid_From_Date__DATAB
+                value: Valid_From_Date__DATAB
+        - columnName: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Actual_Primary_Postings__BKZKP}
+            alias:
+              - name: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+                value: Lock_Indicator_for_Actual_Primary_Postings__BKZKP
+        - columnName: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Plan_Primary_Costs__PKZKP}
+            alias:
+              - name: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+                value: Lock_Indicator_for_Plan_Primary_Costs__PKZKP
+        - columnName: Company_Code__BUKRS
+          type: NONE
+          expression:
+            expressionStatement: ${Company_Code__BUKRS}
+            alias:
+              - name: Company_Code__BUKRS
+                value: Company_Code__BUKRS
+        - columnName: Business_Area__GSBER
+          type: NONE
+          expression:
+            expressionStatement: ${Business_Area__GSBER}
+            alias:
+              - name: Business_Area__GSBER
+                value: Business_Area__GSBER
+        - columnName: Cost_Center_Category__KOSAR
+          type: NONE
+          expression:
+            expressionStatement: ${Cost_Center_Category__KOSAR}
+            alias:
+              - name: Cost_Center_Category__KOSAR
+                value: Cost_Center_Category__KOSAR
+        - columnName: Person_Responsible__VERAK
+          type: NONE
+          expression:
+            expressionStatement: ${Person_Responsible__VERAK}
+            alias:
+              - name: Person_Responsible__VERAK
+                value: Person_Responsible__VERAK
+        - columnName: User_Responsible__VERAK_USER
+          type: NONE
+          expression:
+            expressionStatement: ${User_Responsible__VERAK_USER}
+            alias:
+              - name: User_Responsible__VERAK_USER
+                value: User_Responsible__VERAK_USER
+        - columnName: Currency_Key__WAERS
+          type: NONE
+          expression:
+            expressionStatement: ${Currency_Key__WAERS}
+            alias:
+              - name: Currency_Key__WAERS
+                value: Currency_Key__WAERS
+        - columnName: Costing_Sheet__KALSM
+          type: NONE
+          expression:
+            expressionStatement: ${Costing_Sheet__KALSM}
+            alias:
+              - name: Costing_Sheet__KALSM
+                value: Costing_Sheet__KALSM
+        - columnName: Tax_Jurisdiction__TXJCD
+          type: NONE
+          expression:
+            expressionStatement: ${Tax_Jurisdiction__TXJCD}
+            alias:
+              - name: Tax_Jurisdiction__TXJCD
+                value: Tax_Jurisdiction__TXJCD
+        - columnName: Profit_Center__PRCTR
+          type: NONE
+          expression:
+            expressionStatement: ${Profit_Center__PRCTR}
+            alias:
+              - name: Profit_Center__PRCTR
+                value: Profit_Center__PRCTR
+        - columnName: Plant__WERKS
+          type: NONE
+          expression:
+            expressionStatement: ${Plant__WERKS}
+            alias:
+              - name: Plant__WERKS
+                value: Plant__WERKS
+        - columnName: Logical_System__LOGSYSTEM
+          type: NONE
+          expression:
+            expressionStatement: ${Logical_System__LOGSYSTEM}
+            alias:
+              - name: Logical_System__LOGSYSTEM
+                value: Logical_System__LOGSYSTEM
+        - columnName: Created_On__ERSDA
+          type: NONE
+          expression:
+            expressionStatement: ${Created_On__ERSDA}
+            alias:
+              - name: Created_On__ERSDA
+                value: Created_On__ERSDA
+        - columnName: User_Name__USNAM
+          type: NONE
+          expression:
+            expressionStatement: ${User_Name__USNAM}
+            alias:
+              - name: User_Name__USNAM
+                value: User_Name__USNAM
+        - columnName: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Actual_Secondary_Costs__BKZKS}
+            alias:
+              - name: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+                value: Lock_Indicator_for_Actual_Secondary_Costs__BKZKS
+        - columnName: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Actual_Revenue_Postings__BKZER}
+            alias:
+              - name: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+                value: Lock_Indicator_for_Actual_Revenue_Postings__BKZER
+        - columnName: Lock_Indicator_for_Commitment_Update__BKZOB
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Commitment_Update__BKZOB}
+            alias:
+              - name: Lock_Indicator_for_Commitment_Update__BKZOB
+                value: Lock_Indicator_for_Commitment_Update__BKZOB
+        - columnName: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Plan_Secondary_Costs__PKZKS}
+            alias:
+              - name: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+                value: Lock_Indicator_for_Plan_Secondary_Costs__PKZKS
+        - columnName: Lock_Indicator_for_Planning_Revenues__PKZER
+          type: NONE
+          expression:
+            expressionStatement: ${Lock_Indicator_for_Planning_Revenues__PKZER}
+            alias:
+              - name: Lock_Indicator_for_Planning_Revenues__PKZER
+                value: Lock_Indicator_for_Planning_Revenues__PKZER
+        - columnName: Indicator_for_Allowed_Allocation_Methods__VMETH
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_Allowed_Allocation_Methods__VMETH}
+            alias:
+              - name: Indicator_for_Allowed_Allocation_Methods__VMETH
+                value: Indicator_for_Allowed_Allocation_Methods__VMETH
+        - columnName: Indicator_for_Recording_Consumption_Quantities__MGEFL
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_Recording_Consumption_Quantities__MGEFL}
+            alias:
+              - name: Indicator_for_Recording_Consumption_Quantities__MGEFL
+                value: Indicator_for_Recording_Consumption_Quantities__MGEFL
+        - columnName: Department__ABTEI
+          type: NONE
+          expression:
+            expressionStatement: ${Department__ABTEI}
+            alias:
+              - name: Department__ABTEI
+                value: Department__ABTEI
+        - columnName: Subsequent_Cost_Center__NKOST
+          type: NONE
+          expression:
+            expressionStatement: ${Subsequent_Cost_Center__NKOST}
+            alias:
+              - name: Subsequent_Cost_Center__NKOST
+                value: Subsequent_Cost_Center__NKOST
+        - columnName: Usage_of_the_condition_table__KVEWE
+          type: NONE
+          expression:
+            expressionStatement: ${Usage_of_the_condition_table__KVEWE}
+            alias:
+              - name: Usage_of_the_condition_table__KVEWE
+                value: Usage_of_the_condition_table__KVEWE
+        - columnName: Application__KAPPL
+          type: NONE
+          expression:
+            expressionStatement: ${Application__KAPPL}
+            alias:
+              - name: Application__KAPPL
+                value: Application__KAPPL
+        - columnName: CO_CCA_Overhead_Key__KOSZSCHL
+          type: NONE
+          expression:
+            expressionStatement: ${CO_CCA_Overhead_Key__KOSZSCHL}
+            alias:
+              - name: CO_CCA_Overhead_Key__KOSZSCHL
+                value: CO_CCA_Overhead_Key__KOSZSCHL
+        - columnName: Country_Region_Key__LAND1
+          type: NONE
+          expression:
+            expressionStatement: ${Country_Region_Key__LAND1}
+            alias:
+              - name: Country_Region_Key__LAND1
+                value: Country_Region_Key__LAND1
+        - columnName: Title__ANRED
+          type: NONE
+          expression:
+            expressionStatement: ${Title__ANRED}
+            alias:
+              - name: Title__ANRED
+                value: Title__ANRED
+        - columnName: Name__NAME1
+          type: NONE
+          expression:
+            expressionStatement: ${Name__NAME1}
+            alias:
+              - name: Name__NAME1
+                value: Name__NAME1
+        - columnName: Name_2__NAME2
+          type: NONE
+          expression:
+            expressionStatement: ${Name_2__NAME2}
+            alias:
+              - name: Name_2__NAME2
+                value: Name_2__NAME2
+        - columnName: Name_3__NAME3
+          type: NONE
+          expression:
+            expressionStatement: ${Name_3__NAME3}
+            alias:
+              - name: Name_3__NAME3
+                value: Name_3__NAME3
+        - columnName: Name__NAME4
+          type: NONE
+          expression:
+            expressionStatement: ${Name__NAME4}
+            alias:
+              - name: Name__NAME4
+                value: Name__NAME4
+        - columnName: City__ORT01
+          type: NONE
+          expression:
+            expressionStatement: ${City__ORT01}
+            alias:
+              - name: City__ORT01
+                value: City__ORT01
+        - columnName: District__ORT02
+          type: NONE
+          expression:
+            expressionStatement: ${District__ORT02}
+            alias:
+              - name: District__ORT02
+                value: District__ORT02
+        - columnName: Street_and_House_Number__STRAS
+          type: NONE
+          expression:
+            expressionStatement: ${Street_and_House_Number__STRAS}
+            alias:
+              - name: Street_and_House_Number__STRAS
+                value: Street_and_House_Number__STRAS
+        - columnName: PO_Box__PFACH
+          type: NONE
+          expression:
+            expressionStatement: ${PO_Box__PFACH}
+            alias:
+              - name: PO_Box__PFACH
+                value: PO_Box__PFACH
+        - columnName: Postal_Code__PSTLZ
+          type: NONE
+          expression:
+            expressionStatement: ${Postal_Code__PSTLZ}
+            alias:
+              - name: Postal_Code__PSTLZ
+                value: Postal_Code__PSTLZ
+        - columnName: PO_Box_Postal_Code__PSTL2
+          type: NONE
+          expression:
+            expressionStatement: ${PO_Box_Postal_Code__PSTL2}
+            alias:
+              - name: PO_Box_Postal_Code__PSTL2
+                value: PO_Box_Postal_Code__PSTL2
+        - columnName: Region_State_Province_County__REGIO
+          type: NONE
+          expression:
+            expressionStatement: ${Region_State_Province_County__REGIO}
+            alias:
+              - name: Region_State_Province_County__REGIO
+                value: Region_State_Province_County__REGIO
+        - columnName: Language_Key__SPRAS
+          type: NONE
+          expression:
+            expressionStatement: ${Language_Key__SPRAS}
+            alias:
+              - name: Language_Key__SPRAS
+                value: Language_Key__SPRAS
+        - columnName: Telebox_number__TELBX
+          type: NONE
+          expression:
+            expressionStatement: ${Telebox_number__TELBX}
+            alias:
+              - name: Telebox_number__TELBX
+                value: Telebox_number__TELBX
+        - columnName: First_telephone_number__TELF1
+          type: NONE
+          expression:
+            expressionStatement: ${First_telephone_number__TELF1}
+            alias:
+              - name: First_telephone_number__TELF1
+                value: First_telephone_number__TELF1
+        - columnName: Second_telephone_number__TELF2
+          type: NONE
+          expression:
+            expressionStatement: ${Second_telephone_number__TELF2}
+            alias:
+              - name: Second_telephone_number__TELF2
+                value: Second_telephone_number__TELF2
+        - columnName: Fax_Number__TELFX
+          type: NONE
+          expression:
+            expressionStatement: ${Fax_Number__TELFX}
+            alias:
+              - name: Fax_Number__TELFX
+                value: Fax_Number__TELFX
+        - columnName: Teletex_number__TELTX
+          type: NONE
+          expression:
+            expressionStatement: ${Teletex_number__TELTX}
+            alias:
+              - name: Teletex_number__TELTX
+                value: Teletex_number__TELTX
+        - columnName: Telex_number__TELX1
+          type: NONE
+          expression:
+            expressionStatement: ${Telex_number__TELX1}
+            alias:
+              - name: Telex_number__TELX1
+                value: Telex_number__TELX1
+        - columnName: Data_communication_line_no__DATLT
+          type: NONE
+          expression:
+            expressionStatement: ${Data_communication_line_no__DATLT}
+            alias:
+              - name: Data_communication_line_no__DATLT
+                value: Data_communication_line_no__DATLT
+        - columnName: Printer_Destination_for_CCtr_Report__DRNAM
+          type: NONE
+          expression:
+            expressionStatement: ${Printer_Destination_for_CCtr_Report__DRNAM}
+            alias:
+              - name: Printer_Destination_for_CCtr_Report__DRNAM
+                value: Printer_Destination_for_CCtr_Report__DRNAM
+        - columnName: Standard_Hierarchy_Area__KHINR
+          type: NONE
+          expression:
+            expressionStatement: ${Standard_Hierarchy_Area__KHINR}
+            alias:
+              - name: Standard_Hierarchy_Area__KHINR
+                value: Standard_Hierarchy_Area__KHINR
+        - columnName: Cost_Collector_Key__CCKEY
+          type: NONE
+          expression:
+            expressionStatement: ${Cost_Collector_Key__CCKEY}
+            alias:
+              - name: Cost_Collector_Key__CCKEY
+                value: Cost_Collector_Key__CCKEY
+        - columnName: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+          type: NONE
+          expression:
+            expressionStatement: ${Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL}
+            alias:
+              - name: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+                value: Completion_Flag_for_the_Cost_Center_Master_Record__KOMPL
+        - columnName: Indicator_Object_Is_Statistical__STAKZ
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_Object_Is_Statistical__STAKZ}
+            alias:
+              - name: Indicator_Object_Is_Statistical__STAKZ
+                value: Indicator_Object_Is_Statistical__STAKZ
+        - columnName: Object_number_forecast__OBJNR
+          type: NONE
+          expression:
+            expressionStatement: ${Object_number_forecast__OBJNR}
+            alias:
+              - name: Object_number_forecast__OBJNR
+                value: Object_number_forecast__OBJNR
+        - columnName: Function_of_Transaction_TPPL__FUNKT
+          type: NONE
+          expression:
+            expressionStatement: ${Function_of_Transaction_TPPL__FUNKT}
+            alias:
+              - name: Function_of_Transaction_TPPL__FUNKT
+                value: Function_of_Transaction_TPPL__FUNKT
+        - columnName: Alternative_Function_of_Cost_Center__AFUNK
+          type: NONE
+          expression:
+            expressionStatement: ${Alternative_Function_of_Cost_Center__AFUNK}
+            alias:
+              - name: Alternative_Function_of_Cost_Center__AFUNK
+                value: Alternative_Function_of_Cost_Center__AFUNK
+        - columnName: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+          type: NONE
+          expression:
+            expressionStatement: ${Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL}
+            alias:
+              - name: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+                value: Template_for_Activity_Independent_Formula_Planning__CPI_TEMPL
+        - columnName: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+          type: NONE
+          expression:
+            expressionStatement: ${Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL}
+            alias:
+              - name: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+                value: Template_for_Activity_Dependent_Formula_Planning__CPD_TEMPL
+        - columnName: Functional_Area__FUNC_AREA
+          type: NONE
+          expression:
+            expressionStatement: ${Functional_Area__FUNC_AREA}
+            alias:
+              - name: Functional_Area__FUNC_AREA
+                value: Functional_Area__FUNC_AREA
+        - columnName: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+          type: NONE
+          expression:
+            expressionStatement: ${Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL}
+            alias:
+              - name: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+                value: Template_Activity_Independent_Allocation_to_Cost_Center__SCI_TEMPL
+        - columnName: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+          type: NONE
+          expression:
+            expressionStatement: ${Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL}
+            alias:
+              - name: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+                value: Template_Activity_Dependent_Allocation_to_Cost_Center__SCD_TEMPL
+        - columnName: CCA_TEMPL_SKI__SKI_TEMPL
+          type: NONE
+          expression:
+            expressionStatement: ${CCA_TEMPL_SKI__SKI_TEMPL}
+            alias:
+              - name: CCA_TEMPL_SKI__SKI_TEMPL
+                value: CCA_TEMPL_SKI__SKI_TEMPL
+        - columnName: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+          type: NONE
+          expression:
+            expressionStatement: ${Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL}
+            alias:
+              - name: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+                value: Template_Act_Stat_Key_Figure_Cost_Center_Activity_Type__SKD_TEMPL
+        - columnName: Layout__VNAME
+          type: NONE
+          expression:
+            expressionStatement: ${Layout__VNAME}
+            alias:
+              - name: Layout__VNAME
+                value: Layout__VNAME
+        - columnName: Rules_for_Issuing_an_Invoice__RECID
+          type: NONE
+          expression:
+            expressionStatement: ${Rules_for_Issuing_an_Invoice__RECID}
+            alias:
+              - name: Rules_for_Issuing_an_Invoice__RECID
+                value: Rules_for_Issuing_an_Invoice__RECID
+        - columnName: Equity_type__ETYPE
+          type: NONE
+          expression:
+            expressionStatement: ${Equity_type__ETYPE}
+            alias:
+              - name: Equity_type__ETYPE
+                value: Equity_type__ETYPE
+        - columnName: Joint_Venture_Object_Type__JV_OTYPE
+          type: NONE
+          expression:
+            expressionStatement: ${Joint_Venture_Object_Type__JV_OTYPE}
+            alias:
+              - name: Joint_Venture_Object_Type__JV_OTYPE
+                value: Joint_Venture_Object_Type__JV_OTYPE
+        - columnName: JIB_JIBE_Class__JV_JIBCL
+          type: NONE
+          expression:
+            expressionStatement: ${JIB_JIBE_Class__JV_JIBCL}
+            alias:
+              - name: JIB_JIBE_Class__JV_JIBCL
+                value: JIB_JIBE_Class__JV_JIBCL
+        - columnName: JIB_JIBE_Subclass_A__JV_JIBSA
+          type: NONE
+          expression:
+            expressionStatement: ${JIB_JIBE_Subclass_A__JV_JIBSA}
+            alias:
+              - name: JIB_JIBE_Subclass_A__JV_JIBSA
+                value: JIB_JIBE_Subclass_A__JV_JIBSA
+        - columnName: Regulatory_indicator__FERC_IND
+          type: NONE
+          expression:
+            expressionStatement: ${Regulatory_indicator__FERC_IND}
+            alias:
+              - name: Regulatory_indicator__FERC_IND
+                value: Regulatory_indicator__FERC_IND
+        - columnName: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+          type: NONE
+          expression:
+            expressionStatement: ${Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY}
+            alias:
+              - name: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+                value: Dummy_function_in_length_1__EEW_CSKS_PS_DUMMY
+        - columnName: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+          type: NONE
+          expression:
+            expressionStatement: ${Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR}
+            alias:
+              - name: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+                value: Budget_Carrying_Cost_Center__BUDGET_CARRYING_COST_CTR
+        - columnName: Budget_Availability_Control_Profile__AVC_PROFILE
+          type: NONE
+          expression:
+            expressionStatement: ${Budget_Availability_Control_Profile__AVC_PROFILE}
+            alias:
+              - name: Budget_Availability_Control_Profile__AVC_PROFILE
+                value: Budget_Availability_Control_Profile__AVC_PROFILE
+        - columnName: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+          type: NONE
+          expression:
+            expressionStatement: ${Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE}
+            alias:
+              - name: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+                value: Budget_Availability_Control_for_Cost_Centers_is_Active__AVC_ACTIVE
+        - columnName: Fund__FUND
+          type: NONE
+          expression:
+            expressionStatement: ${Fund__FUND}
+            alias:
+              - name: Fund__FUND
+                value: Fund__FUND
+        - columnName: Grant__GRANT_ID
+          type: NONE
+          expression:
+            expressionStatement: ${Grant__GRANT_ID}
+            alias:
+              - name: Grant__GRANT_ID
+                value: Grant__GRANT_ID
+        - columnName: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED}
+            alias:
+              - name: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+                value: Indicator_for_Fund_with_Fixed_Assignment__FUND_FIX_ASSIGNED
+        - columnName: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED}
+            alias:
+              - name: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+                value: Indicator_for_Grant_with_Fixed_Assignment__GRANT_FIX_ASSIGNED
+        - columnName: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+          type: NONE
+          expression:
+            expressionStatement: ${Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED}
+            alias:
+              - name: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+                value: Indicator_for_Functional_Area_with_Fixed_Assignment__FUNC_AREA_FIX_ASSIGNED
+        - columnName: RIGHT_Valid_To_Date__DATBI
+          type: NONE
+          expression:
+            expressionStatement: ${RIGHT_Valid_To_Date__DATBI}
+            alias:
+              - name: RIGHT_Valid_To_Date__DATBI
+                value: RIGHT_Valid_To_Date__DATBI
+        - columnName: General_Name__KTEXT
+          type: NONE
+          expression:
+            expressionStatement: ${General_Name__KTEXT}
+            alias:
+              - name: General_Name__KTEXT
+                value: General_Name__KTEXT
+        - columnName: Long_Text__LTEXT
+          type: NONE
+          expression:
+            expressionStatement: ${Long_Text__LTEXT}
+            alias:
+              - name: Long_Text__LTEXT
+                value: Long_Text__LTEXT
+        - columnName: Description_of_merchant_ID_of_credit_card_company__MCTXT
+          type: NONE
+          expression:
+            expressionStatement: ${Description_of_merchant_ID_of_credit_card_company__MCTXT}
+            alias:
+              - name: Description_of_merchant_ID_of_credit_card_company__MCTXT
+                value: Description_of_merchant_ID_of_credit_card_company__MCTXT
+    fullyType2Sources: false
+    subtype: MODEL_BASED
+    materializedSource: false

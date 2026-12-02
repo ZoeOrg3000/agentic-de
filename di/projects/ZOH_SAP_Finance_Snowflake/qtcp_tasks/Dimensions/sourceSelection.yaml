@@ -1,67 +1,67 @@
 explicitlySelected:
-  - name: Asset_Master_Record_Segment__ANLA
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Asset_Master_Record_Segment__ANLA
     type: TABLE
     sourceTableId: asset_master_record_segment__anla-riyz
-  - name: Company_Codes__T001
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Company_Codes__T001
     type: TABLE
     sourceTableId: company_codes__t001-riyg
-  - name: Controlling_Areas__TKA01
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Controlling_Areas__TKA01
     type: TABLE
     sourceTableId: controlling_areas__tka01-riyi
-  - name: Cost_Center_Master_Record__CSKS
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Cost_Center_Master_Record__CSKS
     type: TABLE
     sourceTableId: cost_center_master_record__csks-riyj
-  - name: Cost_Center_Texts__CSKT
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Cost_Center_Texts__CSKT
     type: TABLE
     sourceTableId: cost_center_texts__cskt-riyk
-  - name: G_L_Account_Master_Chart_of_Accounts__SKA1
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: G_L_Account_Master_Chart_of_Accounts__SKA1
     type: TABLE
     sourceTableId: g_l_account_master_chart_of_accounts__ska1-riys
-  - name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: G_L_Account_Master_Record_Chart_of_Accounts_Description__SKAT
     type: TABLE
     sourceTableId: g_l_account_master_record_chart_of_accounts_description__skat-riyu
-  - name: General_Data_in_Customer_Master__KNA1
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: General_Data_in_Customer_Master__KNA1
     type: TABLE
     sourceTableId: general_data_in_customer_master__kna1-riyv
-  - name: Plants_Branches__T001W
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Plants_Branches__T001W
     type: TABLE
     sourceTableId: plants_branches__t001w-riy0
-  - name: Profit_Center_Master_Data_Table__CEPC
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Profit_Center_Master_Data_Table__CEPC
     type: TABLE
     sourceTableId: profit_center_master_data_table__cepc-riy1
-  - name: Supplier_Master_General_Section__LFA1
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Supplier_Master_General_Section__LFA1
     type: TABLE
     sourceTableId: supplier_master_general_section__lfa1-riy3
-  - name: Texts_for_Profit_Center_Master_Data__CEPCT
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Texts_for_Profit_Center_Master_Data__CEPCT
     type: TABLE
     sourceTableId: texts_for_profit_center_master_data__cepct-riy4
-  - name: Value_Field_Names_for_Depreciation_Areas__T093S
-    sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
+  - sourceProject: '{{project.ZOH_SAP$_$ZOH_SAP_OLH_Demo.projectId}}'
     sourceTask: sap_finance_snowflake_mirror-bfsq
+    name: Value_Field_Names_for_Depreciation_Areas__T093S
     type: TABLE
     sourceTableId: value_field_names_for_depreciation_areas__t093s-riy6
 modifiedByAi:

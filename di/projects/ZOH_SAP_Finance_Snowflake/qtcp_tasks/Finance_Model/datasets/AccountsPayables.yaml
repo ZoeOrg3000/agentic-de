@@ -1,0 +1,413 @@
+properties:
+  id: accountspayables-7159
+  name: AccountsPayables
+  inputDatasets:
+    - datasetId: accountspayables-9935
+      name: AccountsPayables
+      taskId: facts-2473
+  tableDef:
+    columns:
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Ledger__RLDNR
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Ledger__RLDNR}
+          alias:
+            - name: Ledger__RLDNR
+              value: Ledger__RLDNR
+        id: ledger__rldnr
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Company_Code__RBUKRS
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Company_Code__RBUKRS}
+          alias:
+            - name: Company_Code__RBUKRS
+              value: Company_Code__RBUKRS
+        id: company_code__rbukrs
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_Year__GJAHR
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Fiscal_Year__GJAHR}
+          alias:
+            - name: Fiscal_Year__GJAHR
+              value: Fiscal_Year__GJAHR
+        id: fiscal_year__gjahr
+      - datatype:
+          type: WSTRING
+          length: 6
+          originalTypeFull: NVARCHAR(6)
+        name: Document_line__DOCLN
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Document_line__DOCLN}
+          alias:
+            - name: Document_line__DOCLN
+              value: Document_line__DOCLN
+        id: document_line__docln
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Fiscal_year__RYEAR
+        nullable: true
+        expression:
+          expressionStatement: ${Fiscal_year__RYEAR}
+          alias:
+            - name: Fiscal_year__RYEAR
+              value: Fiscal_year__RYEAR
+        id: fiscal_year__ryear
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Document_Number_of_an_Accounting_Document__BELNR
+        primaryKeyOrdinal: 1
+        expression:
+          expressionStatement: ${Document_Number_of_an_Accounting_Document__BELNR}
+          alias:
+            - name: Document_Number_of_an_Accounting_Document__BELNR
+              value: Document_Number_of_an_Accounting_Document__BELNR
+        id: document_number_of_an_accounting_document__belnr
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Account_type__KOART
+        nullable: true
+        expression:
+          expressionStatement: ${Account_type__KOART}
+          alias:
+            - name: Account_type__KOART
+              value: Account_type__KOART
+        id: account_type__koart
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Profit_Center__PRCTR
+        nullable: true
+        expression:
+          expressionStatement: ${Profit_Center__PRCTR}
+          alias:
+            - name: Profit_Center__PRCTR
+              value: Profit_Center__PRCTR
+        id: profit_center__prctr
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Controlling_Area__KOKRS
+        nullable: true
+        expression:
+          expressionStatement: ${Controlling_Area__KOKRS}
+          alias:
+            - name: Controlling_Area__KOKRS
+              value: Controlling_Area__KOKRS
+        id: controlling_area__kokrs
+      - datatype:
+          type: WSTRING
+          length: 4
+          originalTypeFull: NVARCHAR(4)
+        name: Chart_of_Accounts__KTOPL
+        nullable: true
+        expression:
+          expressionStatement: ${Chart_of_Accounts__KTOPL}
+          alias:
+            - name: Chart_of_Accounts__KTOPL
+              value: Chart_of_Accounts__KTOPL
+        id: chart_of_accounts__ktopl
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number_of_Supplier__LIFNR
+        nullable: true
+        expression:
+          expressionStatement: ${Account_Number_of_Supplier__LIFNR}
+          alias:
+            - name: Account_Number_of_Supplier__LIFNR
+              value: Account_Number_of_Supplier__LIFNR
+        id: account_number_of_supplier__lifnr
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Offsetting_Account_Number__GKONT
+        nullable: true
+        expression:
+          expressionStatement: ${Offsetting_Account_Number__GKONT}
+          alias:
+            - name: Offsetting_Account_Number__GKONT
+              value: Offsetting_Account_Number__GKONT
+        id: offsetting_account_number__gkont
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_Key__RTCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_Key__RTCUR}
+          alias:
+            - name: Currency_Key__RTCUR
+              value: Currency_Key__RTCUR
+        id: currency_key__rtcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Currency_key_of_the_original_transaction_currency__RWCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Currency_key_of_the_original_transaction_currency__RWCUR}
+          alias:
+            - name: Currency_key_of_the_original_transaction_currency__RWCUR
+              value: Currency_key_of_the_original_transaction_currency__RWCUR
+        id: currency_key_of_the_original_transaction_currency__rwcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Company_Code_Currency__RHCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Company_Code_Currency__RHCUR}
+          alias:
+            - name: Company_Code_Currency__RHCUR
+              value: Company_Code_Currency__RHCUR
+        id: company_code_currency__rhcur
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Global_Currency__RKCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Global_Currency__RKCUR}
+          alias:
+            - name: Global_Currency__RKCUR
+              value: Global_Currency__RKCUR
+        id: global_currency__rkcur
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Account_Number__RACCT
+        nullable: true
+        expression:
+          expressionStatement: ${Account_Number__RACCT}
+          alias:
+            - name: Account_Number__RACCT
+              value: Account_Number__RACCT
+        id: account_number__racct
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Balance_Transaction_Currency__TSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Balance_Transaction_Currency__TSL}
+          alias:
+            - name: Amount_in_Balance_Transaction_Currency__TSL
+              value: Amount_in_Balance_Transaction_Currency__TSL
+        id: amount_in_balance_transaction_currency__tsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Transaction_Currency__WSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Transaction_Currency__WSL}
+          alias:
+            - name: Amount_in_Transaction_Currency__WSL
+              value: Amount_in_Transaction_Currency__WSL
+        id: amount_in_transaction_currency__wsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Company_Code_Currency__HSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Company_Code_Currency__HSL}
+          alias:
+            - name: Amount_in_Company_Code_Currency__HSL
+              value: Amount_in_Company_Code_Currency__HSL
+        id: amount_in_company_code_currency__hsl
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Global_Currency__KSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Global_Currency__KSL}
+          alias:
+            - name: Amount_in_Global_Currency__KSL
+              value: Amount_in_Global_Currency__KSL
+        id: amount_in_global_currency__ksl
+      - datatype:
+          type: WSTRING
+          length: 1
+          originalTypeFull: NVARCHAR(1)
+        name: Debit_Credit_Indicator__DRCRK
+        nullable: true
+        expression:
+          expressionStatement: ${Debit_Credit_Indicator__DRCRK}
+          alias:
+            - name: Debit_Credit_Indicator__DRCRK
+              value: Debit_Credit_Indicator__DRCRK
+        id: debit_credit_indicator__drcrk
+      - datatype:
+          type: WSTRING
+          length: 40
+          originalTypeFull: NVARCHAR(40)
+        name: Material_Number__MATNR
+        nullable: true
+        expression:
+          expressionStatement: ${Material_Number__MATNR}
+          alias:
+            - name: Material_Number__MATNR
+              value: Material_Number__MATNR
+        id: material_number__matnr
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Customer_Number__KUNNR
+        nullable: true
+        expression:
+          expressionStatement: ${Customer_Number__KUNNR}
+          alias:
+            - name: Customer_Number__KUNNR
+              value: Customer_Number__KUNNR
+        id: customer_number__kunnr
+      - datatype:
+          type: WSTRING
+          length: 5
+          originalTypeFull: NVARCHAR(5)
+        name: Functional_Currency__RFCCUR
+        nullable: true
+        expression:
+          expressionStatement: ${Functional_Currency__RFCCUR}
+          alias:
+            - name: Functional_Currency__RFCCUR
+              value: Functional_Currency__RFCCUR
+        id: functional_currency__rfccur
+      - datatype:
+          type: NUMERIC
+          precision: 23
+          scale: 2
+          originalTypeFull: NUMBER(23,2)
+        name: Amount_in_Functional_Currency__FCSL
+        nullable: true
+        expression:
+          expressionStatement: ${Amount_in_Functional_Currency__FCSL}
+          alias:
+            - name: Amount_in_Functional_Currency__FCSL
+              value: Amount_in_Functional_Currency__FCSL
+        id: amount_in_functional_currency__fcsl
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Posting_Date_in_the_Document__BUDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Posting_Date_in_the_Document__BUDAT}
+          alias:
+            - name: Posting_Date_in_the_Document__BUDAT
+              value: Posting_Date_in_the_Document__BUDAT
+        id: posting_date_in_the_document__budat
+      - datatype:
+          type: WSTRING
+          length: 8
+          originalTypeFull: NVARCHAR(8)
+        name: Document_Date_in_Document__BLDAT
+        nullable: true
+        expression:
+          expressionStatement: ${Document_Date_in_Document__BLDAT}
+          alias:
+            - name: Document_Date_in_Document__BLDAT
+              value: Document_Date_in_Document__BLDAT
+        id: document_date_in_document__bldat
+      - datatype:
+          type: WSTRING
+          length: 2
+          originalTypeFull: NVARCHAR(2)
+        name: Document_Type__BLART
+        nullable: true
+        expression:
+          expressionStatement: ${Document_Type__BLART}
+          alias:
+            - name: Document_Type__BLART
+              value: Document_Type__BLART
+        id: document_type__blart
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Cost_Center__RCNTR
+        nullable: true
+        expression:
+          expressionStatement: ${Cost_Center__RCNTR}
+          alias:
+            - name: Cost_Center__RCNTR
+              value: Cost_Center__RCNTR
+        id: cost_center__rcntr
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Bill_to_Party__KUNRE
+        nullable: true
+        expression:
+          expressionStatement: ${Bill_to_Party__KUNRE}
+          alias:
+            - name: Bill_to_Party__KUNRE
+              value: Bill_to_Party__KUNRE
+        id: bill_to_party__kunre
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Ship_to_Party__KUNWE
+        nullable: true
+        expression:
+          expressionStatement: ${Ship_to_Party__KUNWE}
+          alias:
+            - name: Ship_to_Party__KUNWE
+              value: Ship_to_Party__KUNWE
+        id: ship_to_party__kunwe
+      - datatype:
+          type: WSTRING
+          length: 10
+          originalTypeFull: NVARCHAR(10)
+        name: Original_cost_center__UKOSTL
+        nullable: true
+        expression:
+          expressionStatement: ${Original_cost_center__UKOSTL}
+          alias:
+            - name: Original_cost_center__UKOSTL
+              value: Original_cost_center__UKOSTL
+        id: original_cost_center__ukostl
+modifiedByAi:
+  lastUpdated: '2026-12-02T13:26:30.679Z'
+  model: Claude Opus 5.5
