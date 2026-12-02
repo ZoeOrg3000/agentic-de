@@ -44,7 +44,7 @@ relationships:
         targetColumnId: controlling_area__kokrs
       - sourceColumn: Original_cost_center__UKOSTL
         targetColumn: Cost_Center__KOSTL
-        sourceColumnId: Original_cost_center__UKOSTL-54a4
+        sourceColumnId: original_cost_center__ukostl
         targetColumnId: cost_center__kostl
     name: AccountsPayables_CostCenterDimension
     id: accountspayables_costcenterdimension-9911
@@ -150,7 +150,7 @@ relationships:
         targetColumnId: controlling_area__kokrs
       - sourceColumn: Original_cost_center__UKOSTL
         targetColumn: Cost_Center__KOSTL
-        sourceColumnId: Original_cost_center__UKOSTL-35cd
+        sourceColumnId: original_cost_center__ukostl
         targetColumnId: cost_center__kostl
     name: AccountsReceivables_CostCenterDimension
     id: accountsreceivables_costcenterdimension-8590
@@ -275,7 +275,7 @@ relationships:
     columnRelationships:
       - sourceColumn: Controlling_Area__KOKRS
         targetColumn: Controlling_Area__KOKRS
-        sourceColumnId: Controlling_Area__KOKRS-2507
+        sourceColumnId: controlling_area__kokrs
         targetColumnId: controlling_area__kokrs
     name: DepreciationsWriteups_ControllingAreaDimension
     id: depreciationswriteups_controllingareadimension-2022
@@ -498,3 +498,6 @@ relationships:
         targetColumnId: gjahr
     name: UniversalJournal_UniversalJournalHeader
     id: universaljournal_universaljournalheader-1631
+modifiedByAi:
+  lastUpdated: '2026-12-02T14:42:18.476Z'
+  model: Claude Opus 5.5
