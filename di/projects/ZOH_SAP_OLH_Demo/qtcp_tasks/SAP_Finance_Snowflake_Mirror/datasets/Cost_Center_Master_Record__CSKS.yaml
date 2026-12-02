@@ -1,0 +1,6 @@
+properties:
+  id: cost_center_master_record__csks-riyj
+  name: Cost_Center_Master_Record__CSKS
+  inputDatasets:
+    - datasetId: cost_center_master_record__csks-orog
+      taskId: onboarding_storage-zyln

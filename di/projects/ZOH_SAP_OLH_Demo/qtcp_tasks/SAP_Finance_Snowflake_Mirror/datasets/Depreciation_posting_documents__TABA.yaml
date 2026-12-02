@@ -1,0 +1,6 @@
+properties:
+  id: depreciation_posting_documents__taba-riyq
+  name: Depreciation_posting_documents__TABA
+  inputDatasets:
+    - datasetId: depreciation_posting_documents__taba-oro0
+      taskId: onboarding_storage-zyln

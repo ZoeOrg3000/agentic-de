@@ -1,0 +1,6 @@
+properties:
+  id: asset_line_items__anep-riyy
+  name: Asset_Line_Items__ANEP
+  inputDatasets:
+    - datasetId: asset_line_items__anep-orou
+      taskId: onboarding_storage-zyln

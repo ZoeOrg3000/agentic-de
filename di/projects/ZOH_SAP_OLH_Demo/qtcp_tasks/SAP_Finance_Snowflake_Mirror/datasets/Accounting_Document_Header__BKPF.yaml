@@ -1,0 +1,6 @@
+properties:
+  id: accounting_document_header__bkpf-riyw
+  name: Accounting_Document_Header__BKPF
+  inputDatasets:
+    - datasetId: accounting_document_header__bkpf-oroc
+      taskId: onboarding_storage-zyln

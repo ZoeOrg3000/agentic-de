@@ -1,0 +1,6 @@
+properties:
+  id: asset_periodic_values__anlp-riya
+  name: Asset_Periodic_Values__ANLP
+  inputDatasets:
+    - datasetId: asset_periodic_values__anlp-oroa
+      taskId: onboarding_storage-zyln

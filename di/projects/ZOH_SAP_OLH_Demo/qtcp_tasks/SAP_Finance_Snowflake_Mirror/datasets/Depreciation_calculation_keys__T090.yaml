@@ -1,0 +1,6 @@
+properties:
+  id: depreciation_calculation_keys__t090-riyp
+  name: Depreciation_calculation_keys__T090
+  inputDatasets:
+    - datasetId: depreciation_calculation_keys__t090-orot
+      taskId: onboarding_storage-zyln

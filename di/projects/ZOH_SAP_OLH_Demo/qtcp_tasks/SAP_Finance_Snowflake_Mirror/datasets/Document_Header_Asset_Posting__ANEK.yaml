@@ -1,0 +1,6 @@
+properties:
+  id: document_header_asset_posting__anek-riyu
+  name: Document_Header_Asset_Posting__ANEK
+  inputDatasets:
+    - datasetId: anek-zylp
+      taskId: onboarding_storage-zyln

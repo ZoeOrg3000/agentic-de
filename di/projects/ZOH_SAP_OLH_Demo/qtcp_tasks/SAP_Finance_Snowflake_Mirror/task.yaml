@@ -1,0 +1,18 @@
+properties:
+  name: SAP_Finance_Snowflake_Mirror
+  id: sap_finance_snowflake_mirror-bfsq
+  type: LAKEHOUSE_MIRROR
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.sap_finance_snowflake_mirror-bfsq.internalSchema}}'
+    taskSchema: '{{task.sap_finance_snowflake_mirror-bfsq.taskSchema}}'
+    databaseName: '{{task.sap_finance_snowflake_mirror-bfsq.databaseName}}'
+  platformConfig:
+    platformType: SNOWFLAKE
+    connection: '{{task.sap_finance_snowflake_mirror-bfsq.targetConnection}}'
+    snowflakeIcebergSettings:
+      snowflakeExternalVolume: '{{task.sap_finance_snowflake_mirror-bfsq.snowflakeExternalVolume}}'
+      snowflakeCatalogIntegration: '{{task.sap_finance_snowflake_mirror-bfsq.snowflakeOpenCatalog}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.sap_finance_snowflake_mirror-bfsq.warehouseName}}'

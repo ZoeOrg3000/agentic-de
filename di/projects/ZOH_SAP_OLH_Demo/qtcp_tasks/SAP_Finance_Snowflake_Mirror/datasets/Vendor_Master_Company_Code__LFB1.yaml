@@ -1,0 +1,6 @@
+properties:
+  id: vendor_master_company_code__lfb1-riy7
+  name: Vendor_Master_Company_Code__LFB1
+  inputDatasets:
+    - datasetId: vendor_master_company_code__lfb1-oron
+      taskId: onboarding_storage-zyln

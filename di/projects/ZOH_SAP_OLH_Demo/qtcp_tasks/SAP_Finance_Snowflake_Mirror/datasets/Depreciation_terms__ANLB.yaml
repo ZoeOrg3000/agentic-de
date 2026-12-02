@@ -1,0 +1,6 @@
+properties:
+  id: depreciation_terms__anlb-riyr
+  name: Depreciation_terms__ANLB
+  inputDatasets:
+    - datasetId: depreciation_terms__anlb-orox
+      taskId: onboarding_storage-zyln

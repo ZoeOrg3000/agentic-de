@@ -1,0 +1,6 @@
+properties:
+  id: main_asset_number__anlh-riyy
+  name: Main_asset_number__ANLH
+  inputDatasets:
+    - datasetId: main_asset_number__anlh-oroz
+      taskId: onboarding_storage-zyln

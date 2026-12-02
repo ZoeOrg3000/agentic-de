@@ -1,0 +1,6 @@
+properties:
+  id: asset_line_items_for_proportional_values__anea-riyt
+  name: Asset_Line_Items_for_Proportional_Values__ANEA
+  inputDatasets:
+    - datasetId: anea-zylo
+      taskId: onboarding_storage-zyln

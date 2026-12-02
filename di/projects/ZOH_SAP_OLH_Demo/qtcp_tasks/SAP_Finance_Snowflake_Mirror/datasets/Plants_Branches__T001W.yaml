@@ -1,0 +1,6 @@
+properties:
+  id: plants_branches__t001w-riy0
+  name: Plants_Branches__T001W
+  inputDatasets:
+    - datasetId: plants_branches__t001w-oros
+      taskId: onboarding_storage-zyln

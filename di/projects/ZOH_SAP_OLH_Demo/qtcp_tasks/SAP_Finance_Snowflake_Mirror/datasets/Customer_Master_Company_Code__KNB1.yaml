@@ -1,0 +1,6 @@
+properties:
+  id: customer_master_company_code__knb1-riyo
+  name: Customer_Master_Company_Code__KNB1
+  inputDatasets:
+    - datasetId: customer_master_company_code__knb1-orol
+      taskId: onboarding_storage-zyln

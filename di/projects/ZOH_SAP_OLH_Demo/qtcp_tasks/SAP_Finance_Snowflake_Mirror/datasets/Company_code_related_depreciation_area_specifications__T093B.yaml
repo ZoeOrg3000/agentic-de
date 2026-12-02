@@ -1,0 +1,6 @@
+properties:
+  id: company_code_related_depreciation_area_specifications__t093b-riyf
+  name: Company_code_related_depreciation_area_specifications__T093B
+  inputDatasets:
+    - datasetId: company_code_related_depreciation_area_specifications__t093b-orou
+      taskId: onboarding_storage-zyln

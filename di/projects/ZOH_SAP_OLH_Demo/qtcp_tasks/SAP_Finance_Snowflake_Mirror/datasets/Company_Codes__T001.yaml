@@ -1,0 +1,6 @@
+properties:
+  id: company_codes__t001-riyg
+  name: Company_Codes__T001
+  inputDatasets:
+    - datasetId: company_codes__t001-oror
+      taskId: onboarding_storage-zyln

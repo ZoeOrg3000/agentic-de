@@ -1,0 +1,6 @@
+properties:
+  id: cost_elements_data_dependent_on_chart_of_accounts__cska-riym
+  name: Cost_Elements_Data_Dependent_on_Chart_of_Accounts__CSKA
+  inputDatasets:
+    - datasetId: cost_elements_data_dependent_on_chart_of_accounts__cska-orof
+      taskId: onboarding_storage-zyln

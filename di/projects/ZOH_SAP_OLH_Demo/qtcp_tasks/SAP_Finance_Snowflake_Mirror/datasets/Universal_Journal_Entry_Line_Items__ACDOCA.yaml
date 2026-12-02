@@ -1,0 +1,6 @@
+properties:
+  id: universal_journal_entry_line_items__acdoca-riyv
+  name: Universal_Journal_Entry_Line_Items__ACDOCA
+  inputDatasets:
+    - datasetId: universal_journal_entry_line_items__acdoca-orot
+      taskId: onboarding_storage-zyln

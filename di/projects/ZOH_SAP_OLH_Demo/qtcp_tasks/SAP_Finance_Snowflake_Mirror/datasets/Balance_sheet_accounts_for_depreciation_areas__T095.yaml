@@ -1,0 +1,6 @@
+properties:
+  id: balance_sheet_accounts_for_depreciation_areas__t095-riyc
+  name: Balance_sheet_accounts_for_depreciation_areas__T095
+  inputDatasets:
+    - datasetId: balance_sheet_accounts_for_depreciation_areas__t095-orox
+      taskId: onboarding_storage-zyln

@@ -1,0 +1,6 @@
+properties:
+  id: supplier_master_general_section__lfa1-riy3
+  name: Supplier_Master_General_Section__LFA1
+  inputDatasets:
+    - datasetId: supplier_master_general_section__lfa1-orom
+      taskId: onboarding_storage-zyln

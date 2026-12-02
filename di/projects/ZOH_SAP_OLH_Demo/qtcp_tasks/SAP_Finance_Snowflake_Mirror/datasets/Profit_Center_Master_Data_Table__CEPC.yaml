@@ -1,0 +1,6 @@
+properties:
+  id: profit_center_master_data_table__cepc-riy1
+  name: Profit_Center_Master_Data_Table__CEPC
+  inputDatasets:
+    - datasetId: profit_center_master_data_table__cepc-orod
+      taskId: onboarding_storage-zyln

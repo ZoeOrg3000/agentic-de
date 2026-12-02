@@ -1,0 +1,6 @@
+properties:
+  id: asset_master_record_segment__anla-riyz
+  name: Asset_Master_Record_Segment__ANLA
+  inputDatasets:
+    - datasetId: asset_master_record_segment__anla-orow
+      taskId: onboarding_storage-zyln

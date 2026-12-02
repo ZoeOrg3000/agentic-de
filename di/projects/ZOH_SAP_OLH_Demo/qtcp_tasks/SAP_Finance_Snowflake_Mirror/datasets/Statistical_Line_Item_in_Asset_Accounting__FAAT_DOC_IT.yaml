@@ -1,0 +1,6 @@
+properties:
+  id: statistical_line_item_in_asset_accounting__faat_doc_it-riy2
+  name: Statistical_Line_Item_in_Asset_Accounting__FAAT_DOC_IT
+  inputDatasets:
+    - datasetId: statistical_line_item_in_asset_accounting__faat_doc_it-oroi
+      taskId: onboarding_storage-zyln

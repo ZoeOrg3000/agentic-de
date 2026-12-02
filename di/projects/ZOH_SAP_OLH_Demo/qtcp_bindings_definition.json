@@ -9,11 +9,21 @@
     "task.onboarding_lake_landing-zylm:null$_$SAPHANADB.schema": "",
     "task.onboarding_storage-zyln.internalSchema": "",
     "task.onboarding_storage-zyln.lakehouseCluster": "",
-    "task.onboarding_storage-zyln.taskSchema": ""
+    "task.onboarding_storage-zyln.taskSchema": "",
+    "task.sap_finance_snowflake_mirror-bfsq.databaseName": "",
+    "task.sap_finance_snowflake_mirror-bfsq.internalSchema": "",
+    "task.sap_finance_snowflake_mirror-bfsq.snowflakeExternalVolume": "",
+    "task.sap_finance_snowflake_mirror-bfsq.snowflakeOpenCatalog": "",
+    "task.sap_finance_snowflake_mirror-bfsq.targetConnection": "",
+    "task.sap_finance_snowflake_mirror-bfsq.taskSchema": "",
+    "task.sap_finance_snowflake_mirror-bfsq.warehouseName": ""
   },
   "connectionProperties": {
     "task.onboarding_lake_landing-zylm.sourceConnection": {
       "type": "repsrc_saphana"
+    },
+    "task.sap_finance_snowflake_mirror-bfsq.targetConnection": {
+      "type": "reptgt_qdisnowflake"
     }
   }
 }

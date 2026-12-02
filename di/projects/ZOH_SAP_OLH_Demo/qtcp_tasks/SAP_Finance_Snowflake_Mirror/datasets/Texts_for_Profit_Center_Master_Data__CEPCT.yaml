@@ -1,0 +1,6 @@
+properties:
+  id: texts_for_profit_center_master_data__cepct-riy4
+  name: Texts_for_Profit_Center_Master_Data__CEPCT
+  inputDatasets:
+    - datasetId: texts_for_profit_center_master_data__cepct-oroe
+      taskId: onboarding_storage-zyln

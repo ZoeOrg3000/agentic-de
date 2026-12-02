@@ -1,0 +1,6 @@
+properties:
+  id: co_object_line_items_by_fiscal_year__coej-riy8
+  name: CO_Object_Line_Items_by_Fiscal_Year__COEJ
+  inputDatasets:
+    - datasetId: co_object_line_items_by_fiscal_year__coej-oro3
+      taskId: onboarding_storage-zyln

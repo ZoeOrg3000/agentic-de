@@ -1,0 +1,6 @@
+properties:
+  id: controlling_area_assignment__tka02-riyh
+  name: Controlling_area_assignment__TKA02
+  inputDatasets:
+    - datasetId: controlling_area_assignment__tka02-oro2
+      taskId: onboarding_storage-zyln

@@ -1,0 +1,6 @@
+properties:
+  id: asset_value_fields__anlc-riyb
+  name: Asset_Value_Fields__ANLC
+  inputDatasets:
+    - datasetId: asset_value_fields__anlc-oroy
+      taskId: onboarding_storage-zyln

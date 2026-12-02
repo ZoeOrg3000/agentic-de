@@ -1,0 +1,6 @@
+properties:
+  id: asset_classes_description__ankt-riyx
+  name: Asset_classes_Description__ANKT
+  inputDatasets:
+    - datasetId: asset_classes_description__ankt-orov
+      taskId: onboarding_storage-zyln

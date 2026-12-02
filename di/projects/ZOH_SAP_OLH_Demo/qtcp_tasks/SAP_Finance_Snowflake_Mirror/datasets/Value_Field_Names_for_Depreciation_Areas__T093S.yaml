@@ -1,0 +1,6 @@
+properties:
+  id: value_field_names_for_depreciation_areas__t093s-riy6
+  name: Value_Field_Names_for_Depreciation_Areas__T093S
+  inputDatasets:
+    - datasetId: value_field_names_for_depreciation_areas__t093s-orov
+      taskId: onboarding_storage-zyln

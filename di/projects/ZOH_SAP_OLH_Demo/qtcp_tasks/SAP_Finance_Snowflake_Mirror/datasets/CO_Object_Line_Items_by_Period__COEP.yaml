@@ -1,0 +1,6 @@
+properties:
+  id: co_object_line_items_by_period__coep-riyd
+  name: CO_Object_Line_Items_by_Period__COEP
+  inputDatasets:
+    - datasetId: co_object_line_items_by_period__coep-oro4
+      taskId: onboarding_storage-zyln

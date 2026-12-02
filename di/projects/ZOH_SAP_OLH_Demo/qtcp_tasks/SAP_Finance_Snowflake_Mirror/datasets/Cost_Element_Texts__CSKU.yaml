@@ -1,0 +1,6 @@
+properties:
+  id: cost_element_texts__csku-riyl
+  name: Cost_Element_Texts__CSKU
+  inputDatasets:
+    - datasetId: cost_element_texts__csku-oro6
+      taskId: onboarding_storage-zyln

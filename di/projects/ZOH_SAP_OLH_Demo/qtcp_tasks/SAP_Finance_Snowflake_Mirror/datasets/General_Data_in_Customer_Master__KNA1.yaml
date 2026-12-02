@@ -1,0 +1,6 @@
+properties:
+  id: general_data_in_customer_master__kna1-riyv
+  name: General_Data_in_Customer_Master__KNA1
+  inputDatasets:
+    - datasetId: general_data_in_customer_master__kna1-orok
+      taskId: onboarding_storage-zyln

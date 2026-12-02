@@ -1,0 +1,6 @@
+properties:
+  id: global_company_data_for_kons_ledger__t880-riyx
+  name: Global_Company_Data_for_KONS_Ledger__T880
+  inputDatasets:
+    - datasetId: global_company_data_for_kons_ledger__t880-oroy
+      taskId: onboarding_storage-zyln
