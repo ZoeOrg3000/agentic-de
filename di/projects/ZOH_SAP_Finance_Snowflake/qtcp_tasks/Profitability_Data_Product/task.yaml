@@ -1,0 +1,15 @@
+properties:
+  name: Profitability_Data_Product
+  id: profitability_data_product-5248
+  type: TRANSFORM
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.profitability_data_product-5248.internalSchema}}'
+    taskSchema: '{{task.profitability_data_product-5248.taskSchema}}'
+    databaseName: '{{task.profitability_data_product-5248.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.profitability_data_product-5248.warehouseName}}'
+modifiedByAi:
+  lastUpdated: '2026-12-03T13:36:56.548Z'
+  model: Claude Opus 5.5

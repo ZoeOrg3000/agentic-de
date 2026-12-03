@@ -1,0 +1,33 @@
+properties:
+  name: ControllingArea
+  id: controllingarea-4486
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: controllingarea_dimension-2040
+      name: ControllingArea_Dimension
+  tableDef:
+    columns:
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+        primaryKeyOrdinal: 1
+      - name: Controlling_Area_Name__BEZEI
+        datatype:
+          type: WSTRING
+          length: 25
+        nullable: true
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          ca."Controlling_Area__KOKRS",
+          ca."Name_of_the_controlling_area__BEZEI" AS "Controlling_Area_Name__BEZEI"
+        FROM ${ControllingArea_Dimension} AS ca
+      alias:
+        - name: ControllingArea_Dimension
+          value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$controllingarea_dimension-2040'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-03T13:36:56.548Z'
+  model: Claude Opus 5.5

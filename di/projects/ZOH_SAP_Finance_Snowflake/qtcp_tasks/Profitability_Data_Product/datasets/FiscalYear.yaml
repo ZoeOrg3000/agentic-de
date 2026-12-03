@@ -1,0 +1,27 @@
+properties:
+  name: FiscalYear
+  id: fiscalyear-8051
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: profitability-7035
+      name: Profitability
+  tableDef:
+    columns:
+      - name: FISCALYEAR
+        datatype:
+          type: WSTRING
+          length: 4
+        primaryKeyOrdinal: 1
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT DISTINCT
+          pr."Fiscal_Year__GJAHR" AS "FISCALYEAR"
+        FROM ${Profitability} AS pr
+      alias:
+        - name: Profitability
+          value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$profitability-7035'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-03T13:36:56.548Z'
+  model: Claude Opus 5.5

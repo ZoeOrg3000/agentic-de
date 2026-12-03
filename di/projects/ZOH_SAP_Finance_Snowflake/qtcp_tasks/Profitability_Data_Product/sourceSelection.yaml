@@ -1,0 +1,28 @@
+explicitlySelected:
+  - name: Profitability
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: profitability-7035
+  - name: CompanyCode Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: companycode_dimension-1353
+  - name: ControllingArea Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: controllingarea_dimension-2040
+  - name: Customer Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: customer_dimension-6047
+  - name: ProfitCenter Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: profitcenter_dimension-1207
+  - name: Supplier Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: supplier_dimension-5060
+modifiedByAi:
+  lastUpdated: '2026-12-03T13:36:56.548Z'
+  model: Claude Opus 5.5
