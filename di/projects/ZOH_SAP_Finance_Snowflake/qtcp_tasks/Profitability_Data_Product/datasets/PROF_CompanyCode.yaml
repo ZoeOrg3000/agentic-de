@@ -1,6 +1,6 @@
 properties:
-  name: CompanyCode
-  id: companycode-7720
+  name: PROF_CompanyCode
+  id: prof_companycode-7720
   inputDatasets:
     - taskId: finance_model-0684
       datasetId: companycode_dimension-1353
@@ -29,5 +29,5 @@ properties:
           value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$companycode_dimension-1353'
     incremental: false
 modifiedByAi:
-  lastUpdated: '2026-12-03T13:36:56.548Z'
+  lastUpdated: '2026-12-03T13:41:26.083Z'
   model: Claude Opus 5.5

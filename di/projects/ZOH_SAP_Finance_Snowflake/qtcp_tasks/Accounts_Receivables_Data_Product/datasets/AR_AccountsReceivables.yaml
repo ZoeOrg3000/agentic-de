@@ -1,6 +1,6 @@
 properties:
-  name: AccountsReceivables
-  id: accountsreceivables-5817
+  name: AR_AccountsReceivables
+  id: ar_accountsreceivables-5817
   inputDatasets:
     - taskId: finance_model-0684
       datasetId: accountsreceivables-2101
@@ -14,5 +14,5 @@ transformations:
     - action: DROP
       columnName: Functional_Currency__RFCCUR
 modifiedByAi:
-  lastUpdated: '2026-12-03T12:42:07.479Z'
+  lastUpdated: '2026-12-03T13:41:26.083Z'
   model: Claude Opus 5.5

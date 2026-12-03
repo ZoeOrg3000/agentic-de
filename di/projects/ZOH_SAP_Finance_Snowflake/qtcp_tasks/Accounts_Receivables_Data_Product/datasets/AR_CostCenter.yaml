@@ -1,6 +1,6 @@
 properties:
-  name: CostCenter
-  id: costcenter-8406
+  name: AR_CostCenter
+  id: ar_costcenter-8406
   inputDatasets:
     - taskId: finance_model-0684
       datasetId: costcenter_dimension-0553
@@ -35,5 +35,5 @@ properties:
           value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$costcenter_dimension-0553'
     incremental: false
 modifiedByAi:
-  lastUpdated: '2026-12-03T12:52:56.228Z'
+  lastUpdated: '2026-12-03T13:41:26.083Z'
   model: Claude Opus 5.5

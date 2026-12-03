@@ -1,6 +1,6 @@
 properties:
-  name: ProfitCenter
-  id: profitcenter-1894
+  name: AR_ProfitCenter
+  id: ar_profitcenter-3071
   inputDatasets:
     - taskId: finance_model-0684
       datasetId: profitcenter_dimension-1207
@@ -17,10 +17,10 @@ properties:
           type: WSTRING
           length: 10
         primaryKeyOrdinal: 1
-      - name: Profit_Center_Name__NAME1
+      - name: Department__ABTEI
         datatype:
           type: WSTRING
-          length: 35
+          length: 12
         nullable: true
   customDatasetSettings:
     customSql:
@@ -28,12 +28,12 @@ properties:
         SELECT
           p."Controlling_Area__KOKRS",
           p."Profit_Center__PRCTR",
-          p."Name__NAME1" AS "Profit_Center_Name__NAME1"
+          p."Department__ABTEI"
         FROM ${ProfitCenter_Dimension} AS p
       alias:
         - name: ProfitCenter_Dimension
           value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$profitcenter_dimension-1207'
     incremental: false
 modifiedByAi:
-  lastUpdated: '2026-12-03T13:36:56.548Z'
+  lastUpdated: '2026-12-03T13:41:26.083Z'
   model: Claude Opus 5.5

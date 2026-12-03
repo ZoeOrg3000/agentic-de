@@ -1,6 +1,6 @@
 properties:
-  name: Supplier
-  id: supplier-6624
+  name: AR_Supplier
+  id: ar_supplier-6624
   inputDatasets:
     - taskId: finance_model-0684
       datasetId: supplier_dimension-5060
@@ -35,5 +35,5 @@ properties:
           value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$supplier_dimension-5060'
     incremental: false
 modifiedByAi:
-  lastUpdated: '2026-12-03T12:49:05.255Z'
+  lastUpdated: '2026-12-03T13:41:26.083Z'
   model: Claude Opus 5.5

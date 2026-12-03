@@ -1,6 +1,6 @@
 properties:
-  name: ControllingArea
-  id: controllingarea-4486
+  name: PROF_ControllingArea
+  id: prof_controllingarea-4486
   inputDatasets:
     - taskId: finance_model-0684
       datasetId: controllingarea_dimension-2040
@@ -29,5 +29,5 @@ properties:
           value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$controllingarea_dimension-2040'
     incremental: false
 modifiedByAi:
-  lastUpdated: '2026-12-03T13:36:56.548Z'
+  lastUpdated: '2026-12-03T13:41:26.083Z'
   model: Claude Opus 5.5
