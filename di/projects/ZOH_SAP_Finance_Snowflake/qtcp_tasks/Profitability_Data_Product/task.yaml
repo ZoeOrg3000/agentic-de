@@ -10,6 +10,8 @@ settings:
   taskRuntime:
     warehouseSelection:
       warehouseName: '{{task.profitability_data_product-5248.warehouseName}}'
+  catalogIntegration:
+    publishDatasets: true
 modifiedByAi:
-  lastUpdated: '2026-12-03T13:36:56.548Z'
+  lastUpdated: '2026-12-03T13:45:50.154Z'
   model: Claude Opus 5.5
