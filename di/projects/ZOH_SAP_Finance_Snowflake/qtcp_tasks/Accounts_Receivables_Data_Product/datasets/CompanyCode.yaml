@@ -1,0 +1,33 @@
+properties:
+  name: CompanyCode
+  id: companycode-2958
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: companycode_dimension-1353
+      name: CompanyCode_Dimension
+  tableDef:
+    columns:
+      - name: Company_Code__BUKRS
+        datatype:
+          type: WSTRING
+          length: 4
+        primaryKeyOrdinal: 1
+      - name: Name_of_Company_Code_or_Company__BUTXT
+        datatype:
+          type: WSTRING
+          length: 25
+        nullable: true
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          cc."Company_Code__BUKRS",
+          cc."Name_of_Company_Code_or_Company__BUTXT"
+        FROM ${CompanyCode_Dimension} AS cc
+      alias:
+        - name: CompanyCode_Dimension
+          value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$companycode_dimension-1353'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-03T12:49:05.255Z'
+  model: Claude Opus 5.5

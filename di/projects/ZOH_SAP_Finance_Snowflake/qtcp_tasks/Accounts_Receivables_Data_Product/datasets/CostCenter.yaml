@@ -1,0 +1,39 @@
+properties:
+  name: CostCenter
+  id: costcenter-8406
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: costcenter_dimension-0553
+      name: CostCenter_Dimension
+  tableDef:
+    columns:
+      - name: Controlling_Area__KOKRS
+        datatype:
+          type: WSTRING
+          length: 4
+        primaryKeyOrdinal: 1
+      - name: Cost_Center__KOSTL
+        datatype:
+          type: WSTRING
+          length: 10
+        primaryKeyOrdinal: 1
+      - name: General_Name__KTEXT
+        datatype:
+          type: WSTRING
+          length: 20
+        nullable: true
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          k."Controlling_Area__KOKRS",
+          k."Cost_Center__KOSTL",
+          k."General_Name__KTEXT"
+        FROM ${CostCenter_Dimension} AS k
+      alias:
+        - name: CostCenter_Dimension
+          value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$costcenter_dimension-0553'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-03T12:52:56.228Z'
+  model: Claude Opus 5.5

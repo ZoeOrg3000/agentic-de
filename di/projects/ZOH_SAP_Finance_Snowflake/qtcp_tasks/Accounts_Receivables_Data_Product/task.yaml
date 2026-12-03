@@ -1,0 +1,15 @@
+properties:
+  name: Accounts_Receivables_Data_Product
+  id: accounts_receivables_data_product-7392
+  type: TRANSFORM
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.accounts_receivables_data_product-7392.internalSchema}}'
+    taskSchema: '{{task.accounts_receivables_data_product-7392.taskSchema}}'
+    databaseName: '{{task.accounts_receivables_data_product-7392.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.accounts_receivables_data_product-7392.warehouseName}}'
+modifiedByAi:
+  lastUpdated: '2026-12-03T12:42:07.479Z'
+  model: Claude Opus 5.5

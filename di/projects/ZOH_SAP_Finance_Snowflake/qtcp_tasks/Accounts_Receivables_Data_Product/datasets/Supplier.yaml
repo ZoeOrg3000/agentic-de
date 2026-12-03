@@ -1,0 +1,39 @@
+properties:
+  name: Supplier
+  id: supplier-6624
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: supplier_dimension-5060
+      name: Supplier_Dimension
+  tableDef:
+    columns:
+      - name: Account_Number_of_Supplier__LIFNR
+        datatype:
+          type: WSTRING
+          length: 10
+        primaryKeyOrdinal: 1
+      - name: Country_Region_Key_of_Supplier__LAND1
+        datatype:
+          type: WSTRING
+          length: 3
+        nullable: true
+      - name: Name_of_Supplier_NAME1
+        datatype:
+          type: WSTRING
+          length: 35
+        nullable: true
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          s."Account_Number_of_Supplier__LIFNR",
+          s."Country_Region_Key__LAND1" AS "Country_Region_Key_of_Supplier__LAND1",
+          s."Name__NAME1" AS "Name_of_Supplier_NAME1"
+        FROM ${Supplier_Dimension} AS s
+      alias:
+        - name: Supplier_Dimension
+          value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$supplier_dimension-5060'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-03T12:49:05.255Z'
+  model: Claude Opus 5.5

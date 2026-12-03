@@ -1,0 +1,28 @@
+explicitlySelected:
+  - name: AccountsReceivables
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: accountsreceivables-2101
+  - name: Customer Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: customer_dimension-6047
+  - name: CompanyCode Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: companycode_dimension-1353
+  - name: CostCenter Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: costcenter_dimension-0553
+  - name: ProfitCenter Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: profitcenter_dimension-1207
+  - name: Supplier Dimension
+    sourceTask: finance_model-0684
+    type: TABLE
+    sourceTableId: supplier_dimension-5060
+modifiedByAi:
+  lastUpdated: '2026-12-03T12:42:07.479Z'
+  model: Claude Opus 5.5
