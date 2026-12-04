@@ -1,0 +1,18 @@
+properties:
+  name: AP_AccountsPayables
+  id: ap_accountspayables-2746
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: accountspayables-7159
+      name: AccountsPayables
+  tableDef:
+    columns: []
+transformations:
+  columnTransformations:
+    - action: DROP
+      columnName: Amount_in_Functional_Currency__FCSL
+    - action: DROP
+      columnName: Functional_Currency__RFCCUR
+modifiedByAi:
+  lastUpdated: '2026-12-04T14:23:29.789Z'
+  model: Claude Opus 5.5

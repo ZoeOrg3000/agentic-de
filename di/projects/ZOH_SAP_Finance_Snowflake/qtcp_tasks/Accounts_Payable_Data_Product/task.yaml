@@ -1,0 +1,17 @@
+properties:
+  name: Accounts_Payable_Data_Product
+  id: accounts_payable_data_product-3619
+  type: TRANSFORM
+settings:
+  artifactsLocation:
+    internalSchema: '{{task.accounts_payable_data_product-3619.internalSchema}}'
+    taskSchema: '{{task.accounts_payable_data_product-3619.taskSchema}}'
+    databaseName: '{{task.accounts_payable_data_product-3619.databaseName}}'
+  taskRuntime:
+    warehouseSelection:
+      warehouseName: '{{task.accounts_payable_data_product-3619.warehouseName}}'
+  catalogIntegration:
+    publishDatasets: true
+modifiedByAi:
+  lastUpdated: '2026-12-04T14:23:29.789Z'
+  model: Claude Opus 5.5

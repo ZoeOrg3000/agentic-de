@@ -1,0 +1,57 @@
+properties:
+  name: AP_Customer
+  id: ap_customer-7351
+  inputDatasets:
+    - taskId: finance_model-0684
+      datasetId: customer_dimension-6047
+      name: Customer_Dimension
+  tableDef:
+    columns:
+      - name: Customer_Number__KUNNR
+        datatype:
+          type: WSTRING
+          length: 10
+        primaryKeyOrdinal: 1
+      - name: Country_Region_Key__LAND1
+        datatype:
+          type: WSTRING
+          length: 3
+        nullable: true
+      - name: Name__NAME1
+        datatype:
+          type: WSTRING
+          length: 35
+        nullable: true
+      - name: City__ORT01
+        datatype:
+          type: WSTRING
+          length: 35
+        nullable: true
+      - name: Region_State_Province_County__REGIO
+        datatype:
+          type: WSTRING
+          length: 3
+        nullable: true
+      - name: Customer_Classification__KUKLA
+        datatype:
+          type: WSTRING
+          length: 2
+        nullable: true
+  customDatasetSettings:
+    customSql:
+      expressionStatement: |-
+        SELECT
+          c."Customer_Number__KUNNR",
+          c."Country_Region_Key__LAND1",
+          c."Name__NAME1",
+          c."City__ORT01",
+          c."Region_State_Province_County__REGIO",
+          c."Customer_Classification__KUKLA"
+        FROM ${Customer_Dimension} AS c
+      alias:
+        - name: Customer_Dimension
+          value: '{{ref(project.current.projectId)}}$_$finance_model-0684$_$customer_dimension-6047'
+    incremental: false
+modifiedByAi:
+  lastUpdated: '2026-12-04T14:23:29.789Z'
+  model: Claude Opus 5.5
